@@ -1,0 +1,1641 @@
+{
+  "version": 2,
+  "drop": {
+    "id": "2026-12-01T03",
+    "at": "2026-12-01T03:37:49Z",
+    "model": "claude-sonnet-5-5",
+    "count": 49
+  },
+  "cards": [
+    {
+      "id": "2026-12-01T03-c01",
+      "drop": "2026-12-01T03",
+      "headline": "Nvidia's Jensen Huang faces House panels over China chip diversion",
+      "summary": "Huang and general counsel Tim Teter are due for transcribed interviews before House panels this week. Axios reports Republicans left the Intelligence Committee out of Tuesday's briefing, which Democrats object to. CNBC says Huang was reinstated as CEO at Trump's urging.",
+      "why_it_matters": "Questions over how advanced AI chips reached China test export-control enforcement and involve a company central to US tech leadership and the stock market.",
+      "region": "US",
+      "topics": [
+        "big-tech",
+        "chips",
+        "us-politics"
+      ],
+      "entities": [
+        "Nvidia",
+        "Jensen Huang",
+        "House of Representatives"
+      ],
+      "importance": 4,
+      "follows": null,
+      "storyline_id": "sl-nvidia-huang",
+      "published_at": "2026-11-30T18:52:15.000Z",
+      "sources": [
+        {
+          "outlet": "CNBC",
+          "title": "Jensen Huang faces Congress this week. The embattled CEO is in for a rough ride",
+          "url": "https://www.cnbc.com/2026/11/30/jensen-huang-congress-hearings-nvidia-china.html"
+        },
+        {
+          "outlet": "Axios",
+          "title": "House Democrats fume as GOP cuts Intelligence Committee out of Jensen Huang briefing",
+          "url": "https://www.axios.com/2026/11/30/jensen-huang-briefing-intelligence-committee-gop"
+        }
+      ],
+      "has_article": true
+    },
+    {
+      "id": "2026-12-01T03-c02",
+      "drop": "2026-12-01T03",
+      "headline": "Nvidia adds compliance chief and tighter chip tracking",
+      "summary": "Nvidia says a new chief compliance officer will report directly to Huang as it strengthens export-control oversight and adds chip tracking requirements. TechCrunch reports the company is also considering sweeping board changes after the Huang crisis.",
+      "why_it_matters": "The steps show how much pressure the company faces over smuggling of AI chips to China, a central issue in US-China tech rivalry.",
+      "region": "US",
+      "topics": [
+        "chips",
+        "big-tech"
+      ],
+      "entities": [
+        "Nvidia",
+        "Jensen Huang"
+      ],
+      "importance": 3,
+      "follows": null,
+      "storyline_id": "sl-nvidia-huang",
+      "published_at": "2026-11-30T16:15:45.000Z",
+      "sources": [
+        {
+          "outlet": "CNBC",
+          "title": "Nvidia names new compliance chief role reporting to Jensen Huang",
+          "url": "https://www.cnbc.com/2026/12/01/nvidia-jensen-huang-new-compliance-chief.html"
+        },
+        {
+          "outlet": "TechCrunch",
+          "title": "Nvidia is reportedly considering ‘sweeping changes’ to its board following the Jensen Huang crisis",
+          "url": "https://techcrunch.com/2026/11/30/nvidia-is-reportedly-considering-sweeping-changes-to-its-board-following-the-jensen-huang-crisis/"
+        },
+        {
+          "outlet": "TechCrunch",
+          "title": "Nvidia tightens chip controls with new hires and tracking requirements",
+          "url": "https://techcrunch.com/2026/11/30/nvidia-tightens-chip-controls-with-new-hires-and-tracking-requirements/"
+        }
+      ],
+      "has_article": true
+    },
+    {
+      "id": "2026-12-01T03-c03",
+      "drop": "2026-12-01T03",
+      "headline": "Anthropic delays next model; Amodei urges laws to pace AI",
+      "summary": "CEO Dario Amodei said Anthropic will delay pretraining its next model to at least January and test a 14-day waiting period on AI self-improvement. OpenAI's Altman and Brockman echoed concerns separately; TechCrunch notes critics question Anthropic's lobbying.",
+      "why_it_matters": "A leading AI lab calling for limits on its own field could shape coming AI legislation and the pace of tools Americans use.",
+      "region": "US",
+      "topics": [
+        "ai",
+        "policy-regulation"
+      ],
+      "entities": [
+        "Anthropic",
+        "Dario Amodei",
+        "OpenAI"
+      ],
+      "importance": 4,
+      "follows": null,
+      "storyline_id": "sl-anthropic-pacing",
+      "published_at": "2026-11-30T15:59:45.000Z",
+      "sources": [
+        {
+          "outlet": "Axios",
+          "title": "Anthropic CEO delays model training, urges AI guardrails",
+          "url": "https://www.axios.com/2026/11/30/new-essay-pacing-ai-delay"
+        },
+        {
+          "outlet": "Ars Technica",
+          "title": "Anthropic delays AI model training to address safety, \"self improvement\" concerns",
+          "url": "https://arstechnica.com/ai/2026/11/anthropic-delays-ai-model-training-to-address-safety-self-improvement-concerns/"
+        },
+        {
+          "outlet": "TechCrunch",
+          "title": "Anthropic delays its next AI model as Amodei calls for laws to slow the frontier",
+          "url": "https://techcrunch.com/2026/11/30/anthropic-delays-its-next-ai-model-as-amodei-calls-for-laws-to-slow-the-frontier/"
+        }
+      ],
+      "has_article": true
+    },
+    {
+      "id": "2026-12-01T03-c04",
+      "drop": "2026-12-01T03",
+      "headline": "Anthropic finds theoretical attack on post-quantum encryption",
+      "summary": "Cryptographers say Anthropic developed an attack that theoretically threatens post-quantum cryptography, though New Scientist reports it would take many times the age of the universe to execute. Experts say there is no immediate public risk; Anthropic says current standards are unbroken.",
+      "why_it_matters": "Encryption protects banking, messaging and government data, so AI-found weaknesses in next-generation standards matter even if the threat is distant.",
+      "region": "Global",
+      "topics": [
+        "cybersecurity",
+        "ai"
+      ],
+      "entities": [
+        "Anthropic"
+      ],
+      "importance": 3,
+      "follows": null,
+      "storyline_id": "sl-anthropic-pacing",
+      "published_at": "2026-11-30T18:02:03.000Z",
+      "sources": [
+        {
+          "outlet": "NPR",
+          "title": "Anthropic has found a theoretical way to crack advanced encryption",
+          "url": "https://www.npr.org/2026/11/30/nx-s1-6058206/anthropic-ai-lattice-advanced-encryption"
+        },
+        {
+          "outlet": "Wired",
+          "title": "Relax, Anthropic Probably Didn’t Break Encryption. But It Could Pose a Post-Quantum Threat",
+          "url": "https://www.wired.com/story/anthropic-lattice-post-quantum-encryption-research/"
+        },
+        {
+          "outlet": "New Scientist",
+          "title": "AI threat to cryptography revealed as massively impractical",
+          "url": "https://www.newscientist.com/article/2601605-ai-threat-to-cryptography-revealed-as-massively-impractical/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS"
+        }
+      ],
+      "has_article": true
+    },
+    {
+      "id": "2026-12-01T03-c05",
+      "drop": "2026-12-01T03",
+      "headline": "US warns firms of 'significant deterioration' in China business climate",
+      "summary": "The State Department, Homeland Security and other agencies issued a joint advisory citing new State Council decrees on supply chains and compliance with foreign laws. BBC notes it comes despite Trump touting strong ties with Xi Jinping.",
+      "why_it_matters": "Companies with China exposure face new compliance risk, and the warning signals friction in a trade relationship that affects prices and supply chains.",
+      "region": "Asia",
+      "topics": [
+        "trade",
+        "china",
+        "geopolitics"
+      ],
+      "entities": [
+        "China",
+        "State Department",
+        "Xi Jinping"
+      ],
+      "importance": 4,
+      "follows": null,
+      "storyline_id": null,
+      "published_at": "2026-11-30T22:10:16.000Z",
+      "sources": [
+        {
+          "outlet": "The Hill",
+          "title": "Trump administration warns of new 'significant' risks to US businesses in China",
+          "url": "https://thehill.com/homenews/administration/6249989-us-warns-companies-china-risk/"
+        },
+        {
+          "outlet": "BBC",
+          "title": "US issues rare warning over risks of doing business in China",
+          "url": "https://www.bbc.co.uk/news/articles/cm8x012rged9o?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "outlet": "Al Jazeera",
+          "title": "US warns of ‘significant deterioration in China’s investment climate’",
+          "url": "https://www.aljazeera.com/economy/2026/11/30/us-warns-of-significant-deterioration-in-chinas-investment-climate?traffic_source=rss"
+        }
+      ],
+      "has_article": true
+    },
+    {
+      "id": "2026-12-01T03-c06",
+      "drop": "2026-12-01T03",
+      "headline": "China restricts exports of humanoid robots and related tech",
+      "summary": "New controls focus on the most powerful robots, including some legged robots with possible military use, plus components and software. Ars Technica says US companies such as Tesla still depend heavily on China's robotics supply chain.",
+      "why_it_matters": "US robotics and automakers rely on Chinese hardware, so the curbs could raise costs and slow American humanoid projects.",
+      "region": "Asia",
+      "topics": [
+        "robotics",
+        "china",
+        "trade"
+      ],
+      "entities": [
+        "China",
+        "Tesla"
+      ],
+      "importance": 3,
+      "follows": null,
+      "storyline_id": null,
+      "published_at": "2026-11-30T18:06:24.000Z",
+      "sources": [
+        {
+          "outlet": "CNBC",
+          "title": "China restricts exports of humanoid robots — and underlying tech",
+          "url": "https://www.cnbc.com/2026/12/01/china-humanoid-robot-export-controls.html"
+        },
+        {
+          "outlet": "Financial Times",
+          "title": "China controls export of ‘legged’ robots with possible military use",
+          "url": "https://www.ft.com/content/0d6a477b-dd91-4a77-bfe8-b8895ee67d19?syn-25a6b1a6=1"
+        },
+        {
+          "outlet": "Ars Technica",
+          "title": "China’s new export rules may block US access to robotics hardware",
+          "url": "https://arstechnica.com/gadgets/2026/11/chinas-new-export-rules-may-block-us-access-to-robotics-hardware/"
+        }
+      ],
+      "has_article": true
+    },
+    {
+      "id": "2026-12-01T03-c07",
+      "drop": "2026-12-01T03",
+      "headline": "Iran signals it will try to break US blockade in Hormuz",
+      "summary": "The Hill reports Iran has telegraphed it is preparing to break the US military blockade of the Strait of Hormuz. Defense News reports a US warplane destroyed an Iranian sea drone in the strait amid efforts to clear magnetic mines.",
+      "why_it_matters": "The strait carries much of the world's oil, so clashes there can move gasoline prices and put US forces at risk.",
+      "region": "Middle East",
+      "topics": [
+        "middle-east",
+        "war-conflict",
+        "energy"
+      ],
+      "entities": [
+        "Iran",
+        "Strait of Hormuz",
+        "Revolutionary Guards"
+      ],
+      "importance": 4,
+      "follows": null,
+      "storyline_id": "sl-us-iran-war",
+      "published_at": "2026-11-30T21:45:42.000Z",
+      "sources": [
+        {
+          "outlet": "Defense News",
+          "title": "US blows up Iranian drone in struggle against magnetic mines",
+          "url": "https://www.defensenews.com/news/2026/11/30/us-blows-up-iranian-drone-in-struggle-against-magnetic-mines/"
+        },
+        {
+          "outlet": "The Hill",
+          "title": "Iran seeks to break US blockade",
+          "url": "https://thehill.com/newsletters/defense-national-security/6249957-iran-seeks-to-break-us-blockade/"
+        }
+      ],
+      "has_article": true
+    },
+    {
+      "id": "2026-12-01T03-c08",
+      "drop": "2026-12-01T03",
+      "headline": "Houthi attacks strain Saudi Arabia; Pakistan to send troops",
+      "summary": "Pakistan says it will send troops to Saudi Arabia as Riyadh fends off Houthi attacks, without saying precisely what they will do. The FT says strikes by Yemen's Houthis have shaken Crown Prince Mohammed bin Salman's plans.",
+      "why_it_matters": "Attacks on Saudi energy infrastructure threaten oil supply and the stability of a key US partner in the Gulf.",
+      "region": "Middle East",
+      "topics": [
+        "middle-east",
+        "defense",
+        "energy"
+      ],
+      "entities": [
+        "Saudi Arabia",
+        "Houthis",
+        "Pakistan"
+      ],
+      "importance": 3,
+      "follows": null,
+      "storyline_id": "sl-us-iran-war",
+      "published_at": "2026-11-30T05:00:18.000Z",
+      "sources": [
+        {
+          "outlet": "Breaking Defense",
+          "title": "Pakistan to send troops to Saudi Arabia as Riyadh fends off Houthi attacks",
+          "url": "https://breakingdefense.com/2026/11/pakistan-to-send-troops-to-saudi-arabia-as-riyadh-fends-of-houthi-attacks/"
+        },
+        {
+          "outlet": "Financial Times",
+          "title": "Saudi Arabia at war",
+          "url": "https://www.ft.com/content/704f876a-6a9e-4ddd-9f5c-c50d78eaa7eb?syn-25a6b1a6=1"
+        }
+      ],
+      "has_article": true
+    },
+    {
+      "id": "2026-12-01T03-c09",
+      "drop": "2026-12-01T03",
+      "headline": "Trump says Israel should not strike Iran before new government",
+      "summary": "Trump told Axios he does not think Israel should launch new strikes on Iran until it has a stable government with a clear mandate, which Axios calls a potential blow to Netanyahu's bid to hold on to power.",
+      "why_it_matters": "Israeli decisions on Iran could widen the war the US is already involved in, so Washington's stance on timing matters.",
+      "region": "Middle East",
+      "topics": [
+        "geopolitics",
+        "middle-east"
+      ],
+      "entities": [
+        "Donald Trump",
+        "Benjamin Netanyahu",
+        "Iran",
+        "Israel"
+      ],
+      "importance": 3,
+      "follows": null,
+      "storyline_id": "sl-israel-election",
+      "published_at": "2026-11-30T11:58:55.000Z",
+      "sources": [
+        {
+          "outlet": "Axios",
+          "title": "Trump to Axios: Israel shouldn't attack Iran before new government is formed",
+          "url": "https://www.axios.com/2026/11/30/trump-netanyahu-iran-strikes-new-government"
+        }
+      ],
+      "has_article": false
+    },
+    {
+      "id": "2026-12-01T03-c10",
+      "drop": "2026-12-01T03",
+      "headline": "Israel approves initial Gaza stabilization force deployment",
+      "summary": "Israel's security cabinet decided Sunday to allow an initial deployment of the International Stabilization Force into Gaza, the prime minister's office said. Axios reports the decision followed pressure from the White House and Trump's Board of Peace.",
+      "why_it_matters": "The force is a test of the US-backed plan for Gaza's postwar security, and of Washington's influence over Israeli decisions.",
+      "region": "Middle East",
+      "topics": [
+        "geopolitics",
+        "middle-east"
+      ],
+      "entities": [
+        "Israel",
+        "Gaza",
+        "Board of Peace"
+      ],
+      "importance": 3,
+      "follows": null,
+      "storyline_id": null,
+      "published_at": "2026-11-29T22:32:09.000Z",
+      "sources": [
+        {
+          "outlet": "Axios",
+          "title": "Under pressure from U.S., Israel approves Gaza peace force deployment",
+          "url": "https://www.axios.com/2026/11/29/israel-approves-deployment-gaza-international-force"
+        }
+      ],
+      "has_article": false
+    },
+    {
+      "id": "2026-12-01T03-c11",
+      "drop": "2026-12-01T03",
+      "headline": "Israel seeks death penalty for Palestinian under new law",
+      "summary": "Israel is seeking the death penalty for Palestinian Qadri Samara, accused of killing an Israeli settler, making him the first to face execution under the new law, Al Jazeera reports.",
+      "why_it_matters": "The case tests a new capital punishment law and is likely to draw scrutiny from rights groups and Israel's allies, including the US.",
+      "region": "Middle East",
+      "topics": [
+        "crime-justice",
+        "middle-east"
+      ],
+      "entities": [
+        "Israel",
+        "Qadri Samara"
+      ],
+      "importance": 2,
+      "follows": null,
+      "storyline_id": null,
+      "published_at": "2026-12-01T02:09:22.000Z",
+      "sources": [
+        {
+          "outlet": "Al Jazeera",
+          "title": "First Palestinian to face death penalty under new law",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/1/first-palestinian-to-face-death-penalty-under-new-law?traffic_source=rss"
+        }
+      ],
+      "has_article": false
+    },
+    {
+      "id": "2026-12-01T03-c12",
+      "drop": "2026-12-01T03",
+      "headline": "Russian missiles hit Poland as allies end postwar force drill",
+      "summary": "Poland called the strike a provocation timed to the Ukraine coalition's showcase drill. France, a coalition co-leader, said the force could deploy 'tomorrow if necessary,' Defense News reports.",
+      "why_it_matters": "Russian fire on a NATO member bears on US treaty obligations and on plans for a postwar Ukraine force.",
+      "region": "Europe",
+      "topics": [
+        "war-conflict",
+        "europe",
+        "defense"
+      ],
+      "entities": [
+        "Poland",
+        "Russia",
+        "France"
+      ],
+      "importance": 4,
+      "follows": null,
+      "storyline_id": "sl-ukraine-us-rift",
+      "published_at": "2026-12-01T00:46:59.000Z",
+      "sources": [
+        {
+          "outlet": "Defense News",
+          "title": "‘Not an accident’: Russian missiles hit Poland as Ukraine’s allies wrap first major postwar force drill",
+          "url": "https://www.defensenews.com/global/europe/2026/11/30/not-an-accident-russian-missiles-hit-poland-as-ukraines-allies-wrap-first-major-postwar-force-drill/"
+        }
+      ],
+      "has_article": true
+    },
+    {
+      "id": "2026-12-01T03-c13",
+      "drop": "2026-12-01T03",
+      "headline": "Estonia closes all border crossings with Russia",
+      "summary": "Estonia has shut its road and pedestrian crossings with Russia for at least six months over national security concerns, cutting off one of the few remaining land routes for Russians. BBC says the move poses a dilemma for families.",
+      "why_it_matters": "A NATO and EU member sealing its border shows rising tension on the alliance's eastern flank, where the US has security commitments.",
+      "region": "Europe",
+      "topics": [
+        "europe",
+        "geopolitics"
+      ],
+      "entities": [
+        "Estonia",
+        "Russia"
+      ],
+      "importance": 3,
+      "follows": null,
+      "storyline_id": null,
+      "published_at": "2026-11-30T22:03:24.000Z",
+      "sources": [
+        {
+          "outlet": "Al Jazeera",
+          "title": "Estonia shuts its border with Russia",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/1/30-11-sv-estonia-russia-border-closures?traffic_source=rss"
+        },
+        {
+          "outlet": "BBC",
+          "title": "Estonia's border shutdown with Russia poses dilemma for families",
+          "url": "https://www.bbc.co.uk/news/articles/ck0531v1551yo?at_medium=RSS&at_campaign=rss"
+        }
+      ],
+      "has_article": true
+    },
+    {
+      "id": "2026-12-01T03-c14",
+      "drop": "2026-12-01T03",
+      "headline": "Germany and Italy caution Ukraine on widening the war",
+      "summary": "Germany and Italy reiterate support for Kyiv but say they fear broader escalation with Russia after strikes in Libya and the Baltic, Al Jazeera reports.",
+      "why_it_matters": "Splits over how far Ukraine should widen the war could complicate allied unity as US-brokered talks continue.",
+      "region": "Europe",
+      "topics": [
+        "war-conflict",
+        "europe"
+      ],
+      "entities": [
+        "Germany",
+        "Italy",
+        "Ukraine",
+        "Russia"
+      ],
+      "importance": 3,
+      "follows": null,
+      "storyline_id": "sl-ukraine-us-rift",
+      "published_at": "2026-11-30T19:50:30.000Z",
+      "sources": [
+        {
+          "outlet": "Al Jazeera",
+          "title": "Germany, Italy caution Ukraine on widening war after Libya, Baltic strikes",
+          "url": "https://www.aljazeera.com/news/2026/11/30/germany-italy-caution-ukraine-on-widening-war-after-libya-baltic-strikes?traffic_source=rss"
+        }
+      ],
+      "has_article": true
+    },
+    {
+      "id": "2026-12-01T03-c15",
+      "drop": "2026-12-01T03",
+      "headline": "Spain's Sánchez ousted; conservatives win, far right may join",
+      "summary": "Voters defeated Prime Minister Pedro Sánchez on Sunday and he conceded to Alberto Núñez Feijóo of the People's Party. Foreign Policy says far-right Vox could co-hold national power for the first time since the Franco dictatorship.",
+      "why_it_matters": "Spain was a leading left-wing voice in Europe; a shift to the right changes EU politics and its stance on Israel and immigration.",
+      "region": "Europe",
+      "topics": [
+        "elections",
+        "europe"
+      ],
+      "entities": [
+        "Spain",
+        "Pedro Sánchez",
+        "Alberto Núñez Feijóo",
+        "Vox"
+      ],
+      "importance": 4,
+      "follows": null,
+      "storyline_id": null,
+      "published_at": "2026-11-29T22:24:13.000Z",
+      "sources": [
+        {
+          "outlet": "Axios",
+          "title": "Spain ousts Europe's leading left-wing voice",
+          "url": "https://www.axios.com/2026/11/29/spain-election-sanchez-far-right-europe-firewall"
+        },
+        {
+          "outlet": "Foreign Policy",
+          "title": "Spain Lurches Right in Snap Elections",
+          "url": "https://foreignpolicy.com/2026/11/30/spain-election-results-pedro-sanchez-vox-feijoo-abascal-far-right/"
+        },
+        {
+          "outlet": "NPR",
+          "title": "Spain's conservative party wins election. And, Congress has 2 weeks to avoid shutdown",
+          "url": "https://www.npr.org/2026/11/30/g-s1-156164/up-first-newsletter-congress-spain-elections-holiday-shopping"
+        }
+      ],
+      "has_article": true
+    },
+    {
+      "id": "2026-12-01T03-c16",
+      "drop": "2026-12-01T03",
+      "headline": "Sweden's Kristersson keeps prime minister job without a majority",
+      "summary": "Ulf Kristersson won reelection as Swedish prime minister because only 158 of 349 Riksdag members voted against him, short of the majority needed to block him, after a left-wing coalition collapsed, the Washington Examiner reports.",
+      "why_it_matters": "It keeps a center-right government in place in a Nordic NATO member, amid shifting politics across Europe.",
+      "region": "Europe",
+      "topics": [
+        "elections",
+        "europe"
+      ],
+      "entities": [
+        "Ulf Kristersson",
+        "Sweden"
+      ],
+      "importance": 2,
+      "follows": null,
+      "storyline_id": null,
+      "published_at": "2026-11-30T22:24:22.000Z",
+      "sources": [
+        {
+          "outlet": "Washington Examiner",
+          "title": "Center-right Swedish prime minister wins reelection despite failing to secure majority",
+          "url": "https://www.washingtonexaminer.com/news/world/4817896/swedish-prime-minister-wins-reelection-despite-failing-secure-majority/"
+        }
+      ],
+      "has_article": false
+    },
+    {
+      "id": "2026-12-01T03-c17",
+      "drop": "2026-12-01T03",
+      "headline": "Nine nations sign charter for first global defense bank",
+      "summary": "Nine nations met in Luxembourg and signed the founding charter of the world's first global defense bank. Canada championed it and secured roughly $4 billion to fund defense projects among members; other nations have extra time to join.",
+      "why_it_matters": "Allies are building new ways to pay for defense, which may shape arms purchases and burden-sharing with the US.",
+      "region": "Global",
+      "topics": [
+        "defense",
+        "geopolitics"
+      ],
+      "entities": [
+        "Canada",
+        "Luxembourg"
+      ],
+      "importance": 2,
+      "follows": null,
+      "storyline_id": null,
+      "published_at": "2026-11-30T17:56:06.000Z",
+      "sources": [
+        {
+          "outlet": "Al Jazeera",
+          "title": "Nine nations sign charter for world’s first global defence bank",
+          "url": "https://www.aljazeera.com/news/2026/11/30/nine-nations-sign-charter-for-worlds-first-global-defence-bank?traffic_source=rss"
+        },
+        {
+          "outlet": "Defense News",
+          "title": "Global defense bank launched as other nations given extra time to join",
+          "url": "https://www.defensenews.com/global/europe/2026/11/30/global-defense-bank-launched-as-other-nations-given-extra-time-to-join/"
+        }
+      ],
+      "has_article": true
+    },
+    {
+      "id": "2026-12-01T03-c18",
+      "drop": "2026-12-01T03",
+      "headline": "Kim Jong Un travels to China for state visit and talks with Xi",
+      "summary": "It is Kim's second visit to China in a month, and his train was expected in Beijing on Tuesday, NPR reports. The FT cites analysts who say the visit aims to deepen economic and geopolitical ties.",
+      "why_it_matters": "Closer North Korea-China ties affect US efforts on nuclear diplomacy and sanctions enforcement in East Asia.",
+      "region": "Asia",
+      "topics": [
+        "geopolitics",
+        "asia",
+        "china"
+      ],
+      "entities": [
+        "Kim Jong Un",
+        "Xi Jinping",
+        "North Korea",
+        "China"
+      ],
+      "importance": 3,
+      "follows": null,
+      "storyline_id": null,
+      "published_at": "2026-12-01T00:51:07.000Z",
+      "sources": [
+        {
+          "outlet": "NPR",
+          "title": "North Korea's Kim Jong Un heads to China for first state visit",
+          "url": "https://www.npr.org/2026/11/30/g-s1-156285/north-koreas-kim-jong-un-heads-to-china-for-first-state-visit"
+        },
+        {
+          "outlet": "Financial Times",
+          "title": "North Korea’s Kim Jong Un in China for talks with Xi Jinping",
+          "url": "https://www.ft.com/content/f8c9d39f-16be-40b3-bcea-dacb1d17d706"
+        }
+      ],
+      "has_article": true
+    },
+    {
+      "id": "2026-12-01T03-c19",
+      "drop": "2026-12-01T03",
+      "headline": "Duterte's ICC trial on drug war begins",
+      "summary": "Former Philippine President Rodrigo Duterte's trial at the International Criminal Court begins Monday. He is accused of crimes against humanity in connection with his years-long war on drugs.",
+      "why_it_matters": "The trial tests whether international courts can hold former leaders to account, in a country that is a key US treaty ally.",
+      "region": "Asia",
+      "topics": [
+        "crime-justice",
+        "asia"
+      ],
+      "entities": [
+        "Rodrigo Duterte",
+        "International Criminal Court",
+        "Philippines"
+      ],
+      "importance": 3,
+      "follows": null,
+      "storyline_id": null,
+      "published_at": "2026-11-30T10:00:00.000Z",
+      "sources": [
+        {
+          "outlet": "NPR",
+          "title": "Can Duterte's 'drug war' trial restore faith in international justice?",
+          "url": "https://www.npr.org/2026/11/30/nx-s1-6051040/duterte-drug-war-trial-international-justice"
+        }
+      ],
+      "has_article": true
+    },
+    {
+      "id": "2026-12-01T03-c20",
+      "drop": "2026-12-01T03",
+      "headline": "Indonesia's Prabowo alleges ex-police chief plotted to kill him",
+      "summary": "In a televised speech, President Prabowo claimed police Gen. Listyo Sigit Prabowo and others sought to protect corrupt interests and prevent his administration from taking office. NPR reports the allegation without independent confirmation.",
+      "why_it_matters": "Treason claims at the top of Indonesia's government raise stability questions in the world's largest Muslim-majority democracy and a US partner.",
+      "region": "Asia",
+      "topics": [
+        "asia",
+        "geopolitics"
+      ],
+      "entities": [
+        "Prabowo Subianto",
+        "Indonesia"
+      ],
+      "importance": 2,
+      "follows": null,
+      "storyline_id": null,
+      "published_at": "2026-11-30T15:52:50.000Z",
+      "sources": [
+        {
+          "outlet": "NPR",
+          "title": "Prabowo alleges Indonesia's former police chief wanted to kill him in a treason plot",
+          "url": "https://www.npr.org/2026/11/30/g-s1-156174/prabowo-alleges-indonesias-former-police-chief-wanted-to-kill-him-in-a-treason-plot"
+        }
+      ],
+      "has_article": true
+    },
+    {
+      "id": "2026-12-01T03-c21",
+      "drop": "2026-12-01T03",
+      "headline": "Former Syrian general tied to Austin Tice case arrested in Lebanon",
+      "summary": "Bassam al-Hassan, a former Syrian general wanted for crimes against humanity and involved in the kidnapping of missing American journalist Austin Tice, has been arrested in Lebanon, NPR reports.",
+      "why_it_matters": "The arrest could bring answers on the fate of Tice, a US citizen missing since 2012, and accountability for Syrian war crimes.",
+      "region": "Middle East",
+      "topics": [
+        "crime-justice",
+        "middle-east"
+      ],
+      "entities": [
+        "Bassam al-Hassan",
+        "Austin Tice",
+        "Lebanon"
+      ],
+      "importance": 3,
+      "follows": null,
+      "storyline_id": null,
+      "published_at": "2026-11-30T20:46:16.000Z",
+      "sources": [
+        {
+          "outlet": "NPR",
+          "title": "Former Syrian general wanted for crimes against humanity arrested in Lebanon",
+          "url": "https://www.npr.org/2026/11/30/nx-s1-6058220/syria-general-hassan-arrest-austin-tice"
+        }
+      ],
+      "has_article": true
+    },
+    {
+      "id": "2026-12-01T03-c22",
+      "drop": "2026-12-01T03",
+      "headline": "Fed expected to raise rates again as AI-driven stocks wobble",
+      "summary": "Axios says elevated inflation is America's predominant economic problem, making a hike likely at the Dec. 9 meeting even as Wall Street wobbles. Bloomberg says traders await US jobs data that will shape the rate path beyond December.",
+      "why_it_matters": "Higher rates keep mortgage and loan costs elevated for households and businesses.",
+      "region": "US",
+      "topics": [
+        "fed-rates",
+        "economy",
+        "markets"
+      ],
+      "entities": [
+        "Federal Reserve"
+      ],
+      "importance": 4,
+      "follows": null,
+      "storyline_id": "sl-fed-warsh",
+      "published_at": "2026-11-30T16:55:13.000Z",
+      "sources": [
+        {
+          "outlet": "Axios",
+          "title": "What a wobbling stock market means for Fed rate hikes",
+          "url": "https://www.axios.com/2026/11/30/ai-fed-rates-monetary-policy"
+        },
+        {
+          "outlet": "Bloomberg",
+          "title": "Gold Declines as Rate-Hike Bets Offset Stock-Driven Recovery",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-01/gold-holds-drop-as-rate-hike-bets-offset-equity-driven-recovery"
+        }
+      ],
+      "has_article": false
+    },
+    {
+      "id": "2026-12-01T03-c23",
+      "drop": "2026-12-01T03",
+      "headline": "Holiday spending on pace for records; White House cites strong economy",
+      "summary": "NPR reports Thanksgiving weekend data show holiday spending on track to break records. The White House pointed to packed airports and record Black Friday sales as evidence of a booming economy; Axios describes an economy that has overheated, with elevated inflation.",
+      "why_it_matters": "Strong spending supports growth and jobs but can keep price pressures and interest rates high for consumers.",
+      "region": "US",
+      "topics": [
+        "economy",
+        "markets"
+      ],
+      "entities": [
+        "White House"
+      ],
+      "importance": 3,
+      "follows": null,
+      "storyline_id": null,
+      "published_at": "2026-11-30T09:38:09.000Z",
+      "sources": [
+        {
+          "outlet": "NPR",
+          "title": "Holiday season spending expected to break records",
+          "url": "https://www.npr.org/2026/11/30/nx-s1-6057153/holiday-season-spending-expected-to-break-records"
+        },
+        {
+          "outlet": "Washington Examiner",
+          "title": "White House touts Thanksgiving travel, record Black Friday sales as evidence of ‘roaring’ Trump economy",
+          "url": "https://www.washingtonexaminer.com/news/white-house/4818284/white-house-thanksgiving-travel-black-friday-trump-economy/"
+        },
+        {
+          "outlet": "Axios",
+          "title": "What a wobbling stock market means for Fed rate hikes",
+          "url": "https://www.axios.com/2026/11/30/ai-fed-rates-monetary-policy"
+        }
+      ],
+      "has_article": true
+    },
+    {
+      "id": "2026-12-01T03-c24",
+      "drop": "2026-12-01T03",
+      "headline": "Congress has under two weeks to avoid shutdown; hemp ban looms",
+      "summary": "Government funding runs out in less than two weeks. Senate Republicans must decide what to do about intoxicating hemp products; Fox reports a GOP split, with Sen. Tim Sheehy warning that Montana farmers and veterans using CBD could lose access Dec. 11.",
+      "why_it_matters": "A shutdown would disrupt federal services and pay, and the hemp rules could remove THC and CBD products from store shelves.",
+      "region": "US",
+      "topics": [
+        "us-politics",
+        "policy-regulation"
+      ],
+      "entities": [
+        "Congress",
+        "Tim Sheehy",
+        "Donald Trump"
+      ],
+      "importance": 3,
+      "follows": null,
+      "storyline_id": null,
+      "published_at": "2026-11-30T12:20:11.000Z",
+      "sources": [
+        {
+          "outlet": "NPR",
+          "title": "Spain's conservative party wins election. And, Congress has 2 weeks to avoid shutdown",
+          "url": "https://www.npr.org/2026/11/30/g-s1-156164/up-first-newsletter-congress-spain-elections-holiday-shopping"
+        },
+        {
+          "outlet": "The Hill",
+          "title": "GOP hemp fight looms",
+          "url": "https://thehill.com/newsletters/healthcare/6249886-gop-hemp-fight-looms/"
+        },
+        {
+          "outlet": "Fox News",
+          "title": "Trump allies clash over hemp crackdown that could yank THC gummies and drinks off shelves",
+          "url": "https://www.foxnews.com/politics/trump-allies-clash-hemp-crackdown-yank-thc-gummies-drinks-shelves"
+        }
+      ],
+      "has_article": true
+    },
+    {
+      "id": "2026-12-01T03-c25",
+      "drop": "2026-12-01T03",
+      "headline": "House weighs procedural vote on sweeping permitting reform bill",
+      "summary": "The Senate passed the Bipartisan American Affordability and Jobs Act with little debate. A House rule vote Tuesday is uncertain; environmental, tribal and public-health groups urge the House to improve or kill it, NPR reports.",
+      "why_it_matters": "The bill could speed pipelines, renewable projects and highways, while critics say it weakens environmental review.",
+      "region": "US",
+      "topics": [
+        "policy-regulation",
+        "energy",
+        "us-politics"
+      ],
+      "entities": [
+        "House of Representatives",
+        "Senate",
+        "Chip Roy"
+      ],
+      "importance": 3,
+      "follows": null,
+      "storyline_id": null,
+      "published_at": "2026-11-30T12:29:59.000Z",
+      "sources": [
+        {
+          "outlet": "NPR",
+          "title": "Unpacking BAAJA, the permitting reform bill that both sides say will reshape the U.S.",
+          "url": "https://www.npr.org/2026/11/30/nx-s1-6054091/baaja-permitting-reform-bill-controversy"
+        },
+        {
+          "outlet": "The Hill",
+          "title": "Swing votes on procedural rule for permitting reform bill up in the air",
+          "url": "https://thehill.com/homenews/house/6250074-house-permitting-reform-bill-uncertainty/"
+        },
+        {
+          "outlet": "Washington Examiner",
+          "title": "Vote denied for Chip Roy’s amendments on environment and transmission provisions in permitting bill",
+          "url": "https://www.washingtonexaminer.com/policy/energy-and-environment/4818290/vote-denied-chip-roy-amendment-permitting-bill/"
+        }
+      ],
+      "has_article": true
+    },
+    {
+      "id": "2026-12-01T03-c26",
+      "drop": "2026-12-01T03",
+      "headline": "Van Hollen challenges Schumer for Senate Democratic leader",
+      "summary": "Sen. Chris Van Hollen circulated a memo laying out the changes he would make as majority leader and said he is running to chart a new path for Democrats. Senate Democrats choose a leader ahead of taking control in January.",
+      "why_it_matters": "The vote will set the Senate agenda and the party's strategy against the Trump administration.",
+      "region": "US",
+      "topics": [
+        "us-politics"
+      ],
+      "entities": [
+        "Chris Van Hollen",
+        "Chuck Schumer",
+        "Senate Democrats"
+      ],
+      "importance": 3,
+      "follows": null,
+      "storyline_id": "sl-midterms-2026",
+      "published_at": "2026-11-30T12:01:35.000Z",
+      "sources": [
+        {
+          "outlet": "Fox News",
+          "title": "Eying Senate Dem leadership slot, Van Hollen says he's 'running to chart a new path for Democrats'",
+          "url": "https://www.foxnews.com/politics/van-hollen-running-chart-new-path-democrats"
+        },
+        {
+          "outlet": "The Hill",
+          "title": "Van Hollen memo lays out reforms he would make as Senate majority leader",
+          "url": "https://thehill.com/homenews/senate/6249791-van-hollen-leadership-memo/"
+        },
+        {
+          "outlet": "NPR",
+          "title": "What does a Senate majority leader actually do anyway?",
+          "url": "https://www.npr.org/2026/11/30/nx-s1-6045928/senate-majority-leader-chuck-schumer-chris-van-hollen"
+        }
+      ],
+      "has_article": true
+    },
+    {
+      "id": "2026-12-01T03-c27",
+      "drop": "2026-12-01T03",
+      "headline": "Freedom Caucus members threaten revolt against Jim Jordan",
+      "summary": "Axios reports House Republicans are heading toward a rules fight that could fracture incoming Minority Leader Jim Jordan's conference. Some Freedom Caucus members, a group Jordan co-founded, are already threatening to revolt.",
+      "why_it_matters": "Division inside the House GOP affects its ability to oppose Democrats and shapes fights over spending and oversight.",
+      "region": "US",
+      "topics": [
+        "us-politics"
+      ],
+      "entities": [
+        "Jim Jordan",
+        "House Freedom Caucus"
+      ],
+      "importance": 2,
+      "follows": null,
+      "storyline_id": "sl-midterms-2026",
+      "published_at": "2026-12-01T00:36:40.000Z",
+      "sources": [
+        {
+          "outlet": "Axios",
+          "title": "Jim Jordan faces a revolt from his own Freedom Caucus",
+          "url": "https://www.axios.com/2026/12/01/jim-jordan-house-freedom-caucus-rules-vote"
+        }
+      ],
+      "has_article": false
+    },
+    {
+      "id": "2026-12-01T03-c28",
+      "drop": "2026-12-01T03",
+      "headline": "Supreme Court to hear challenges to AR-15 bans Wednesday",
+      "summary": "The court will consider whether Americans have a constitutional right to own AR-15s and other semiautomatic rifles, and what power states have to make their own judgments about such weapons, in two cases.",
+      "why_it_matters": "A ruling could expand Second Amendment protections or uphold state bans, reshaping gun laws nationwide.",
+      "region": "US",
+      "topics": [
+        "courts",
+        "policy-regulation"
+      ],
+      "entities": [
+        "Supreme Court"
+      ],
+      "importance": 4,
+      "follows": null,
+      "storyline_id": null,
+      "published_at": "2026-11-30T13:38:52.000Z",
+      "sources": [
+        {
+          "outlet": "Axios",
+          "title": "What's at stake in the Supreme Court's review of AR-15 bans",
+          "url": "https://www.axios.com/2026/11/30/supreme-court-ar-15-assault-weapons-bans"
+        },
+        {
+          "outlet": "NPR",
+          "title": "The Supreme Court case that could change America's gun laws",
+          "url": "https://www.npr.org/2026/11/30/g-s1-155272/supreme-court-gun-laws"
+        }
+      ],
+      "has_article": false
+    },
+    {
+      "id": "2026-12-01T03-c29",
+      "drop": "2026-12-01T03",
+      "headline": "Supreme Court weighs whether revoked asylum blocks a green card",
+      "summary": "Justices sharply questioned lawyers for two noncitizens whose asylum status was revoked but who argue they can still pursue lawful permanent residency, in the first of several key immigration cases this term, the Washington Examiner reports.",
+      "why_it_matters": "The ruling could decide whether thousands of immigrants lose a path to permanent residence.",
+      "region": "US",
+      "topics": [
+        "courts",
+        "policy-regulation"
+      ],
+      "entities": [
+        "Supreme Court"
+      ],
+      "importance": 2,
+      "follows": null,
+      "storyline_id": null,
+      "published_at": "2026-11-30T22:43:46.000Z",
+      "sources": [
+        {
+          "outlet": "Washington Examiner",
+          "title": "Supreme Court grapples with whether revoked asylum status derails an immigrant’s ability to get a green card",
+          "url": "https://www.washingtonexaminer.com/news/supreme-court/4817392/supreme-court-grapples-with-whether-revoked-asylum-status-derails-immigrant-ability-to-get-green-card/"
+        }
+      ],
+      "has_article": false
+    },
+    {
+      "id": "2026-12-01T03-c30",
+      "drop": "2026-12-01T03",
+      "headline": "Judge pauses firing squad execution of Fort Hood shooter",
+      "summary": "A federal judge in Kansas halted the Dec. 3 execution of Nidal Hasan, who killed 13 in a 2009 attack. Hasan plans a habeas petition citing 'unlawful command influence'; the Guardian says Trump officials are moving to appeal.",
+      "why_it_matters": "It would be a rare military death sentence carried out, and the dispute tests the government's execution plans.",
+      "region": "US",
+      "topics": [
+        "crime-justice",
+        "courts"
+      ],
+      "entities": [
+        "Nidal Hasan"
+      ],
+      "importance": 3,
+      "follows": null,
+      "storyline_id": null,
+      "published_at": "2026-11-30T23:34:17.000Z",
+      "sources": [
+        {
+          "outlet": "BBC",
+          "title": "US judge pauses planned firing squad execution of Fort Hood attacker",
+          "url": "https://www.bbc.co.uk/news/articles/cw30gv1myq3vo?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "outlet": "The Guardian",
+          "title": "Federal judge pauses planned firing-squad execution of Fort Hood shooter",
+          "url": "https://www.theguardian.com/us-news/2026/nov/30/federal-judge-pauses-firing-squad-execution-fort-hood-shooter"
+        }
+      ],
+      "has_article": true
+    },
+    {
+      "id": "2026-12-01T03-c31",
+      "drop": "2026-12-01T03",
+      "headline": "Judge rules Georgetown scholar Badar Khan Suri can be deported",
+      "summary": "An immigration judge ruled the researcher can be deported. The Trump administration accuses him of spreading Hamas propaganda and promoting antisemitism; he is the subject of several legal challenges, Al Jazeera reports.",
+      "why_it_matters": "The case tests how far the government can go in deporting foreign academics over speech.",
+      "region": "US",
+      "topics": [
+        "courts",
+        "policy-regulation"
+      ],
+      "entities": [
+        "Badar Khan Suri",
+        "Georgetown University",
+        "Trump administration"
+      ],
+      "importance": 3,
+      "follows": null,
+      "storyline_id": null,
+      "published_at": "2026-11-30T20:51:35.000Z",
+      "sources": [
+        {
+          "outlet": "Al Jazeera",
+          "title": "US judge rules pro-Palestinian scholar Badar Khan Suri can be deported",
+          "url": "https://www.aljazeera.com/news/2026/11/30/us-judge-rules-pro-palestinian-scholar-badar-khan-suri-can-be-deported?traffic_source=rss"
+        },
+        {
+          "outlet": "Washington Examiner",
+          "title": "Immigration judge clears way for deportation of Georgetown scholar accused of spreading Hamas propaganda",
+          "url": "https://www.washingtonexaminer.com/policy/immigration/4817806/immigration-judge-ruling-georgetown-scholar-badar-khan-suri-hamas-propaganda/"
+        }
+      ],
+      "has_article": true
+    },
+    {
+      "id": "2026-12-01T03-c32",
+      "drop": "2026-12-01T03",
+      "headline": "US strike on Caribbean boat kills six; toll above 240",
+      "summary": "US Southern Command says the speedboat operated on established narco-trafficking routes. The Hill puts the total death toll from the strikes at 250, while the Guardian says more than 240.",
+      "why_it_matters": "The campaign of lethal strikes is a major, legally contested use of US military force that lawmakers continue to debate.",
+      "region": "Americas",
+      "topics": [
+        "latin-america",
+        "defense"
+      ],
+      "entities": [
+        "Southern Command",
+        "Caribbean"
+      ],
+      "importance": 3,
+      "follows": null,
+      "storyline_id": null,
+      "published_at": "2026-12-01T00:59:09.000Z",
+      "sources": [
+        {
+          "outlet": "The Guardian",
+          "title": "US military kills six people in latest strike on boat in Caribbean",
+          "url": "https://www.theguardian.com/us-news/2026/nov/30/us-military-caribbean-boat-strike"
+        },
+        {
+          "outlet": "The Hill",
+          "title": "US military blows up another alleged drug trafficking boat, raising death toll to 250",
+          "url": "https://thehill.com/policy/defense/6250040-us-military-destroys-drug-speedboat/"
+        }
+      ],
+      "has_article": true
+    },
+    {
+      "id": "2026-12-01T03-c33",
+      "drop": "2026-12-01T03",
+      "headline": "Sara Brenner named acting FDA commissioner",
+      "summary": "HHS Secretary Robert F. Kennedy Jr. announced Brenner, a self-described 'MAHA Mom' and Kennedy ally, will lead the FDA two weeks after Trump withdrew his nominee. Kyle Diamantas exits; Fox says an oncologist will lead the drug division.",
+      "why_it_matters": "The FDA decides which drugs and vaccines Americans can use, so its leadership shapes health policy.",
+      "region": "US",
+      "topics": [
+        "health",
+        "policy-regulation"
+      ],
+      "entities": [
+        "Sara Brenner",
+        "Robert F. Kennedy Jr.",
+        "Food and Drug Administration"
+      ],
+      "importance": 3,
+      "follows": null,
+      "storyline_id": null,
+      "published_at": "2026-12-01T01:41:25.000Z",
+      "sources": [
+        {
+          "outlet": "The Guardian",
+          "title": "Former RFK Jr adviser Sara Brenner named acting FDA commissioner",
+          "url": "https://www.theguardian.com/us-news/2026/nov/30/sara-brenner-fda-chair"
+        },
+        {
+          "outlet": "The Hill",
+          "title": "Trump administration names self-described ‘MAHA Mom’ as acting FDA chief",
+          "url": "https://thehill.com/homenews/administration/6250076-brenner-to-lead-fda/"
+        },
+        {
+          "outlet": "Fox News",
+          "title": "RFK Jr. names new acting FDA chief and picks oncologist to lead drug division in push for MAHA agenda",
+          "url": "https://www.foxnews.com/politics/rfk-jr-names-acting-fda-chief-picks-oncologist-lead-drug-division-push-maha-agenda"
+        }
+      ],
+      "has_article": true
+    },
+    {
+      "id": "2026-12-01T03-c34",
+      "drop": "2026-12-01T03",
+      "headline": "Ebola outbreak in eastern Congo reaches 6,000 deaths",
+      "summary": "At least 6,000 people have died in the fast-moving Ebola outbreak in eastern Congo as health workers endure attacks and misinformation, STAT reports.",
+      "why_it_matters": "A large outbreak with attacks on responders raises the risk of regional spread and tests global health capacity.",
+      "region": "Africa",
+      "topics": [
+        "health",
+        "africa"
+      ],
+      "entities": [
+        "Congo",
+        "Ebola"
+      ],
+      "importance": 4,
+      "follows": null,
+      "storyline_id": null,
+      "published_at": "2026-11-30T16:30:16.000Z",
+      "sources": [
+        {
+          "outlet": "STAT",
+          "title": "Deaths in Congo’s Ebola outbreak reach 6,000 as health workers endure attacks",
+          "url": "https://www.statnews.com/2026/11/30/ebola-outbreak-congo-6000-deaths-health-worker-attacks/?utm_campaign=rss"
+        }
+      ],
+      "has_article": true
+    },
+    {
+      "id": "2026-12-01T03-c35",
+      "drop": "2026-12-01T03",
+      "headline": "Summit says lung cancer drug beat Keytruda in head-to-head trial",
+      "summary": "Summit Therapeutics said ivonescimab beat Merck's Keytruda for the first time in a head-to-head lung cancer study run outside China, helping patients live longer without progression. MarketWatch says the stock jumped 92%.",
+      "why_it_matters": "Keytruda is a top-selling cancer drug; a better option could change treatment and spending for lung cancer patients.",
+      "region": "US",
+      "topics": [
+        "health",
+        "markets"
+      ],
+      "entities": [
+        "Summit Therapeutics",
+        "Merck"
+      ],
+      "importance": 2,
+      "follows": null,
+      "storyline_id": null,
+      "published_at": "2026-11-30T13:05:02.000Z",
+      "sources": [
+        {
+          "outlet": "STAT",
+          "title": "STAT+: Summit Therapeutics says lung cancer drug surpassed Keytruda in global head-to-head trial",
+          "url": "https://www.statnews.com/2026/11/30/summit-therapeutics-drug-lung-cancer-keytruda-results/?utm_campaign=rss"
+        },
+        {
+          "outlet": "MarketWatch",
+          "title": "This biotech’s stock rocketed 92% after lung-cancer drug outperforms Merck’s Keytruda",
+          "url": "https://www.marketwatch.com/story/this-biotechs-stock-rocketed-68-after-lung-cancer-drug-outperforms-mercks-keytruda-3e0823c6?mod=mw_rss_topstories"
+        }
+      ],
+      "has_article": false
+    },
+    {
+      "id": "2026-12-01T03-c36",
+      "drop": "2026-12-01T03",
+      "headline": "Los Angeles braces for life-threatening storm and flash floods",
+      "summary": "Southern California is under flash flood warnings as a powerful storm brings heavy rain and gusty winds from Monday evening, days after an earthquake and record-high tidal waves. Residents have received evacuation warnings.",
+      "why_it_matters": "Flooding and debris flows threaten lives and property in the nation's second-largest city.",
+      "region": "US",
+      "topics": [
+        "climate",
+        "science"
+      ],
+      "entities": [
+        "Los Angeles",
+        "California"
+      ],
+      "importance": 3,
+      "follows": null,
+      "storyline_id": null,
+      "published_at": "2026-11-30T19:27:23.000Z",
+      "sources": [
+        {
+          "outlet": "BBC",
+          "title": "Los Angeles braces for 'life-threatening' storms and flash floods",
+          "url": "https://www.bbc.co.uk/news/articles/cvze760e47ddo?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "outlet": "Al Jazeera",
+          "title": "Los Angeles residents receive evacuation warnings ahead of US winter storm",
+          "url": "https://www.aljazeera.com/news/2026/11/30/los-angeles-residents-receive-evacuation-warnings-ahead-of-us-winter-storm?traffic_source=rss"
+        }
+      ],
+      "has_article": true
+    },
+    {
+      "id": "2026-12-01T03-c37",
+      "drop": "2026-12-01T03",
+      "headline": "Canada and UK report AI-enabled cyberattacks on government systems",
+      "summary": "Canada detected unauthorized activity in its networks apparently involving AI tools and warned some public websites may go offline. The UK called a hack on its welfare department AI-enabled. Axios says the FBI is launching a program against AI-driven attacks.",
+      "why_it_matters": "AI-driven hacking is escalating against governments, utilities and schools, including the College Board, which is probing a possible breach.",
+      "region": "Global",
+      "topics": [
+        "cybersecurity",
+        "ai"
+      ],
+      "entities": [
+        "Canada",
+        "FBI",
+        "College Board"
+      ],
+      "importance": 4,
+      "follows": null,
+      "storyline_id": null,
+      "published_at": "2026-11-30T17:28:24.000Z",
+      "sources": [
+        {
+          "outlet": "The Guardian",
+          "title": "Canada warns some public websites may go offline after detecting AI enabled cyber attack",
+          "url": "https://www.theguardian.com/world/2026/dec/01/canada-public-websites-warning-after-detecting-ai-cyber-attack"
+        },
+        {
+          "outlet": "TechCrunch",
+          "title": "UK says cyberattack on pensions department was ‘AI-enabled’",
+          "url": "https://techcrunch.com/2026/11/30/uk-says-cyberattack-on-welfare-department-was-ai-enabled/"
+        },
+        {
+          "outlet": "Axios",
+          "title": "Exclusive: New FBI program targets AI cyberattacks",
+          "url": "https://www.axios.com/2026/11/30/fbi-program-ai-cyberattacks"
+        }
+      ],
+      "has_article": true
+    },
+    {
+      "id": "2026-12-01T03-c38",
+      "drop": "2026-12-01T03",
+      "headline": "Trump-linked crypto ventures under strain as WLFI token sinks",
+      "summary": "The FT says World Liberty Financial's WLFI token fell 69% in a week to a record low; CNBC says lenders had under $10 to withdraw from a $105 million pool. The FT also reports Trump Media sold bitcoin to fund a $1 billion debt payoff.",
+      "why_it_matters": "The Trump family's crypto holdings raise questions about conflicts of interest and risk for retail investors.",
+      "region": "US",
+      "topics": [
+        "markets",
+        "us-politics"
+      ],
+      "entities": [
+        "World Liberty Financial",
+        "Trump Media & Technology Group"
+      ],
+      "importance": 3,
+      "follows": null,
+      "storyline_id": null,
+      "published_at": "2026-11-30T14:53:05.000Z",
+      "sources": [
+        {
+          "outlet": "Financial Times",
+          "title": "Trump family’s WLFI token sinks to record low amid scrutiny of financing",
+          "url": "https://www.ft.com/content/e88ef6dd-2cfe-425e-9e27-e8927443e031?syn-25a6b1a6=1"
+        },
+        {
+          "outlet": "CNBC",
+          "title": "Trump-backed World Liberty had a $105 million crypto pool that now leaves lenders with almost nothing",
+          "url": "https://www.cnbc.com/2026/11/30/world-liberty-crypto-pool-lender-withdrawal-crunch.html"
+        },
+        {
+          "outlet": "Financial Times",
+          "title": "Trump media group dumps bitcoin to fund $1bn debt pay-off",
+          "url": "https://www.ft.com/content/c455b305-becb-4974-97cc-362f36b5b5d3?syn-25a6b1a6=1"
+        }
+      ],
+      "has_article": true
+    },
+    {
+      "id": "2026-12-01T03-c39",
+      "drop": "2026-12-01T03",
+      "headline": "Amazon launches AI word processor, spreadsheet and slides apps",
+      "summary": "Amazon announced AI-powered alternatives to Microsoft's Word, Excel and PowerPoint, as Microsoft's Azure has gained ground on Amazon Web Services. Ars Technica says AI agents can edit and comment on documents.",
+      "why_it_matters": "It adds competition in workplace software and shows how AI agents are being built into everyday office tools.",
+      "region": "US",
+      "topics": [
+        "big-tech",
+        "ai"
+      ],
+      "entities": [
+        "Amazon",
+        "Microsoft"
+      ],
+      "importance": 2,
+      "follows": null,
+      "storyline_id": null,
+      "published_at": "2026-11-30T20:13:36.000Z",
+      "sources": [
+        {
+          "outlet": "CNBC",
+          "title": "Amazon unveils AI-powered word processor, spreadsheet apps to challenge Microsoft",
+          "url": "https://www.cnbc.com/2026/11/30/aws-quick-docs-sheets-slides-microsoft.html"
+        },
+        {
+          "outlet": "Ars Technica",
+          "title": "Amazon takes another shot at productivity software, this time with AI agents",
+          "url": "https://arstechnica.com/information-technology/2026/11/amazon-takes-another-shot-at-productivity-software-this-time-with-ai-agents/"
+        }
+      ],
+      "has_article": true
+    },
+    {
+      "id": "2026-12-01T03-c40",
+      "drop": "2026-12-01T03",
+      "headline": "Pentagon weighs $15 billion loan to startup tied to Trump Jr.",
+      "summary": "If approved, the money would go to Hadrian Automation to build factories for defense production. Defense One reports the company recently received a major investment from Donald Trump Jr.'s venture-capital firm.",
+      "why_it_matters": "A historic taxpayer-backed loan to a politically connected firm will draw scrutiny over procurement and conflicts of interest.",
+      "region": "US",
+      "topics": [
+        "defense",
+        "startups-vc"
+      ],
+      "entities": [
+        "Hadrian Automation",
+        "Pentagon",
+        "Donald Trump Jr."
+      ],
+      "importance": 2,
+      "follows": null,
+      "storyline_id": null,
+      "published_at": "2026-11-30T21:30:25.000Z",
+      "sources": [
+        {
+          "outlet": "Defense One",
+          "title": "Startup tied to Donald Trump Jr. could get historic $15B Pentagon loan",
+          "url": "https://www.defenseone.com/business/2026/11/startup-trump-loan-pentagon/417466/"
+        }
+      ],
+      "has_article": true
+    },
+    {
+      "id": "2026-12-01T03-c41",
+      "drop": "2026-12-01T03",
+      "headline": "Asian central banks lean toward tighter policy",
+      "summary": "India's economy grew 7.9%, giving its central bank room to hike. Bank of Japan Governor Ueda flagged monthly core inflation could exceed 3% in 2027. South Korea's swap curve inverted as traders bet its tightening is nearing an end.",
+      "why_it_matters": "Rate moves abroad influence global bond yields and the dollar, which feed into US borrowing costs.",
+      "region": "Asia",
+      "topics": [
+        "economy",
+        "asia"
+      ],
+      "entities": [
+        "Reserve Bank of India",
+        "Bank of Japan",
+        "Kazuo Ueda"
+      ],
+      "importance": 2,
+      "follows": null,
+      "storyline_id": null,
+      "published_at": "2026-11-30T06:43:14.000Z",
+      "sources": [
+        {
+          "outlet": "CNBC",
+          "title": "India’s economy expands 7.9%, making room for a central bank rate hike",
+          "url": "https://www.cnbc.com/2026/11/30/india-gdp-q2-growth-economy.html"
+        },
+        {
+          "outlet": "CNBC",
+          "title": "Bank of Japan flags monthly core inflation could exceed 3% in 2027, raising rate hike expectations",
+          "url": "https://www.cnbc.com/2026/11/30/japan-inflation-boj-kazuo-ueda.html"
+        },
+        {
+          "outlet": "Bloomberg",
+          "title": "Korea Swap Curve Inverts First Time in Two Years on Rate Bets",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-01/korea-swap-curve-inverts-first-time-in-two-years-on-rate-bets"
+        }
+      ],
+      "has_article": true
+    },
+    {
+      "id": "2026-12-01T03-c42",
+      "drop": "2026-12-01T03",
+      "headline": "Stocks close a volatile November; cybersecurity shares rally",
+      "summary": "MarketWatch says November was marked by market mood swings, with AppLovin up 79% among S&P 500 winners. Cybersecurity stocks rallied Monday amid AI encryption rumors that analysts called possibly premature. December is typically a good month for stocks, MarketWatch notes.",
+      "why_it_matters": "Swings in AI-linked stocks affect retirement accounts and index funds that many Americans hold.",
+      "region": "US",
+      "topics": [
+        "markets",
+        "economy"
+      ],
+      "entities": [
+        "S&P 500",
+        "AppLovin"
+      ],
+      "importance": 3,
+      "follows": null,
+      "storyline_id": null,
+      "published_at": "2026-11-30T21:50:00.000Z",
+      "sources": [
+        {
+          "outlet": "MarketWatch",
+          "title": "These were the worst-performing stocks during a November marked by market mood swings",
+          "url": "https://www.marketwatch.com/story/these-were-the-worst-performing-stocks-during-a-november-marked-by-market-mood-swings-31df505f?mod=mw_rss_topstories"
+        },
+        {
+          "outlet": "MarketWatch",
+          "title": "Has AI cracked digital encryption? Cybersecurity stocks are soaring, but the situation isn’t so clear.",
+          "url": "https://www.marketwatch.com/story/has-ai-cracked-digital-encryption-cybersecurity-stocks-are-soaring-but-the-situation-isnt-so-clear-c38c4743?mod=mw_rss_topstories"
+        },
+        {
+          "outlet": "MarketWatch",
+          "title": "Will stocks go up in December? What history shows for the Dow, S&P 500 and Nasdaq.",
+          "url": "https://www.marketwatch.com/story/will-stocks-go-up-in-december-what-history-shows-for-the-dow-s-p-500-and-nasdaq-2dd8622a?mod=mw_rss_topstories"
+        }
+      ],
+      "has_article": false
+    },
+    {
+      "id": "2026-12-01T03-c43",
+      "drop": "2026-12-01T03",
+      "headline": "Yuan hits four-year high as Chinese margin buying surges",
+      "summary": "The yuan's advance to a four-year high against the dollar has put the focus on the People's Bank of China's currency tools. Separately, Chinese margin purchases rose at the fastest pace since 2024 after easier borrowing rules.",
+      "why_it_matters": "A stronger yuan and bullish Chinese investors affect US import prices, trade tensions and global markets.",
+      "region": "Asia",
+      "topics": [
+        "markets",
+        "china"
+      ],
+      "entities": [
+        "People's Bank of China",
+        "China"
+      ],
+      "importance": 2,
+      "follows": null,
+      "storyline_id": null,
+      "published_at": "2026-12-01T00:49:43.000Z",
+      "sources": [
+        {
+          "outlet": "Bloomberg",
+          "title": "How China Manages the Yuan: Exchange Rates, Currency Tools Explained",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-01/how-china-manages-the-yuan-exchange-rates-currency-tools-explained"
+        },
+        {
+          "outlet": "Bloomberg",
+          "title": "Chinese Stock Margin Purchases Rise at Fastest Pace Since 2024",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-01/chinese-stock-margin-purchases-rise-at-fastest-pace-since-2024"
+        }
+      ],
+      "has_article": false
+    },
+    {
+      "id": "2026-12-01T03-c44",
+      "drop": "2026-12-01T03",
+      "headline": "House report accuses CIA of secrecy over JFK assassination",
+      "summary": "A House Oversight task force report accuses the CIA of decades of secrecy over the 1963 assassination, following Trump's order to release classified documents. Fox says it claims officials hid years of surveillance on Lee Harvey Oswald.",
+      "why_it_matters": "It bears on public trust in intelligence agencies and on the long-running demand for answers about the assassination.",
+      "region": "US",
+      "topics": [
+        "us-politics",
+        "policy-regulation"
+      ],
+      "entities": [
+        "CIA",
+        "House Oversight Committee",
+        "John F. Kennedy"
+      ],
+      "importance": 2,
+      "follows": null,
+      "storyline_id": null,
+      "published_at": "2026-11-30T18:55:19.000Z",
+      "sources": [
+        {
+          "outlet": "Fox News",
+          "title": "House task force report accuses CIA of decades-long cover-up surrounding JFK assassination",
+          "url": "https://www.foxnews.com/politics/house-task-force-report-accuses-cia-decades-long-coverup-surrounding-jfk-assassination"
+        },
+        {
+          "outlet": "The Hill",
+          "title": "House report slams CIA for secrecy over JFK assassination",
+          "url": "https://thehill.com/homenews/house/6249771-house-oversight-jfk-report/"
+        }
+      ],
+      "has_article": true
+    },
+    {
+      "id": "2026-12-01T03-c45",
+      "drop": "2026-12-01T03",
+      "headline": "Mississippi governor calls session to redraw state Supreme Court districts",
+      "summary": "Gov. Tate Reeves called lawmakers back to redraw judicial districts, reviving an effort he abandoned earlier this year after the Supreme Court's decision in Louisiana v. Callais, the Washington Examiner reports.",
+      "why_it_matters": "It shows the ripple effects of the Callais ruling on state redistricting and who sits on state courts.",
+      "region": "US",
+      "topics": [
+        "elections",
+        "courts"
+      ],
+      "entities": [
+        "Tate Reeves",
+        "Mississippi"
+      ],
+      "importance": 2,
+      "follows": null,
+      "storyline_id": null,
+      "published_at": "2026-12-01T01:47:55.000Z",
+      "sources": [
+        {
+          "outlet": "Washington Examiner",
+          "title": "Mississippi governor calls special session on state Supreme Court redistricting",
+          "url": "https://www.washingtonexaminer.com/news/campaigns/state/4818296/mississippi-governor-supreme-court-redistricting/"
+        }
+      ],
+      "has_article": false
+    },
+    {
+      "id": "2026-12-01T03-c46",
+      "drop": "2026-12-01T03",
+      "headline": "Boxing reform bill heads to Trump's desk",
+      "summary": "Rep. Brian Jack's Muhammad Ali American Boxing Revival Act creates fighter pay floors, health insurance minimums and a new path for boxing organizations, and is headed to President Trump, Fox News reports.",
+      "why_it_matters": "It would reshape pay and protections for American boxers in one of the country's oldest sports.",
+      "region": "US",
+      "topics": [
+        "culture-sports",
+        "policy-regulation"
+      ],
+      "entities": [
+        "Brian Jack",
+        "Donald Trump"
+      ],
+      "importance": 1,
+      "follows": null,
+      "storyline_id": null,
+      "published_at": "2026-11-30T23:56:53.000Z",
+      "sources": [
+        {
+          "outlet": "Fox News",
+          "title": "One of America's oldest sports faces major shake-up as landmark bill heads to Trump's desk",
+          "url": "https://www.foxnews.com/politics/americas-oldest-sports-faces-major-shake-up-landmark-bill-heads-trumps-desk"
+        }
+      ],
+      "has_article": true
+    },
+    {
+      "id": "2026-12-01T03-c47",
+      "drop": "2026-12-01T03",
+      "headline": "SpaceX denies report Iran used Starlink against US forces",
+      "summary": "SpaceX is demanding a Washington Post retraction over a report that Iran used Starlink against US forces, as scrutiny of its government contracts mounts, CNBC reports.",
+      "why_it_matters": "Starlink is vital to US military and commercial users, so claims of misuse in a war zone bear on national security and contracts.",
+      "region": "US",
+      "topics": [
+        "big-tech",
+        "defense"
+      ],
+      "entities": [
+        "SpaceX",
+        "Starlink",
+        "Elon Musk"
+      ],
+      "importance": 2,
+      "follows": null,
+      "storyline_id": null,
+      "published_at": "2026-11-30T13:35:59.000Z",
+      "sources": [
+        {
+          "outlet": "CNBC",
+          "title": "Musk's SpaceX denies Post report Iran used Starlink against U.S. forces, demands retraction",
+          "url": "https://www.cnbc.com/2026/11/29/elon-musk-spacex-starlink-iran-us-military.html"
+        }
+      ],
+      "has_article": true
+    },
+    {
+      "id": "2026-12-01T03-c48",
+      "drop": "2026-12-01T03",
+      "headline": "Poland's president blocks bills easing abortion limits",
+      "summary": "Poland's president blocked bills that would have allowed abortions in cases of fetal abnormalities and decriminalized assisting someone to obtain one, Al Jazeera reports.",
+      "why_it_matters": "It leaves one of Europe's strictest abortion regimes in place and highlights the split between Poland's president and government.",
+      "region": "Europe",
+      "topics": [
+        "europe",
+        "policy-regulation"
+      ],
+      "entities": [
+        "Poland"
+      ],
+      "importance": 2,
+      "follows": null,
+      "storyline_id": null,
+      "published_at": "2026-11-30T20:54:48.000Z",
+      "sources": [
+        {
+          "outlet": "Al Jazeera",
+          "title": "Poland’s president blocks bid to ease restrictions on abortion",
+          "url": "https://www.aljazeera.com/news/2026/11/30/polands-president-blocks-bid-to-ease-restrictions-on-abortion?traffic_source=rss"
+        }
+      ],
+      "has_article": true
+    },
+    {
+      "id": "2026-12-01T03-c49",
+      "drop": "2026-12-01T03",
+      "headline": "Canada says Keystone XL revival is up to the US",
+      "summary": "Canada's energy minister said reviving the Canada-to-US oil pipeline formerly known as Keystone XL is largely up to officials and executives in the US, Bloomberg reports.",
+      "why_it_matters": "It affects future oil imports and energy infrastructure, and links to Trump's push for more pipelines.",
+      "region": "US",
+      "topics": [
+        "energy",
+        "trade"
+      ],
+      "entities": [
+        "Canada",
+        "Keystone XL",
+        "Donald Trump"
+      ],
+      "importance": 2,
+      "follows": null,
+      "storyline_id": null,
+      "published_at": "2026-12-01T00:25:55.000Z",
+      "sources": [
+        {
+          "outlet": "Bloomberg",
+          "title": "Trump’s Keystone XL Oil Pipeline Revival Dream is Up to the US, Canada Says",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-01/trump-s-keystone-xl-oil-pipeline-revival-dream-is-up-to-the-us-canada-says"
+        }
+      ],
+      "has_article": false
+    }
+  ]
+}

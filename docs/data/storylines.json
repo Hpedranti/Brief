@@ -1,12 +1,12 @@
 {
   "version": 1,
-  "updated_at": "2026-11-10T20:19:20Z",
+  "updated_at": "2026-12-01T03:37:49Z",
   "storylines": [
     {
       "id": "sl-france-unrest",
       "title": "France riots and European unrest",
       "summary": "French cost-of-living protests continue into a sixth week: over 140,000 rallied Saturday, with tear gas in Paris and Lyon and arrests of Yellow Vests who defied a ban. Budget talks are deadlocked; Thursday's strike drew about 600,000, per the interior ministry.",
-      "status": "active",
+      "status": "dormant",
       "first_seen": "2026-10-20",
       "last_updated": "2026-11-07",
       "events": [
@@ -75,11 +75,16 @@
     {
       "id": "sl-ukraine-us-rift",
       "title": "US-Ukraine rift over Starlink and strikes",
-      "summary": "US-mediated trilateral talks opened in Abu Dhabi with Europe attending; the first day lasted nearly four hours and Zelensky called it constructive. Talks resume Wednesday. Zelenskyy warns Russia aims to cut Ukraine in half; Russia rations petrol.",
+      "summary": "US-mediated trilateral talks in Abu Dhabi opened Nov. 10 with Europe attending. Russia struck Kyiv's grid; Britain and France led a Poland drill for a postwar force, and Russian missiles hit Poland as it wrapped.",
       "status": "active",
       "first_seen": "2026-10-16",
-      "last_updated": "2026-11-10",
+      "last_updated": "2026-11-30",
       "events": [
+        {
+          "date": "2026-11-30",
+          "text": "Russian missiles hit Poland as the Ukraine coalition's first major postwar force drill ends; Poland calls it a provocation, Defense News reports.",
+          "url": "https://www.defensenews.com/global/europe/2026/11/30/not-an-accident-russian-missiles-hit-poland-as-ukraines-allies-wrap-first-major-postwar-force-drill/"
+        },
         {
           "date": "2026-11-10",
           "text": "First day of Abu Dhabi talks lasts nearly four hours; Zelensky calls it constructive and talks are expected to resume Wednesday, BBC and NPR report.",
@@ -180,11 +185,16 @@
     {
       "id": "sl-ai-debt-selloff",
       "title": "AI debt worries and market selloff",
-      "summary": "After Democrats won Congress, AI stocks plunged; Monday brought the best day in seven months. SoftBank posted a $7 billion loss. Anthropic set an IPO range of $70-$78 a share, implying up to $1.4 trillion, with pricing expected Nov. 18.",
+      "summary": "AI stocks plunged after Democrats won Congress, then rebounded. SoftBank posted a roughly $7 billion loss. Anthropic set an IPO range of $70-$78 a share, and its shares have since climbed above $100, per CNBC.",
       "status": "active",
       "first_seen": "2026-10-16",
-      "last_updated": "2026-11-10",
+      "last_updated": "2026-11-30",
       "events": [
+        {
+          "date": "2026-11-30",
+          "text": "Anthropic shares climb above $100 for the first time since their debut as Amodei calls for AI curbs, CNBC reports.",
+          "url": "https://www.cnbc.com/2026/11/30/anthropic-delays-ai-model-pretraining-january.html"
+        },
         {
           "date": "2026-11-10",
           "text": "Anthropic sets an IPO range of $70 to $78 a share, implying a valuation up to $1.404 trillion; trading is expected Nov. 19.",
@@ -279,22 +289,22 @@
           "date": "2026-11-06",
           "text": "OpenAI's CFO tells CNBC the company will keep investing in data centers despite election results.",
           "url": "https://www.cnbc.com/2026/11/06/open-ai-data-centers-election.html"
-        },
-        {
-          "date": "2026-11-05",
-          "text": "Japan's Nikkei 225 enters a technical bear market and Seoul's Kospi falls below 5,000 as the AI selloff deepens in Asia, Bloomberg reports.",
-          "url": "https://www.bloomberg.com/news/articles/2026-11-06/japan-s-nikkei-breaks-below-key-60-000-level-on-ai-selloff"
         }
       ]
     },
     {
       "id": "sl-fed-warsh",
       "title": "Fed under Warsh weighs further hikes",
-      "summary": "After a September hike, the Fed held in October. October CPI rose 0.4%, above forecasts, and Treasuries sold off. Governor Waller floated a 50bp hike. Kalshi puts a December 25bp hike at 85%. October payrolls rose 165,000; unemployment is 4.1%.",
+      "summary": "After a September hike, the Fed held in October. October CPI rose 0.4% and payrolls rose 165,000. Kalshi now puts a 25bp hike at the Dec. 9 meeting at 95%; Axios calls inflation the main problem.",
       "status": "active",
       "first_seen": "2026-10-16",
-      "last_updated": "2026-11-10",
+      "last_updated": "2026-11-30",
       "events": [
+        {
+          "date": "2026-11-30",
+          "text": "Axios says elevated inflation is the main US economic problem, making a rate hike likely at the next meeting despite stock-market wobbles.",
+          "url": "https://www.axios.com/2026/11/30/ai-fed-rates-monetary-policy"
+        },
         {
           "date": "2026-11-10",
           "text": "Governor Waller says policymakers should weigh a 50bp hike if inflation fails to slow, the FT reports.",
@@ -370,11 +380,16 @@
     {
       "id": "sl-midterms-2026",
       "title": "2026 midterm elections",
-      "summary": "Democrats won the House, Senate and most governorships. House Republicans elected Jim Jordan minority leader; Senate Republicans paused leadership elections. Hegseth calls Massie's impeachment push a farce as a House vote nears; Miller is chief of staff.",
+      "summary": "Democrats won the House, Senate and most governorships. Republicans chose Jim Jordan as House minority leader and face a Freedom Caucus rules fight; Senate Democrats weigh Schumer versus Van Hollen for majority leader.",
       "status": "active",
       "first_seen": "2026-10-16",
-      "last_updated": "2026-11-10",
+      "last_updated": "2026-11-30",
       "events": [
+        {
+          "date": "2026-11-30",
+          "text": "Sen. Chris Van Hollen circulates a memo of reforms he would make as majority leader in his challenge to Chuck Schumer, The Hill reports.",
+          "url": "https://thehill.com/homenews/senate/6249791-van-hollen-leadership-memo/"
+        },
         {
           "date": "2026-11-10",
           "text": "House Republicans elect Jim Jordan minority leader over Steve Scalise, 106-73; Tom Emmer remains whip.",
@@ -464,22 +479,22 @@
           "date": "2026-11-07",
           "text": "Mary Peltola's campaign sues Alaska for records of rejected absentee ballots in the uncalled Senate race.",
           "url": "https://thehill.com/homenews/campaign/6205934-peltola-campaign-alaska-ballot-lawsuit/"
-        },
-        {
-          "date": "2026-11-06",
-          "text": "Sen. Thom Tillis says Stephen Miller is the 'worst of all possible choices' for chief of staff and Trump needs to rethink it.",
-          "url": "https://thehill.com/homenews/administration/6205824-tillis-slams-trump-miller-hire/"
         }
       ]
     },
     {
       "id": "sl-us-iran-war",
       "title": "US-Iran war and oil prices",
-      "summary": "Trump calls the war effectively over; Rubio says no need for further major combat operations. Iran dismisses this and demands US acceptance of its conditions. Oil fell below $90. A Reuters/Ipsos poll finds 71% want Congress to end the war. Saudi Arabia reports pipeline attacks.",
+      "summary": "Trump called the war effectively over in early November, but Iran dismissed that. Iran now signals it will try to break the US blockade of Hormuz, and a US jet destroyed an Iranian sea drone. Houthi attacks hit Saudi Arabia.",
       "status": "active",
       "first_seen": "2026-10-16",
-      "last_updated": "2026-11-10",
+      "last_updated": "2026-11-30",
       "events": [
+        {
+          "date": "2026-11-30",
+          "text": "A US warplane destroys an Iranian sea drone in the Strait of Hormuz amid mine-clearing efforts; Iran signals it will try to break the US blockade.",
+          "url": "https://www.defensenews.com/news/2026/11/30/us-blows-up-iranian-drone-in-struggle-against-magnetic-mines/"
+        },
         {
           "date": "2026-11-10",
           "text": "Oil falls below $90 as Trump pulls back from threat to strike Iran; Rubio says there is no need for major combat operations.",
@@ -574,11 +589,6 @@
           "date": "2026-11-06",
           "text": "Oil swings as traders weigh diplomatic efforts to de-escalate the Iran war, Bloomberg reports.",
           "url": "https://www.bloomberg.com/news/articles/2026-11-06/oil-declines-on-signs-of-moves-toward-gulf-war-de-escalation"
-        },
-        {
-          "date": "2026-11-06",
-          "text": "Fox News reports Russian documents show a contract for 90 precision-guided missile launchers destined for Iran before the war.",
-          "url": "https://www.foxnews.com/politics/russia-secretly-bolstered-irans-missile-arsenal-before-war-us-records-uncover"
         }
       ]
     },
@@ -586,7 +596,7 @@
       "id": "sl-binance-hack",
       "title": "Binance $6.3 billion hack",
       "summary": "Binance says suspected North Korean hackers used fake job interviews and a tampered installer to steal $6.3 billion, and that 98% of affected assets are replenished. North Korea denies involvement. The CFO is now leaving to pursue a new venture.",
-      "status": "active",
+      "status": "dormant",
       "first_seen": "2026-10-30",
       "last_updated": "2026-11-07",
       "events": [
@@ -635,11 +645,16 @@
     {
       "id": "sl-israel-election",
       "title": "Israel election deadlock",
-      "summary": "President Herzog tasked Gadi Eisenkot with forming a government, giving him 28 days to reach 61 Knesset seats; Netanyahu claims the vote was stolen, though Shin Bet found no foreign interference. The new Knesset was sworn in Tuesday.",
+      "summary": "Herzog tasked Gadi Eisenkot with forming a government, giving him 28 days from Nov. 7. Netanyahu claims the vote was stolen. Trump told Axios Israel should not strike Iran until a stable government exists.",
       "status": "active",
       "first_seen": "2026-11-01",
-      "last_updated": "2026-11-10",
+      "last_updated": "2026-11-30",
       "events": [
+        {
+          "date": "2026-11-30",
+          "text": "Trump tells Axios Israel should not launch new strikes on Iran until it has a stable government with a clear mandate.",
+          "url": "https://www.axios.com/2026/11/30/trump-netanyahu-iran-strikes-new-government"
+        },
         {
           "date": "2026-11-10",
           "text": "New Knesset is sworn in Tuesday, giving opposition a chance at some levers of power; Shin Bet reportedly finds no foreign election interference.",
@@ -705,11 +720,16 @@
     {
       "id": "sl-nvidia-huang",
       "title": "Nvidia CEO Huang spy scandal",
-      "summary": "Nvidia's board is investigating CEO Jensen Huang over his affair with Alice Huang, an alleged Chinese spy tied to Megaspeed, and has hired Wachtell Lipton to lead the probe. Trump says the FBI is looking into it; shareholders have sued.",
+      "summary": "Nvidia's board is investigating CEO Jensen Huang over his affair with an alleged Chinese spy; Huang was reinstated as CEO at Trump's urging. He faces House interviews this week and Nvidia is adding compliance oversight.",
       "status": "active",
       "first_seen": "2026-11-08",
-      "last_updated": "2026-11-10",
+      "last_updated": "2026-11-30",
       "events": [
+        {
+          "date": "2026-11-30",
+          "text": "Huang and Nvidia's general counsel are due for House interviews this week; Nvidia adds chip-tracking requirements and a compliance chief.",
+          "url": "https://www.cnbc.com/2026/11/30/jensen-huang-congress-hearings-nvidia-china.html"
+        },
         {
           "date": "2026-11-10",
           "text": "Nvidia hires law firm Wachtell Lipton, including a former acting SDNY US attorney, to lead the probe of Huang's affair, CNBC and the FT report.",
@@ -729,6 +749,26 @@
           "date": "2026-11-09",
           "text": "CNBC profiles Megaspeed, the Singapore-based Nvidia chip buyer previously probed over alleged chip supplies to China.",
           "url": "https://www.cnbc.com/2026/11/09/megaspeed-nvidia-jensen-huang-alice-huang.html"
+        }
+      ]
+    },
+    {
+      "id": "sl-anthropic-pacing",
+      "title": "Anthropic delays model, urges AI limits",
+      "summary": "Anthropic delayed pretraining its next model to at least January and Amodei urged laws to pace AI; OpenAI echoed concerns. Separately, a cryptography paper tied to Anthropic stirred security worries; experts see no immediate risk.",
+      "status": "active",
+      "first_seen": "2026-11-30",
+      "last_updated": "2026-11-30",
+      "events": [
+        {
+          "date": "2026-11-30",
+          "text": "Cryptographers say Anthropic found a theoretical attack on post-quantum cryptography; experts say it poses no immediate public risk, NPR reports.",
+          "url": "https://www.npr.org/2026/11/30/nx-s1-6058206/anthropic-ai-lattice-advanced-encryption"
+        },
+        {
+          "date": "2026-11-30",
+          "text": "Anthropic delays pretraining its next model to at least January and tests a 14-day waiting period on AI self-improvement, Axios reports.",
+          "url": "https://www.axios.com/2026/11/30/new-essay-pacing-ai-delay"
         }
       ]
     }
