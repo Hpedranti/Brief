@@ -1,0 +1,795 @@
+{
+  "version": 2,
+  "drop": {
+    "id": "2026-12-01T08",
+    "at": "2026-12-01T08:52:08Z",
+    "model": "claude-sonnet-5-5",
+    "count": 27
+  },
+  "cards": [
+    {
+      "id": "2026-12-01T08-c01",
+      "drop": "2026-12-01T08",
+      "headline": "US gasoline falls below $3.50 a gallon for first time since March",
+      "summary": "Bloomberg reports US gasoline prices dipped under $3.50 a gallon as domestic stockpiles expanded, the first time since March, giving consumers some relief at the pump.",
+      "why_it_matters": "Cheaper gasoline eases household budgets heading into the holidays and could take some pressure off inflation.",
+      "region": "US",
+      "topics": [
+        "energy",
+        "economy"
+      ],
+      "entities": [],
+      "importance": 3,
+      "follows": null,
+      "storyline_id": null,
+      "published_at": "2026-12-01T08:40:31.000Z",
+      "sources": [
+        {
+          "outlet": "Bloomberg",
+          "title": "US Gasoline Drops Below $3.50 Gallon as Pump-Price Relief Builds",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-01/us-gasoline-drops-below-3-50-gallon-as-pump-price-relief-builds"
+        }
+      ],
+      "has_article": false
+    },
+    {
+      "id": "2026-12-01T08-c02",
+      "drop": "2026-12-01T08",
+      "headline": "Thames Water lenders offer 40% debt writedown in final rescue plan",
+      "summary": "Thames Water's senior creditors submitted a revised plan to write off about 40% of their debt, inject more than £10 billion and give the UK government a golden share, hoping to avoid state intervention.",
+      "why_it_matters": "The fate of Britain's biggest water utility tests how governments handle failing infrastructure owned by heavily indebted private firms; it matters mainly to UK customers and investors.",
+      "region": "Europe",
+      "topics": [
+        "policy-regulation",
+        "markets"
+      ],
+      "entities": [
+        "Thames Water",
+        "UK government"
+      ],
+      "importance": 2,
+      "follows": null,
+      "storyline_id": null,
+      "published_at": "2026-12-01T07:25:31.000Z",
+      "sources": [
+        {
+          "outlet": "The Guardian",
+          "title": "Thames Water creditors put forward £10bn ‘final’ rescue offer",
+          "url": "https://www.theguardian.com/business/2026/dec/01/thames-water-creditors-final-rescue-offer"
+        },
+        {
+          "outlet": "BBC",
+          "title": "Thames Water's lenders submit last ditch rescue plan",
+          "url": "https://www.bbc.co.uk/news/articles/cqy4jpx8l1g3o?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "outlet": "Bloomberg",
+          "title": "Thames Water Lenders Submit New Plan With 40% Debt Writedown",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-01/thames-water-creditors-submit-new-plan-with-40-debt-writedown"
+        }
+      ],
+      "has_article": true
+    },
+    {
+      "id": "2026-12-01T08-c03",
+      "drop": "2026-12-01T08",
+      "headline": "South Korea's November exports more than double on chip surge",
+      "summary": "South Korea's exports more than doubled from a year earlier in November, driven by a 265% jump in semiconductor shipments, CNBC reports.",
+      "why_it_matters": "The surge points to strong global demand for AI-related chips, which feeds the tech supply chain American companies and investors depend on.",
+      "region": "Asia",
+      "topics": [
+        "chips",
+        "economy",
+        "trade"
+      ],
+      "entities": [
+        "South Korea"
+      ],
+      "importance": 3,
+      "follows": null,
+      "storyline_id": null,
+      "published_at": "2026-12-01T08:27:32.000Z",
+      "sources": [
+        {
+          "outlet": "CNBC",
+          "title": "South Korea exports more than double in November as chip shipments surge 265%",
+          "url": "https://www.cnbc.com/2026/12/01/south-korea-exports-double-as-chip-shipments-surge-265percent.html"
+        }
+      ],
+      "has_article": false
+    },
+    {
+      "id": "2026-12-01T08-c04",
+      "drop": "2026-12-01T08",
+      "headline": "UK house prices fall for third straight month, Nationwide says",
+      "summary": "Nationwide says UK prices fell 0.2% in November from October, and annual growth flatlined, the weakest in nearly three years, as living costs and mortgage rates weigh on buyers.",
+      "why_it_matters": "It shows how high borrowing costs are squeezing housing in another major economy, a pattern similar to the US market.",
+      "region": "Europe",
+      "topics": [
+        "economy",
+        "markets"
+      ],
+      "entities": [
+        "Nationwide"
+      ],
+      "importance": 2,
+      "follows": null,
+      "storyline_id": null,
+      "published_at": "2026-12-01T07:05:27.000Z",
+      "sources": [
+        {
+          "outlet": "The Guardian",
+          "title": "UK annual house price growth flatlines in weakest performance in nearly three years",
+          "url": "https://www.theguardian.com/money/2026/dec/01/uk-house-price-growth-mortgage-rates-nationwide"
+        },
+        {
+          "outlet": "Bloomberg",
+          "title": "UK Home Prices Dip for Third Straight Month, Nationwide Says",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-01/uk-house-prices-fall-for-third-straight-month-nationwide-says"
+        }
+      ],
+      "has_article": true
+    },
+    {
+      "id": "2026-12-01T08-c05",
+      "drop": "2026-12-01T08",
+      "headline": "Rystad warns of a 'big, big surplus' in oil market in 2027",
+      "summary": "Rystad Energy says the oil market faces a large surplus next year that could pull prices lower and may prompt OPEC+ to cut supply.",
+      "why_it_matters": "Lower oil prices would help drivers and inflation but could pressure US producers, and OPEC+ cuts could reverse that.",
+      "region": "Global",
+      "topics": [
+        "energy",
+        "markets"
+      ],
+      "entities": [
+        "Rystad Energy",
+        "OPEC+"
+      ],
+      "importance": 2,
+      "follows": null,
+      "storyline_id": null,
+      "published_at": "2026-12-01T06:33:10.000Z",
+      "sources": [
+        {
+          "outlet": "Bloomberg",
+          "title": "Oil Market Risks ‘Big, Big Surplus’ in 2027, Rystad Warns",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-01/global-oil-market-risks-big-big-surplus-in-2027-rystad-warns"
+        }
+      ],
+      "has_article": false
+    },
+    {
+      "id": "2026-12-01T08-c06",
+      "drop": "2026-12-01T08",
+      "headline": "Chinese-origin drugs make up half of big pharma licensing deals",
+      "summary": "Chinese-origin drugs accounted for about half of major global licensing deals through September, Bloomberg reports, as big pharma keeps looking to China for cancer treatments despite geopolitical tension.",
+      "why_it_matters": "Future cancer drugs available to Americans may increasingly originate in China, tying health care to the US-China relationship.",
+      "region": "Global",
+      "topics": [
+        "health",
+        "china",
+        "markets"
+      ],
+      "entities": [
+        "China"
+      ],
+      "importance": 2,
+      "follows": null,
+      "storyline_id": null,
+      "published_at": "2026-12-01T08:15:44.000Z",
+      "sources": [
+        {
+          "outlet": "Bloomberg",
+          "title": "Big Pharma Bets on Chinese Cancer Drugs as Deals Surge",
+          "url": "https://www.bloomberg.com/news/videos/2026-12-01/big-pharma-bets-on-chinese-cancer-drugs-as-deals-surge-video"
+        }
+      ],
+      "has_article": false
+    },
+    {
+      "id": "2026-12-01T08-c07",
+      "drop": "2026-12-01T08",
+      "headline": "Eisenkot speaks with Trump as he races to form Israeli government",
+      "summary": "Gadi Eisenkot had his first known conversation with Trump, discussing Iran, Al Jazeera reports. Bloomberg says he is pressing on with coalition efforts after aborted talks with Netanyahu, ahead of his deadline.",
+      "why_it_matters": "Who governs Israel will shape US policy on Iran, Gaza and the wider regional war.",
+      "region": "Middle East",
+      "topics": [
+        "middle-east",
+        "geopolitics"
+      ],
+      "entities": [
+        "Gadi Eisenkot",
+        "Donald Trump",
+        "Benjamin Netanyahu"
+      ],
+      "importance": 3,
+      "follows": "2026-12-01T03-c09",
+      "storyline_id": "sl-israel-election",
+      "published_at": "2026-12-01T07:49:53.000Z",
+      "sources": [
+        {
+          "outlet": "Al Jazeera",
+          "title": "Israel’s Eisenkot speaks with Trump amid push to form government",
+          "url": "https://www.aljazeera.com/news/2026/12/1/israels-eisenkot-speaks-with-trump-amid-push-to-form-government?traffic_source=rss"
+        },
+        {
+          "outlet": "Bloomberg",
+          "title": "Eisenkot Races to Form Government Before Deadline",
+          "url": "https://www.bloomberg.com/news/videos/2026-12-01/eisenkot-races-to-form-government-before-deadline-video"
+        }
+      ],
+      "has_article": false
+    },
+    {
+      "id": "2026-12-01T08-c08",
+      "drop": "2026-12-01T08",
+      "headline": "Houthi drone hits Saudi gas station as Yemen fighting displaces 370,000",
+      "summary": "A Houthi drone attack hit a gas station in Khamis Mushait, Saudi Arabia, while fighting in Yemen has displaced 370,000 people, Al Jazeera reports. Another report says Yemen's government council faces calls for restructuring.",
+      "why_it_matters": "Attacks on Saudi Arabia add risk to Gulf energy supply and to US partners in the region, while Yemen's humanitarian toll grows.",
+      "region": "Middle East",
+      "topics": [
+        "middle-east",
+        "war-conflict"
+      ],
+      "entities": [
+        "Houthis",
+        "Saudi Arabia",
+        "Yemen"
+      ],
+      "importance": 3,
+      "follows": "2026-12-01T03-c08",
+      "storyline_id": "sl-us-iran-war",
+      "published_at": "2026-12-01T02:10:27.000Z",
+      "sources": [
+        {
+          "outlet": "Al Jazeera",
+          "title": "Houthis attack Saudi gas station as fighting in Yemen displaces 370,000",
+          "url": "https://www.aljazeera.com/news/2026/12/1/houthis-attack-saudi-gas-station-as-fighting-in-yemen-displaces-370000?traffic_source=rss"
+        },
+        {
+          "outlet": "Al Jazeera",
+          "title": "Military setbacks cloud future of Yemen’s Presidential Leadership Council",
+          "url": "https://www.aljazeera.com/news/2026/12/1/military-setbacks-cloud-future-of-yemens-presidential-leadership-council?traffic_source=rss"
+        }
+      ],
+      "has_article": true
+    },
+    {
+      "id": "2026-12-01T08-c09",
+      "drop": "2026-12-01T08",
+      "headline": "November becomes first month to hit 2°C above pre-industrial levels",
+      "summary": "New Scientist reports November's global average surface temperature reached 2°C above pre-industrial levels for the first time in a single month, driven by greenhouse gases and El Niño.",
+      "why_it_matters": "A single month is not the same as a long-term average, but it signals intensifying heat that raises risks for weather, crops and insurance costs.",
+      "region": "Global",
+      "topics": [
+        "climate",
+        "science"
+      ],
+      "entities": [],
+      "importance": 3,
+      "follows": null,
+      "storyline_id": null,
+      "published_at": "2026-12-01T06:00:00.000Z",
+      "sources": [
+        {
+          "outlet": "New Scientist",
+          "title": "November was the first ever month to breach 2°C warming benchmark",
+          "url": "https://www.newscientist.com/article/2601517-november-was-the-first-ever-month-to-breach-2c-warming-benchmark/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS"
+        }
+      ],
+      "has_article": true
+    },
+    {
+      "id": "2026-12-01T08-c10",
+      "drop": "2026-12-01T08",
+      "headline": "Xpeng says its own chip powers every car it sells, eyes outside sales",
+      "summary": "Xpeng says its Turing AI chip now powers every car it sells and the company will offer chips, AI models and driving systems to outside partners, including rival automakers and robotics firms.",
+      "why_it_matters": "Chinese carmakers building their own chips and software increases competition for US automakers and for chip suppliers like Nvidia.",
+      "region": "Asia",
+      "topics": [
+        "autos-transport",
+        "chips",
+        "china"
+      ],
+      "entities": [
+        "Xpeng"
+      ],
+      "importance": 2,
+      "follows": null,
+      "storyline_id": null,
+      "published_at": "2026-12-01T06:00:01.000Z",
+      "sources": [
+        {
+          "outlet": "CNBC",
+          "title": "Xpeng says its own chip now powers every car it sells — and eyes sales to rival robot, EV makers",
+          "url": "https://www.cnbc.com/2026/12/01/xpeng-turing-ai-chip-sales.html"
+        }
+      ],
+      "has_article": true
+    },
+    {
+      "id": "2026-12-01T08-c11",
+      "drop": "2026-12-01T08",
+      "headline": "China tightens rules on outbound investment, capital and talent",
+      "summary": "China has begun enforcing tougher outbound investment rules, giving Beijing broader oversight of the capital, technology and talent leaving the country, CNBC reports as firms grow more cautious about going abroad.",
+      "why_it_matters": "The curbs add to tech-control friction with Washington and may limit Chinese investment and technology flowing to US partners.",
+      "region": "Asia",
+      "topics": [
+        "china",
+        "trade",
+        "policy-regulation"
+      ],
+      "entities": [
+        "China"
+      ],
+      "importance": 2,
+      "follows": null,
+      "storyline_id": null,
+      "published_at": "2026-12-01T05:07:54.000Z",
+      "sources": [
+        {
+          "outlet": "CNBC",
+          "title": "China tightens grip on outbound investment as firms grow more cautious of going abroad",
+          "url": "https://www.cnbc.com/2026/12/01/china-investment-trump-nvidia-business-risks-.html"
+        }
+      ],
+      "has_article": true
+    },
+    {
+      "id": "2026-12-01T08-c12",
+      "drop": "2026-12-01T08",
+      "headline": "Miller urges Republicans to work nights and weekends on priorities",
+      "summary": "White House chief of staff Stephen Miller told Republicans to work nights and weekends to confirm nominees and advance the GOP agenda, Fox reports. The Hill says he predicted the final two Trump years would be the greatest in American history.",
+      "why_it_matters": "The message comes as Republicans face midterm losses and a looming shutdown deadline, setting the tone for a short window before Democrats take over.",
+      "region": "US",
+      "topics": [
+        "us-politics"
+      ],
+      "entities": [
+        "Stephen Miller",
+        "Donald Trump"
+      ],
+      "importance": 2,
+      "follows": null,
+      "storyline_id": "sl-midterms-2026",
+      "published_at": "2026-12-01T03:57:27.000Z",
+      "sources": [
+        {
+          "outlet": "Fox News",
+          "title": "Stephen Miller calls on Republicans to work nights, weekends to advance GOP priorities before end of year",
+          "url": "https://www.foxnews.com/politics/stephen-miller-calls-republicans-work-nights-weekends-advance-gop-priorities-end-year"
+        },
+        {
+          "outlet": "The Hill",
+          "title": "Miller predicts next 2 years will be 'greatest we've had'",
+          "url": "https://thehill.com/homenews/administration/6250162-miller-predicts-greatest-trump-years/"
+        }
+      ],
+      "has_article": true
+    },
+    {
+      "id": "2026-12-01T08-c13",
+      "drop": "2026-12-01T08",
+      "headline": "French appeals court upholds Sarkozy's five-year sentence in Libya case",
+      "summary": "A French appeals court rejected Nicolas Sarkozy's appeal in the Libya financing case and upheld his five-year prison sentence, Al Jazeera reports.",
+      "why_it_matters": "It is a rare prison sentence for a former head of state in a major US ally, with political fallout in France.",
+      "region": "Europe",
+      "topics": [
+        "europe",
+        "crime-justice"
+      ],
+      "entities": [
+        "Nicolas Sarkozy",
+        "France"
+      ],
+      "importance": 3,
+      "follows": null,
+      "storyline_id": null,
+      "published_at": "2026-12-01T04:47:22.000Z",
+      "sources": [
+        {
+          "outlet": "Al Jazeera",
+          "title": "Court rejects Sarkozy appeal in Libya financing case",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/1/court-rejects-sarkozy-appeal-in-libya-financing-case?traffic_source=rss"
+        }
+      ],
+      "has_article": false
+    },
+    {
+      "id": "2026-12-01T08-c14",
+      "drop": "2026-12-01T08",
+      "headline": "OpenAI investor doubts grow over valuation and cash needs",
+      "summary": "The FT reports OpenAI has struggled to complete its funding round even after scaling back its price tag and fundraising target, as investor doubts grow over valuation and cash needs.",
+      "why_it_matters": "OpenAI's funding strain bears on the AI buildout that has driven US stocks, jobs and power demand.",
+      "region": "US",
+      "topics": [
+        "ai",
+        "startups-vc",
+        "markets"
+      ],
+      "entities": [
+        "OpenAI"
+      ],
+      "importance": 3,
+      "follows": null,
+      "storyline_id": "sl-ai-debt-selloff",
+      "published_at": "2026-12-01T05:00:22.000Z",
+      "sources": [
+        {
+          "outlet": "Financial Times",
+          "title": "OpenAI investor doubts grow over valuation and cash needs",
+          "url": "https://www.ft.com/content/8426bab7-6a3a-474b-a900-e9cfc3a79b26?syn-25a6b1a6=1"
+        }
+      ],
+      "has_article": false
+    },
+    {
+      "id": "2026-12-01T08-c15",
+      "drop": "2026-12-01T08",
+      "headline": "Miners lose $500 billion as AI boom fades, FT says",
+      "summary": "The FT reports the MSCI metals and mining index has fallen more than a quarter since peaking in August, a hit of about $500 billion for the world's biggest miners as the AI boom cools.",
+      "why_it_matters": "Falling metals prices signal weaker demand for AI infrastructure and can affect retirement portfolios and manufacturing costs.",
+      "region": "Global",
+      "topics": [
+        "markets",
+        "energy"
+      ],
+      "entities": [],
+      "importance": 2,
+      "follows": null,
+      "storyline_id": null,
+      "published_at": "2026-12-01T05:00:28.000Z",
+      "sources": [
+        {
+          "outlet": "Financial Times",
+          "title": "World’s biggest miners suffer $500bn hit as AI boom fades",
+          "url": "https://www.ft.com/content/88753f9b-75e1-4c0f-8950-257f9863c194?syn-25a6b1a6=1"
+        }
+      ],
+      "has_article": false
+    },
+    {
+      "id": "2026-12-01T08-c16",
+      "drop": "2026-12-01T08",
+      "headline": "Economists expect an outsized India rate hike this week",
+      "summary": "Stronger-than-expected economic growth and broadening inflation are adding momentum to calls for India's central bank to deliver a larger-than-usual rate increase this week, Bloomberg reports.",
+      "why_it_matters": "It adds to a global tightening trend, with central banks following the Federal Reserve in raising rates to fight inflation.",
+      "region": "Asia",
+      "topics": [
+        "economy",
+        "fed-rates"
+      ],
+      "entities": [
+        "India"
+      ],
+      "importance": 2,
+      "follows": null,
+      "storyline_id": null,
+      "published_at": "2026-12-01T05:59:14.000Z",
+      "sources": [
+        {
+          "outlet": "Bloomberg",
+          "title": "Top Economists See Bigger India Rate Hike on GDP, Inflation",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-01/top-economists-see-bigger-india-rate-hike-on-growth-inflation"
+        }
+      ],
+      "has_article": false
+    },
+    {
+      "id": "2026-12-01T08-c17",
+      "drop": "2026-12-01T08",
+      "headline": "Driver pleads guilty to crash that killed NHL star Johnny Gaudreau",
+      "summary": "Sean Higgins pleaded guilty to two counts of vehicular homicide, admitting he was impaired by alcohol and driving recklessly in the 2024 New Jersey crash that killed Johnny Gaudreau and his brother Matthew. He faces up to 20 years.",
+      "why_it_matters": "The case is a high-profile reminder of the toll of drunk driving; sentencing will follow.",
+      "region": "US",
+      "topics": [
+        "crime-justice",
+        "culture-sports"
+      ],
+      "entities": [
+        "Johnny Gaudreau",
+        "Sean Higgins"
+      ],
+      "importance": 2,
+      "follows": null,
+      "storyline_id": null,
+      "published_at": "2026-12-01T01:56:47.000Z",
+      "sources": [
+        {
+          "outlet": "The Guardian",
+          "title": "US driver pleads guilty to killing NHL star Johnny Gaudreau and brother",
+          "url": "https://www.theguardian.com/us-news/2026/nov/30/driver-new-jersey-johnny-gaudreau-crash-guilty"
+        },
+        {
+          "outlet": "BBC",
+          "title": "US man pleads guilty to crash that killed NHL star and brother",
+          "url": "https://www.bbc.co.uk/news/articles/cm0l3750p0n6o?at_medium=RSS&at_campaign=rss"
+        }
+      ],
+      "has_article": true
+    },
+    {
+      "id": "2026-12-01T08-c18",
+      "drop": "2026-12-01T08",
+      "headline": "EPA finds no elevated lead in soil after Iowa Army detonation",
+      "summary": "The EPA said initial results from 114 soil samples collected before and after Wednesday's controlled detonation of lead azide munitions in Iowa showed no elevated lead levels.",
+      "why_it_matters": "The early results ease concern for nearby residents, though testing is ongoing and the agency is still reporting updates.",
+      "region": "US",
+      "topics": [
+        "science",
+        "policy-regulation"
+      ],
+      "entities": [
+        "Environmental Protection Agency",
+        "US Army"
+      ],
+      "importance": 2,
+      "follows": null,
+      "storyline_id": null,
+      "published_at": "2026-12-01T03:30:45.000Z",
+      "sources": [
+        {
+          "outlet": "The Hill",
+          "title": "First EPA soil update after Iowa Army detonation shows no elevated lead levels",
+          "url": "https://thehill.com/policy/energy-environment/6250136-first-epa-soil-update-after-iowa-army-detonation-shows-no-elevated-lead-levels/"
+        }
+      ],
+      "has_article": false
+    },
+    {
+      "id": "2026-12-01T08-c19",
+      "drop": "2026-12-01T08",
+      "headline": "Police say Post Office Horizon inquiry focuses on 15 suspects",
+      "summary": "UK police say their investigation into the Horizon scandal is focused on 15 suspects. More than 900 sub-postmasters were wrongly prosecuted because of faulty information from the Horizon computer system.",
+      "why_it_matters": "It is a landmark case of software errors causing wrongful convictions, relevant to debates over trusting automated systems.",
+      "region": "Europe",
+      "topics": [
+        "crime-justice",
+        "europe"
+      ],
+      "entities": [
+        "Post Office"
+      ],
+      "importance": 2,
+      "follows": null,
+      "storyline_id": null,
+      "published_at": "2026-12-01T07:19:57.000Z",
+      "sources": [
+        {
+          "outlet": "BBC",
+          "title": "Post Office Horizon scandal investigation focused on 15 suspects, police say",
+          "url": "https://www.bbc.co.uk/news/articles/cw9876v28l8no?at_medium=RSS&at_campaign=rss"
+        }
+      ],
+      "has_article": true
+    },
+    {
+      "id": "2026-12-01T08-c20",
+      "drop": "2026-12-01T08",
+      "headline": "Shanghai party boss Chen Jining's downfall remains unexplained",
+      "summary": "The FT reports Chen Jining, a technocrat once seen on track for China's highest leadership ranks, has mysteriously fallen from power as Shanghai's party boss. No official explanation was cited in the summary.",
+      "why_it_matters": "Elite purges in Beijing shape China's economic policy and the stability of its leadership, which affects US-China relations.",
+      "region": "Asia",
+      "topics": [
+        "china",
+        "geopolitics"
+      ],
+      "entities": [
+        "Chen Jining",
+        "China"
+      ],
+      "importance": 2,
+      "follows": null,
+      "storyline_id": null,
+      "published_at": "2026-12-01T07:08:47.000Z",
+      "sources": [
+        {
+          "outlet": "Financial Times",
+          "title": "The mysterious downfall of Shanghai’s party boss",
+          "url": "https://www.ft.com/content/f40035b1-c9ad-4ae5-972f-78a03acb7cd9?syn-25a6b1a6=1"
+        }
+      ],
+      "has_article": false
+    },
+    {
+      "id": "2026-12-01T08-c21",
+      "drop": "2026-12-01T08",
+      "headline": "Greens set to become opposition in Victoria after Labor loses government",
+      "summary": "The Victorian Greens are set to become the state's opposition after winning more seats than Labor, which lost government, The Guardian reports. Prime minister Anthony Albanese called the result a referendum on the state government.",
+      "why_it_matters": "A Greens-led opposition in Australia's second-largest state marks a notable shift in a close US ally.",
+      "region": "Asia",
+      "topics": [
+        "elections",
+        "asia"
+      ],
+      "entities": [
+        "Victorian Greens",
+        "Anthony Albanese"
+      ],
+      "importance": 2,
+      "follows": null,
+      "storyline_id": null,
+      "published_at": "2026-12-01T01:55:08.000Z",
+      "sources": [
+        {
+          "outlet": "The Guardian",
+          "title": "Greens set to be Victorian opposition after securing more seats than Labor",
+          "url": "https://www.theguardian.com/australia-news/2026/dec/01/greens-set-to-be-victorian-opposition-after-securing-more-seats-than-labor"
+        },
+        {
+          "outlet": "The Guardian",
+          "title": "Albanese distances himself from Victorian Labor and says election disaster a ‘referendum’ on state government",
+          "url": "https://www.theguardian.com/australia-news/2026/dec/01/albanese-distances-himself-from-labor-loss-and-says-victorian-defeat-a-referendum-on-state-government"
+        }
+      ],
+      "has_article": true
+    },
+    {
+      "id": "2026-12-01T08-c22",
+      "drop": "2026-12-01T08",
+      "headline": "Eight charged in Australia over help for fugitive Dezi Freeman",
+      "summary": "Eight people were arrested or charged in Victoria, New South Wales and Western Australia for allegedly helping Dezi Freeman, who shot police dead and evaded a seven-month search before dying in a police shooting in March.",
+      "why_it_matters": "The case shows how long a fugitive can evade capture with help; it is mainly of interest to Australia.",
+      "region": "Asia",
+      "topics": [
+        "crime-justice"
+      ],
+      "entities": [
+        "Dezi Freeman"
+      ],
+      "importance": 1,
+      "follows": null,
+      "storyline_id": null,
+      "published_at": "2026-12-01T05:56:01.000Z",
+      "sources": [
+        {
+          "outlet": "BBC",
+          "title": "Eight people arrested in Australia for allegedly assisting fugitive who gunned down police",
+          "url": "https://www.bbc.co.uk/news/articles/cqx2el4knly2o?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "outlet": "The Guardian",
+          "title": "Dezi Freeman: eight people charged in three states over alleged help to slain fugitive",
+          "url": "https://www.theguardian.com/australia-news/2026/dec/01/dezi-freeman-investigation-eight-people-arrested-wa-nsw-victoria-ntwnfb"
+        }
+      ],
+      "has_article": true
+    },
+    {
+      "id": "2026-12-01T08-c23",
+      "drop": "2026-12-01T08",
+      "headline": "UN report says global human development progress has been derailed",
+      "summary": "A UN report says progress in human development is fragile and uneven as countries struggle to recover from compounding crises, Al Jazeera reports.",
+      "why_it_matters": "Slow development in poorer countries can feed instability, migration and weaker export markets that affect the global economy.",
+      "region": "Global",
+      "topics": [
+        "geopolitics",
+        "economy"
+      ],
+      "entities": [
+        "United Nations"
+      ],
+      "importance": 2,
+      "follows": null,
+      "storyline_id": null,
+      "published_at": "2026-12-01T07:38:13.000Z",
+      "sources": [
+        {
+          "outlet": "Al Jazeera",
+          "title": "UN report shows global human development progress has been derailed",
+          "url": "https://www.aljazeera.com/news/2026/12/1/un-report-shows-global-human-development-progress-has-been-derailed?traffic_source=rss"
+        }
+      ],
+      "has_article": false
+    },
+    {
+      "id": "2026-12-01T08-c24",
+      "drop": "2026-12-01T08",
+      "headline": "Eight Sleep offers free replacements after update bricks older devices",
+      "summary": "Eight Sleep is offering free replacements after a software update disabled some of its older smart bed devices; multiple users reported their devices were bricked this month, TechCrunch reports.",
+      "why_it_matters": "It is a reminder that connected devices can be disabled by remote updates, affecting what consumers actually own.",
+      "region": "US",
+      "topics": [
+        "big-tech",
+        "science"
+      ],
+      "entities": [
+        "Eight Sleep"
+      ],
+      "importance": 1,
+      "follows": null,
+      "storyline_id": null,
+      "published_at": "2026-12-01T06:54:40.000Z",
+      "sources": [
+        {
+          "outlet": "TechCrunch",
+          "title": "Eight Sleep offers free replacements after update disables some of its older devices",
+          "url": "https://techcrunch.com/2026/11/30/eight-sleep-offers-free-replacements-after-update-disables-some-of-its-older-devices/"
+        }
+      ],
+      "has_article": true
+    },
+    {
+      "id": "2026-12-01T08-c25",
+      "drop": "2026-12-01T08",
+      "headline": "Aries Global lands $500 million from General Catalyst for AI rollup",
+      "summary": "Aries Global, which buys established software companies and overhauls them with AI, received $500 million in non-dilutive funding from General Catalyst to pursue much larger deals, TechCrunch reports.",
+      "why_it_matters": "It shows investors betting AI can reshape existing software businesses, with possible effects on jobs and product pricing.",
+      "region": "US",
+      "topics": [
+        "startups-vc",
+        "ai"
+      ],
+      "entities": [
+        "Aries Global",
+        "General Catalyst"
+      ],
+      "importance": 2,
+      "follows": null,
+      "storyline_id": null,
+      "published_at": "2026-12-01T08:00:00.000Z",
+      "sources": [
+        {
+          "outlet": "TechCrunch",
+          "title": "AI rollup startup Aries Global lands $500M in non-dilutive funding from General Catalyst",
+          "url": "https://techcrunch.com/2026/12/01/ai-rollup-startup-aries-global-lands-500m-in-non-dilutive-funding-from-general-catalyst/"
+        }
+      ],
+      "has_article": true
+    },
+    {
+      "id": "2026-12-01T08-c26",
+      "drop": "2026-12-01T08",
+      "headline": "Torrential rain leaves Scotland flooded; nearly 200 rescued from retail park",
+      "summary": "Nearly 200 people were rescued from a flooded retail park, and roads and rail remain disrupted across parts of Scotland after a day of torrential rain, the BBC reports.",
+      "why_it_matters": "It adds to a run of extreme-weather events in the northern hemisphere this winter.",
+      "region": "Europe",
+      "topics": [
+        "climate",
+        "europe"
+      ],
+      "entities": [
+        "Scotland"
+      ],
+      "importance": 2,
+      "follows": null,
+      "storyline_id": null,
+      "published_at": "2026-12-01T08:15:53.000Z",
+      "sources": [
+        {
+          "outlet": "BBC",
+          "title": "Nearly 200 rescued from flooded retail park as rain disruption continues",
+          "url": "https://www.bbc.co.uk/news/articles/cmgreqerdz75o?at_medium=RSS&at_campaign=rss"
+        }
+      ],
+      "has_article": true
+    },
+    {
+      "id": "2026-12-01T08-c27",
+      "drop": "2026-12-01T08",
+      "headline": "Delhi's annual pollution season returns as authorities struggle to respond",
+      "summary": "The Guardian reports an acrid haze has again enveloped Delhi, with those who can afford it using filters and other measures, while authorities have repeatedly failed to address the yearly health emergency.",
+      "why_it_matters": "Air pollution in India's capital shows the health cost of rapid industrial growth and is a key part of global climate debates.",
+      "region": "Asia",
+      "topics": [
+        "health",
+        "climate"
+      ],
+      "entities": [
+        "Delhi"
+      ],
+      "importance": 2,
+      "follows": null,
+      "storyline_id": null,
+      "published_at": "2026-12-01T07:30:16.000Z",
+      "sources": [
+        {
+          "outlet": "The Guardian",
+          "title": "India’s annual pollution season is a public health crisis. Will it ever be tackled?",
+          "url": "https://www.theguardian.com/world/2026/nov/30/india-annual-pollution-season-public-health-crisis-delhi"
+        }
+      ],
+      "has_article": true
+    }
+  ]
+}

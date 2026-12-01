@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-01T03:37:49Z",
+  "updated_at": "2026-12-01T08:52:08Z",
   "storylines": [
     {
       "id": "sl-france-unrest",
@@ -185,11 +185,16 @@
     {
       "id": "sl-ai-debt-selloff",
       "title": "AI debt worries and market selloff",
-      "summary": "AI stocks plunged after Democrats won Congress, then rebounded. SoftBank posted a roughly $7 billion loss. Anthropic set an IPO range of $70-$78 a share, and its shares have since climbed above $100, per CNBC.",
+      "summary": "AI stocks plunged after Democrats won Congress, then rebounded. SoftBank posted a roughly $7 billion loss. Anthropic's IPO shares climbed above $100, while the FT says OpenAI struggles to close its funding round after scaling back.",
       "status": "active",
       "first_seen": "2026-10-16",
-      "last_updated": "2026-11-30",
+      "last_updated": "2026-12-01",
       "events": [
+        {
+          "date": "2026-12-01",
+          "text": "FT reports OpenAI has struggled to complete its funding round even after cutting its price tag and target, as investor doubts grow.",
+          "url": "https://www.ft.com/content/8426bab7-6a3a-474b-a900-e9cfc3a79b26?syn-25a6b1a6=1"
+        },
         {
           "date": "2026-11-30",
           "text": "Anthropic shares climb above $100 for the first time since their debut as Amodei calls for AI curbs, CNBC reports.",
@@ -284,11 +289,6 @@
           "date": "2026-11-06",
           "text": "Microsoft winds down the number of neocloud partners as the AI buildout shows signs of strain, CNBC reports.",
           "url": "https://www.cnbc.com/2026/11/06/microsoft-moves-to-consolidate-its-relationships-with-neoclouds-in-ai.html"
-        },
-        {
-          "date": "2026-11-06",
-          "text": "OpenAI's CFO tells CNBC the company will keep investing in data centers despite election results.",
-          "url": "https://www.cnbc.com/2026/11/06/open-ai-data-centers-election.html"
         }
       ]
     },
@@ -380,11 +380,16 @@
     {
       "id": "sl-midterms-2026",
       "title": "2026 midterm elections",
-      "summary": "Democrats won the House, Senate and most governorships. Republicans chose Jim Jordan as House minority leader and face a Freedom Caucus rules fight; Senate Democrats weigh Schumer versus Van Hollen for majority leader.",
+      "summary": "Democrats won the House, Senate and most governorships. Republicans chose Jim Jordan as House minority leader and face a Freedom Caucus rules fight; Senate Democrats weigh Schumer versus Van Hollen for majority leader. Miller urges Republicans to work nights and weekends.",
       "status": "active",
       "first_seen": "2026-10-16",
-      "last_updated": "2026-11-30",
+      "last_updated": "2026-12-01",
       "events": [
+        {
+          "date": "2026-12-01",
+          "text": "Stephen Miller tells Republicans to work nights and weekends to confirm nominees and advance their agenda before year-end, Fox reports.",
+          "url": "https://www.foxnews.com/politics/stephen-miller-calls-republicans-work-nights-weekends-advance-gop-priorities-end-year"
+        },
         {
           "date": "2026-11-30",
           "text": "Sen. Chris Van Hollen circulates a memo of reforms he would make as majority leader in his challenge to Chuck Schumer, The Hill reports.",
@@ -474,22 +479,22 @@
           "date": "2026-11-07",
           "text": "Stephen Miller pledges 'absolute loyalty' to Trump at a Mar-a-Lago event; Fox reports House Republicans reacted angrily to the promotion.",
           "url": "https://thehill.com/homenews/administration/6206000-stephen-miller-white-house-promotion-speech/"
-        },
-        {
-          "date": "2026-11-07",
-          "text": "Mary Peltola's campaign sues Alaska for records of rejected absentee ballots in the uncalled Senate race.",
-          "url": "https://thehill.com/homenews/campaign/6205934-peltola-campaign-alaska-ballot-lawsuit/"
         }
       ]
     },
     {
       "id": "sl-us-iran-war",
       "title": "US-Iran war and oil prices",
-      "summary": "Trump called the war effectively over in early November, but Iran dismissed that. Iran now signals it will try to break the US blockade of Hormuz, and a US jet destroyed an Iranian sea drone. Houthi attacks hit Saudi Arabia.",
+      "summary": "Trump called the war effectively over in early November, but Iran dismissed that. Iran signals it will try to break the US blockade of Hormuz, and a US jet destroyed an Iranian sea drone. Houthi attacks continue to hit Saudi Arabia.",
       "status": "active",
       "first_seen": "2026-10-16",
-      "last_updated": "2026-11-30",
+      "last_updated": "2026-12-01",
       "events": [
+        {
+          "date": "2026-12-01",
+          "text": "A Houthi drone attack hits a gas station in Khamis Mushait, Saudi Arabia, as Yemen fighting displaces 370,000, Al Jazeera reports.",
+          "url": "https://www.aljazeera.com/news/2026/12/1/houthis-attack-saudi-gas-station-as-fighting-in-yemen-displaces-370000?traffic_source=rss"
+        },
         {
           "date": "2026-11-30",
           "text": "A US warplane destroys an Iranian sea drone in the Strait of Hormuz amid mine-clearing efforts; Iran signals it will try to break the US blockade.",
@@ -579,16 +584,6 @@
           "date": "2026-11-06",
           "text": "Trump confirms a new round of limited strikes on an Iranian air defense system at Qeshm island and claims 'a lot of progress' in talks.",
           "url": "https://www.aljazeera.com/news/2026/11/7/trump-confirms-new-us-strikes-on-irans-qeshm-island?traffic_source=rss"
-        },
-        {
-          "date": "2026-11-06",
-          "text": "Axios, citing two sources, reports Vance has been personally involved for two weeks in indirect talks with Iran on a ceasefire and nuclear negotiations.",
-          "url": "https://www.axios.com/2026/11/06/vance-leads-push-new-iran-deal"
-        },
-        {
-          "date": "2026-11-06",
-          "text": "Oil swings as traders weigh diplomatic efforts to de-escalate the Iran war, Bloomberg reports.",
-          "url": "https://www.bloomberg.com/news/articles/2026-11-06/oil-declines-on-signs-of-moves-toward-gulf-war-de-escalation"
         }
       ]
     },
@@ -645,11 +640,16 @@
     {
       "id": "sl-israel-election",
       "title": "Israel election deadlock",
-      "summary": "Herzog tasked Gadi Eisenkot with forming a government, giving him 28 days from Nov. 7. Netanyahu claims the vote was stolen. Trump told Axios Israel should not strike Iran until a stable government exists.",
+      "summary": "Herzog tasked Gadi Eisenkot with forming a government, giving him 28 days from Nov. 7. Eisenkot has now spoken with Trump about Iran. Netanyahu claims the vote was stolen. Trump says Israel should not strike Iran until a stable government exists.",
       "status": "active",
       "first_seen": "2026-11-01",
-      "last_updated": "2026-11-30",
+      "last_updated": "2026-12-01",
       "events": [
+        {
+          "date": "2026-12-01",
+          "text": "Eisenkot has his first known conversation with Trump, discussing Iran, as he pushes on with coalition efforts after aborted talks with Netanyahu.",
+          "url": "https://www.aljazeera.com/news/2026/12/1/israels-eisenkot-speaks-with-trump-amid-push-to-form-government?traffic_source=rss"
+        },
         {
           "date": "2026-11-30",
           "text": "Trump tells Axios Israel should not launch new strikes on Iran until it has a stable government with a clear mandate.",
@@ -723,8 +723,13 @@
       "summary": "Nvidia's board is investigating CEO Jensen Huang over his affair with an alleged Chinese spy; Huang was reinstated as CEO at Trump's urging. He faces House interviews this week and Nvidia is adding compliance oversight.",
       "status": "active",
       "first_seen": "2026-11-08",
-      "last_updated": "2026-11-30",
+      "last_updated": "2026-12-01",
       "events": [
+        {
+          "date": "2026-12-01",
+          "text": "Nvidia says its new chief compliance officer will report directly to Huang as the company strengthens export-control oversight, CNBC reports.",
+          "url": "https://www.cnbc.com/2026/12/01/nvidia-jensen-huang-new-compliance-chief.html"
+        },
         {
           "date": "2026-11-30",
           "text": "Huang and Nvidia's general counsel are due for House interviews this week; Nvidia adds chip-tracking requirements and a compliance chief.",
@@ -755,11 +760,16 @@
     {
       "id": "sl-anthropic-pacing",
       "title": "Anthropic delays model, urges AI limits",
-      "summary": "Anthropic delayed pretraining its next model to at least January and Amodei urged laws to pace AI; OpenAI echoed concerns. Separately, a cryptography paper tied to Anthropic stirred security worries; experts see no immediate risk.",
+      "summary": "Anthropic delayed pretraining its next model to at least January and Amodei urged laws to pace AI; OpenAI echoed concerns. Anthropic also reported a theoretical attack on post-quantum cryptography; it and outside experts say there is no immediate risk.",
       "status": "active",
       "first_seen": "2026-11-30",
-      "last_updated": "2026-11-30",
+      "last_updated": "2026-12-01",
       "events": [
+        {
+          "date": "2026-12-01",
+          "text": "Anthropic says it found a theoretical shortcut affecting math behind two US post-quantum cryptography standards, with no immediate threat; the FT reports concern from cryptographers.",
+          "url": "https://www.cnbc.com/2026/12/01/anthropic-ai-math-security-shortcut.html"
+        },
         {
           "date": "2026-11-30",
           "text": "Cryptographers say Anthropic found a theoretical attack on post-quantum cryptography; experts say it poses no immediate public risk, NPR reports.",
