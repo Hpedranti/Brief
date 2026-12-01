@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-01T08:52:08Z",
+  "updated_at": "2026-12-01T17:04:35Z",
   "storylines": [
     {
       "id": "sl-france-unrest",
@@ -75,11 +75,21 @@
     {
       "id": "sl-ukraine-us-rift",
       "title": "US-Ukraine rift over Starlink and strikes",
-      "summary": "US-mediated trilateral talks in Abu Dhabi opened Nov. 10 with Europe attending. Russia struck Kyiv's grid; Britain and France led a Poland drill for a postwar force, and Russian missiles hit Poland as it wrapped.",
+      "summary": "US-mediated talks continue while Russia escalates: a major Dec. 1 missile attack hit a key bridge and killed five in Kyiv. Zelenskyy says Patriot deliveries depend on Hegseth; Kushner called talks with him intense and serious.",
       "status": "active",
       "first_seen": "2026-10-16",
-      "last_updated": "2026-11-30",
+      "last_updated": "2026-12-01",
       "events": [
+        {
+          "date": "2026-12-01",
+          "text": "Russia hits a key bridge in a major daytime missile attack, killing five in Kyiv; the UK ambassador's residence is damaged, BBC and Guardian report.",
+          "url": "https://www.bbc.co.uk/news/articles/cxj0514zge6yo?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "date": "2026-12-01",
+          "text": "Zelenskyy says Patriot missile deliveries depend solely on Hegseth; Kushner calls his meeting with Zelenskyy intense and serious.",
+          "url": "https://www.defensenews.com/pentagon/2026/12/01/delivery-of-patriot-missiles-to-ukraine-depends-solely-on-hegseth-zelenskyy-says/"
+        },
         {
           "date": "2026-11-30",
           "text": "Russian missiles hit Poland as the Ukraine coalition's first major postwar force drill ends; Poland calls it a provocation, Defense News reports.",
@@ -164,32 +174,22 @@
           "date": "2026-11-04",
           "text": "Kyiv says bodycam video shows a double-tap Russian strike on Komyshuvakha; at least 40 are dead and about 30 may be under rubble.",
           "url": "https://www.bbc.co.uk/news/articles/c98rz6penv86o?at_medium=RSS&at_campaign=rss"
-        },
-        {
-          "date": "2026-11-04",
-          "text": "Zelenskyy says 40 are confirmed dead after a Russian strike on a school in Komyshuvakha; Kyiv releases bodycam video.",
-          "url": "https://www.bbc.co.uk/news/articles/c98rz6penv86o?at_medium=RSS&at_campaign=rss"
-        },
-        {
-          "date": "2026-11-04",
-          "text": "Russian and Ukrainian delegations are to meet Melania Trump at the White House Thursday after the Oleshky ceasefire.",
-          "url": "https://www.bbc.co.uk/news/articles/cm87zvpzwq0no?at_medium=RSS&at_campaign=rss"
-        },
-        {
-          "date": "2026-11-03",
-          "text": "Russian attacks on an aid centre, hospice and hospital kill at least 38 in 24 hours; Zelenskyy says dozens may be trapped.",
-          "url": "https://www.bbc.co.uk/news/articles/c65ynez5y599o?at_medium=RSS&at_campaign=rss"
         }
       ]
     },
     {
       "id": "sl-ai-debt-selloff",
       "title": "AI debt worries and market selloff",
-      "summary": "AI stocks plunged after Democrats won Congress, then rebounded. SoftBank posted a roughly $7 billion loss. Anthropic's IPO shares climbed above $100, while the FT says OpenAI struggles to close its funding round after scaling back.",
+      "summary": "AI stocks plunged after Democrats won Congress, then rebounded. SoftBank posted a roughly $7 billion loss. Anthropic's IPO shares climbed above $100; OpenAI struggles to close its funding round. Dec. 1: tech-led rally for a third day, Cerebras surges.",
       "status": "active",
       "first_seen": "2026-10-16",
       "last_updated": "2026-12-01",
       "events": [
+        {
+          "date": "2026-12-01",
+          "text": "US stocks rise for a third day on a resurgent tech trade; Cerebras heads for its best day after a Nvidia partnership, Bloomberg and MarketWatch report.",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-01/us-futures-rally-as-nvidia-s-surge-ripples-across-the-ai-complex"
+        },
         {
           "date": "2026-12-01",
           "text": "FT reports OpenAI has struggled to complete its funding round even after cutting its price tag and target, as investor doubts grow.",
@@ -284,22 +284,22 @@
           "date": "2026-11-06",
           "text": "US stocks rebound, with the Nasdaq 100 up over 1% in afternoon trading as chipmakers recover; options volume hit a record Thursday.",
           "url": "https://www.ft.com/content/642b32dc-e3a1-4df8-ae91-5c84bdeb89e0?syn-25a6b1a6=1"
-        },
-        {
-          "date": "2026-11-06",
-          "text": "Microsoft winds down the number of neocloud partners as the AI buildout shows signs of strain, CNBC reports.",
-          "url": "https://www.cnbc.com/2026/11/06/microsoft-moves-to-consolidate-its-relationships-with-neoclouds-in-ai.html"
         }
       ]
     },
     {
       "id": "sl-fed-warsh",
       "title": "Fed under Warsh weighs further hikes",
-      "summary": "After a September hike, the Fed held in October. October CPI rose 0.4% and payrolls rose 165,000. Kalshi now puts a 25bp hike at the Dec. 9 meeting at 95%; Axios calls inflation the main problem.",
+      "summary": "After a September hike, the Fed held in October. October CPI rose 0.4%, payrolls rose 165,000, and October job openings hit 7.74 million. Markets fully price a 25bp hike Dec. 9; the 10-year yield is back above 5%.",
       "status": "active",
       "first_seen": "2026-10-16",
-      "last_updated": "2026-11-30",
+      "last_updated": "2026-12-01",
       "events": [
+        {
+          "date": "2026-12-01",
+          "text": "October job openings rise to 7.74 million, the highest since May 2024; the 10-year Treasury yield tops 5% as Fed hike bets mount.",
+          "url": "https://www.cnbc.com/2026/12/01/job-openings-report-october-2026.html"
+        },
         {
           "date": "2026-11-30",
           "text": "Axios says elevated inflation is the main US economic problem, making a rate hike likely at the next meeting despite stock-market wobbles.",
@@ -380,11 +380,21 @@
     {
       "id": "sl-midterms-2026",
       "title": "2026 midterm elections",
-      "summary": "Democrats won the House, Senate and most governorships. Republicans chose Jim Jordan as House minority leader and face a Freedom Caucus rules fight; Senate Democrats weigh Schumer versus Van Hollen for majority leader. Miller urges Republicans to work nights and weekends.",
+      "summary": "Democrats won the House, Senate and most governorships. Senate Democrats re-elected Schumer as leader over Van Hollen on Dec. 1; Republicans chose Jim Jordan as House minority leader. Trump said Schumer deserves the job; Miller urges Republicans to work nights and weekends.",
       "status": "active",
       "first_seen": "2026-10-16",
       "last_updated": "2026-12-01",
       "events": [
+        {
+          "date": "2026-12-01",
+          "text": "Senate Democrats re-elect Chuck Schumer as leader, 38-12 over Chris Van Hollen per The Hill; Trump says Schumer 'deserves' the job.",
+          "url": "https://thehill.com/homenews/administration/6250068-live-updates-trump-jensen-huang-senate-democrats/"
+        },
+        {
+          "date": "2026-12-01",
+          "text": "Trump withdraws a Texas judicial nominee and picks Sen. Cornyn's preferred candidate as Republicans race to confirm judges before losing the Senate.",
+          "url": "https://www.washingtonexaminer.com/news/justice/4818614/steve-fahey-texas-judge-cornyn-candidate/"
+        },
         {
           "date": "2026-12-01",
           "text": "Stephen Miller tells Republicans to work nights and weekends to confirm nominees and advance their agenda before year-end, Fox reports.",
@@ -469,27 +479,22 @@
           "date": "2026-11-07",
           "text": "Trump asks the Justice Department to investigate Democrats, including Sen. Elissa Slotkin, over what he calls 'extortion' in impeachment threats against officials.",
           "url": "https://www.aljazeera.com/news/2026/11/7/trump-orders-doj-to-investigate-democrats-for-threatening-people?traffic_source=rss"
-        },
-        {
-          "date": "2026-11-07",
-          "text": "Democrat Chris Mann is projected to unseat Kansas Attorney General Kris Kobach, per the AP.",
-          "url": "https://thehill.com/homenews/campaign/6206185-kris-kobach-loses-kansas-election/"
-        },
-        {
-          "date": "2026-11-07",
-          "text": "Stephen Miller pledges 'absolute loyalty' to Trump at a Mar-a-Lago event; Fox reports House Republicans reacted angrily to the promotion.",
-          "url": "https://thehill.com/homenews/administration/6206000-stephen-miller-white-house-promotion-speech/"
         }
       ]
     },
     {
       "id": "sl-us-iran-war",
       "title": "US-Iran war and oil prices",
-      "summary": "Trump called the war effectively over in early November, but Iran dismissed that. Iran signals it will try to break the US blockade of Hormuz, and a US jet destroyed an Iranian sea drone. Houthi attacks continue to hit Saudi Arabia.",
+      "summary": "Trump called the war effectively over in early November, but Iran dismissed that. Iran signals it will try to break the US blockade of Hormuz. Houthi attacks continue to hit Saudi Arabia, and Qatar says it is working to revive US-Iran talks.",
       "status": "active",
       "first_seen": "2026-10-16",
       "last_updated": "2026-12-01",
       "events": [
+        {
+          "date": "2026-12-01",
+          "text": "A Houthi strike across the Saudi border reportedly kills 60 Yemeni soldiers, the Guardian reports; Qatar says it is trying to revive US-Iran talks.",
+          "url": "https://www.theguardian.com/world/2026/dec/01/houthi-strike-saudi-arabia-reportedly-kills-yemeni-soldiers"
+        },
         {
           "date": "2026-12-01",
           "text": "A Houthi drone attack hits a gas station in Khamis Mushait, Saudi Arabia, as Yemen fighting displaces 370,000, Al Jazeera reports.",
@@ -579,11 +584,6 @@
           "date": "2026-11-07",
           "text": "The Guardian reports Qatar is urging Iran to admit UN inspectors to bombed nuclear sites, possibly tied to reopening Hormuz.",
           "url": "https://www.theguardian.com/world/2026/nov/07/strait-of-hormuz-qatar-plan-iran-nuclear-inspections"
-        },
-        {
-          "date": "2026-11-06",
-          "text": "Trump confirms a new round of limited strikes on an Iranian air defense system at Qeshm island and claims 'a lot of progress' in talks.",
-          "url": "https://www.aljazeera.com/news/2026/11/7/trump-confirms-new-us-strikes-on-irans-qeshm-island?traffic_source=rss"
         }
       ]
     },
@@ -640,11 +640,16 @@
     {
       "id": "sl-israel-election",
       "title": "Israel election deadlock",
-      "summary": "Herzog tasked Gadi Eisenkot with forming a government, giving him 28 days from Nov. 7. Eisenkot has now spoken with Trump about Iran. Netanyahu claims the vote was stolen. Trump says Israel should not strike Iran until a stable government exists.",
+      "summary": "Herzog tasked Gadi Eisenkot with forming a government. He has now sealed coalition deals with Naftali Bennett and Yair Lapid, has until Dec. 6 per Al Jazeera, and spoke with Trump Monday. Netanyahu claims the vote was stolen.",
       "status": "active",
       "first_seen": "2026-11-01",
       "last_updated": "2026-12-01",
       "events": [
+        {
+          "date": "2026-12-01",
+          "text": "Eisenkot reaches coalition deals with Bennett and Lapid and says he will move quickly to present a government; Trump calls their first call very good.",
+          "url": "https://www.aljazeera.com/news/2026/12/1/israels-eisenkot-reaches-coalition-deal-with-naftali-bennett-yair-lapid?traffic_source=rss"
+        },
         {
           "date": "2026-12-01",
           "text": "Eisenkot has his first known conversation with Trump, discussing Iran, as he pushes on with coalition efforts after aborted talks with Netanyahu.",
@@ -720,11 +725,16 @@
     {
       "id": "sl-nvidia-huang",
       "title": "Nvidia CEO Huang spy scandal",
-      "summary": "Nvidia's board is investigating CEO Jensen Huang over his affair with an alleged Chinese spy; Huang was reinstated as CEO at Trump's urging. He faces House interviews this week and Nvidia is adding compliance oversight.",
+      "summary": "Nvidia's board is investigating CEO Jensen Huang over his affair with an alleged Chinese spy; he was reinstated at Trump's urging. On Dec. 1 Huang told House panels he did not believe Alice Huang was a spy and denied export violations.",
       "status": "active",
       "first_seen": "2026-11-08",
       "last_updated": "2026-12-01",
       "events": [
+        {
+          "date": "2026-12-01",
+          "text": "Huang tells House committees in closed-door testimony he did not believe Alice Huang was a Chinese spy and did not give her sensitive information.",
+          "url": "https://www.cnbc.com/2026/12/01/nvidia-jensen-huang-congress-china-testimony.html"
+        },
         {
           "date": "2026-12-01",
           "text": "Nvidia says its new chief compliance officer will report directly to Huang as the company strengthens export-control oversight, CNBC reports.",
@@ -760,11 +770,16 @@
     {
       "id": "sl-anthropic-pacing",
       "title": "Anthropic delays model, urges AI limits",
-      "summary": "Anthropic delayed pretraining its next model to at least January and Amodei urged laws to pace AI; OpenAI echoed concerns. Anthropic also reported a theoretical attack on post-quantum cryptography; it and outside experts say there is no immediate risk.",
+      "summary": "Anthropic delayed pretraining its next model to at least January and Amodei urged laws to pace AI. Anthropic also reported a theoretical attack on post-quantum cryptography; it and outside experts say there is no immediate risk. Microsoft's AI chief also urged halting uncontrollable models.",
       "status": "active",
       "first_seen": "2026-11-30",
       "last_updated": "2026-12-01",
       "events": [
+        {
+          "date": "2026-12-01",
+          "text": "Microsoft AI CEO Mustafa Suleyman says labs should stop developing models they cannot reliably control, Axios reports.",
+          "url": "https://www.axios.com/2026/12/01/microsoft-ai-ceo-mustafa-suleyman-axios-show"
+        },
         {
           "date": "2026-12-01",
           "text": "Anthropic says it found a theoretical shortcut affecting math behind two US post-quantum cryptography standards, with no immediate threat; the FT reports concern from cryptographers.",

@@ -1,0 +1,1586 @@
+{
+  "version": 2,
+  "drop": {
+    "id": "2026-12-01T17",
+    "at": "2026-12-01T17:04:35Z",
+    "model": "claude-sonnet-5-5",
+    "count": 50
+  },
+  "cards": [
+    {
+      "id": "2026-12-01T17-c01",
+      "drop": "2026-12-01T17",
+      "headline": "Schumer wins Senate Democratic leader vote over Van Hollen",
+      "summary": "Senate Democrats re-elected Chuck Schumer as leader for the new majority in a secret ballot. The Hill reports the vote was 38-12 over Chris Van Hollen, whose challenge reflected progressive calls for new leadership.",
+      "why_it_matters": "Schumer will lead the Democratic Senate majority in January and set its approach to spending fights and Trump nominees.",
+      "region": "US",
+      "topics": [
+        "us-politics",
+        "elections"
+      ],
+      "entities": [
+        "Chuck Schumer",
+        "Chris Van Hollen",
+        "Senate Democrats"
+      ],
+      "importance": 4,
+      "follows": "2026-12-01T03-c26",
+      "storyline_id": "sl-midterms-2026",
+      "published_at": "2026-12-01T15:49:21.000Z",
+      "sources": [
+        {
+          "outlet": "The Hill",
+          "title": "Live updates: Schumer beats Van Hollen 38-12 to lead Senate Democrats",
+          "url": "https://thehill.com/homenews/administration/6250068-live-updates-trump-jensen-huang-senate-democrats/"
+        },
+        {
+          "outlet": "Fox News",
+          "title": "Battle lines form among Senate Democrats after rare contested leadership vote",
+          "url": "https://www.foxnews.com/politics/battle-lines-form-among-senate-democrats-after-rare-contested-leadership-vote"
+        },
+        {
+          "outlet": "The Guardian",
+          "title": "Democrats pick Chuck Schumer for Senate leader despite progressive challenge",
+          "url": "https://www.theguardian.com/us-news/2026/dec/01/democrats-senate-leader-chris-van-hollen-chuck-schumer"
+        }
+      ],
+      "has_article": true
+    },
+    {
+      "id": "2026-12-01T17-c02",
+      "drop": "2026-12-01T17",
+      "headline": "Huang tells Congress he did not believe Alice Huang was a spy",
+      "summary": "In opening remarks before closed-door House interviews, Nvidia CEO Jensen Huang said he did not believe Alice Huang was a Chinese asset and did not give her sensitive information. He also defended Nvidia's China chip sales and denied export violations.",
+      "why_it_matters": "The inquiry tests how well US export controls on AI chips work and how much oversight lawmakers will demand of Nvidia.",
+      "region": "US",
+      "topics": [
+        "chips",
+        "us-politics",
+        "china"
+      ],
+      "entities": [
+        "Nvidia",
+        "Jensen Huang",
+        "Alice Huang"
+      ],
+      "importance": 4,
+      "follows": "2026-12-01T03-c01",
+      "storyline_id": "sl-nvidia-huang",
+      "published_at": "2026-12-01T15:10:22.000Z",
+      "sources": [
+        {
+          "outlet": "CNBC",
+          "title": "Nvidia’s Jensen Huang says he didn’t believe Alice Huang was a Chinese spy",
+          "url": "https://www.cnbc.com/2026/12/01/nvidia-jensen-huang-congress-china-testimony.html"
+        },
+        {
+          "outlet": "BBC",
+          "title": "Jensen Huang tells US Congress he doesn't believe he gave sensitive information to alleged China spy",
+          "url": "https://www.bbc.co.uk/news/articles/cj5y12ge4rd3o?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "outlet": "TechCrunch",
+          "title": "Huang defends China chip strategy, denies national security violations",
+          "url": "https://techcrunch.com/2026/12/01/huang-defends-china-chip-strategy-denies-national-security-violations/"
+        }
+      ],
+      "has_article": true
+    },
+    {
+      "id": "2026-12-01T17-c03",
+      "drop": "2026-12-01T17",
+      "headline": "US job openings rise to 7.74 million, a 2.5-year high",
+      "summary": "Available positions rose by 214,000 to 7.74 million in October, the highest since May 2024, CNBC reports. MarketWatch says companies are also hiring at the fastest pace in a few years.",
+      "why_it_matters": "A firm labor market adds to the case for another Fed rate hike, which would keep borrowing costs for mortgages and loans high.",
+      "region": "US",
+      "topics": [
+        "jobs-labor",
+        "economy",
+        "fed-rates"
+      ],
+      "entities": [
+        "Federal Reserve"
+      ],
+      "importance": 3,
+      "follows": null,
+      "storyline_id": "sl-fed-warsh",
+      "published_at": "2026-12-01T15:45:00.000Z",
+      "sources": [
+        {
+          "outlet": "CNBC",
+          "title": "Job openings rose in October to highest level in more than two years",
+          "url": "https://www.cnbc.com/2026/12/01/job-openings-report-october-2026.html"
+        },
+        {
+          "outlet": "MarketWatch",
+          "title": "Job openings hit 2½-year high. Is hiring also on the upswing?",
+          "url": "https://www.marketwatch.com/story/job-openings-hit-2-year-high-is-hiring-also-on-the-upswing-bd25232d?mod=mw_rss_topstories"
+        }
+      ],
+      "has_article": true
+    },
+    {
+      "id": "2026-12-01T17-c04",
+      "drop": "2026-12-01T17",
+      "headline": "10-year Treasury yield tops 5% on Fed hike bets",
+      "summary": "Treasuries fell and the 10-year yield rose back above 5% as expectations for Fed rate hikes mounted after stock gains, higher oil prices and a strong labor-market indicator, Bloomberg reports.",
+      "why_it_matters": "Higher Treasury yields push up mortgage and business borrowing rates and weigh on stock valuations.",
+      "region": "US",
+      "topics": [
+        "markets",
+        "fed-rates"
+      ],
+      "entities": [
+        "Federal Reserve"
+      ],
+      "importance": 3,
+      "follows": null,
+      "storyline_id": "sl-fed-warsh",
+      "published_at": "2026-12-01T14:54:01.000Z",
+      "sources": [
+        {
+          "outlet": "Bloomberg",
+          "title": "US 10-Year Yield Tops 5% as Wagers on Fed Rate Hikes Mount",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-01/us-10-year-yield-rises-past-5-as-risk-assets-recover-oil-gains"
+        },
+        {
+          "outlet": "Bloomberg",
+          "title": "Bond Traders Eye Jobs for Fed Rate-Hike Path Clues",
+          "url": "https://www.bloomberg.com/news/videos/2026-12-01/bond-traders-eye-jobs-for-fed-rate-hike-path-clues-video"
+        }
+      ],
+      "has_article": false
+    },
+    {
+      "id": "2026-12-01T17-c05",
+      "drop": "2026-12-01T17",
+      "headline": "US stocks rise for a third day as tech rebounds",
+      "summary": "US stocks rose for a third straight session as a revived tech trade outweighed concern about higher Treasury yields, Bloomberg reports. Factory activity also held strong in November on a pickup in new orders and hiring.",
+      "why_it_matters": "Retirement accounts are heavily tied to tech shares, and solid factory data supports the growth outlook.",
+      "region": "US",
+      "topics": [
+        "markets",
+        "economy"
+      ],
+      "entities": [
+        "Nvidia"
+      ],
+      "importance": 3,
+      "follows": null,
+      "storyline_id": null,
+      "published_at": "2026-12-01T12:38:01.000Z",
+      "sources": [
+        {
+          "outlet": "Bloomberg",
+          "title": "US Stocks Extend Tech-Driven Rally With Risk Appetite Revival",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-01/us-futures-rally-as-nvidia-s-surge-ripples-across-the-ai-complex"
+        },
+        {
+          "outlet": "Bloomberg",
+          "title": "US Factory Activity Holds Strong on Pickup in New Orders",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-01/us-factory-activity-holds-strong-on-pickup-in-new-orders-hiring"
+        }
+      ],
+      "has_article": false
+    },
+    {
+      "id": "2026-12-01T17-c06",
+      "drop": "2026-12-01T17",
+      "headline": "Russia strikes Kyiv in major daytime attack, hitting key bridge",
+      "summary": "Russia fired ballistic and cruise missiles at Ukraine, killing five people in Kyiv and injuring more than 50, the BBC reports. The UK ambassador's residence was damaged by shrapnel, according to the UK government.",
+      "why_it_matters": "Intensifying strikes come as US-brokered peace efforts continue, and damage to a British diplomatic site raises risks for allies.",
+      "region": "Europe",
+      "topics": [
+        "war-conflict",
+        "europe"
+      ],
+      "entities": [
+        "Russia",
+        "Ukraine",
+        "Kyiv"
+      ],
+      "importance": 4,
+      "follows": "2026-12-01T03-c12",
+      "storyline_id": "sl-ukraine-us-rift",
+      "published_at": "2026-12-01T12:51:01.000Z",
+      "sources": [
+        {
+          "outlet": "BBC",
+          "title": "Russia strikes key Ukrainian bridge in major daytime attack",
+          "url": "https://www.bbc.co.uk/news/articles/cxj0514zge6yo?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "outlet": "The Guardian",
+          "title": "UK ambassador’s Kyiv residence damaged amid Russian missile and drone strikes",
+          "url": "https://www.theguardian.com/world/2026/dec/01/russia-launches-mass-missile-and-drone-strikes-on-ukraine"
+        }
+      ],
+      "has_article": true
+    },
+    {
+      "id": "2026-12-01T17-c07",
+      "drop": "2026-12-01T17",
+      "headline": "Zelenskyy says Patriot deliveries depend on Hegseth",
+      "summary": "Ukraine's push for more air defense interceptors has produced results that are 'not enough,' Zelenskyy said Monday, adding that delivery of Patriot missiles depends solely on Defense Secretary Hegseth. Kushner called his meeting with Zelenskyy intense and serious.",
+      "why_it_matters": "Patriot supply decisions in Washington directly affect Ukraine's ability to defend cities as US-led peace efforts proceed.",
+      "region": "Europe",
+      "topics": [
+        "defense",
+        "war-conflict"
+      ],
+      "entities": [
+        "Volodymyr Zelenskyy",
+        "Pete Hegseth",
+        "Jared Kushner"
+      ],
+      "importance": 3,
+      "follows": null,
+      "storyline_id": "sl-ukraine-us-rift",
+      "published_at": "2026-12-01T12:00:00.000Z",
+      "sources": [
+        {
+          "outlet": "Defense News",
+          "title": "Delivery of Patriot missiles to Ukraine ‘depends solely’ on Hegseth, Zelenskyy says",
+          "url": "https://www.defensenews.com/pentagon/2026/12/01/delivery-of-patriot-missiles-to-ukraine-depends-solely-on-hegseth-zelenskyy-says/"
+        },
+        {
+          "outlet": "The Hill",
+          "title": "Kushner labels Zelensky meeting 'intense and serious'",
+          "url": "https://thehill.com/homenews/administration/6250903-kushner-zelensky-peace-talks/"
+        }
+      ],
+      "has_article": true
+    },
+    {
+      "id": "2026-12-01T17-c08",
+      "drop": "2026-12-01T17",
+      "headline": "Russia's refining falls to near three-decade low, imports rise",
+      "summary": "Ukrainian drone attacks have pushed Russian refining activity to its lowest level in almost three decades, forcing the major fuel exporter to rely increasingly on imports, Bloomberg reports.",
+      "why_it_matters": "Pressure on Russian fuel supply shows the strike campaign's economic effect and can influence global diesel prices.",
+      "region": "Europe",
+      "topics": [
+        "energy",
+        "war-conflict"
+      ],
+      "entities": [
+        "Russia",
+        "Ukraine"
+      ],
+      "importance": 3,
+      "follows": null,
+      "storyline_id": null,
+      "published_at": "2026-12-01T16:49:27.000Z",
+      "sources": [
+        {
+          "outlet": "Bloomberg",
+          "title": "Diesel Powerhouse Russia Ramps Up Imports After Drone Strikes",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-01/diesel-powerhouse-russia-ramps-up-imports-after-drone-strikes"
+        }
+      ],
+      "has_article": false
+    },
+    {
+      "id": "2026-12-01T17-c09",
+      "drop": "2026-12-01T17",
+      "headline": "Eisenkot seals coalition deals with Bennett and Lapid",
+      "summary": "Gadi Eisenkot reached coalition agreements with Naftali Bennett and Yair Lapid and says he aims to move quickly to present a government to the Knesset. Al Jazeera reports he has until December 6.",
+      "why_it_matters": "A new Israeli government could replace Netanyahu and shape US-Israel policy on Iran and Gaza.",
+      "region": "Middle East",
+      "topics": [
+        "middle-east",
+        "geopolitics"
+      ],
+      "entities": [
+        "Gadi Eisenkot",
+        "Naftali Bennett",
+        "Yair Lapid",
+        "Benjamin Netanyahu"
+      ],
+      "importance": 4,
+      "follows": "2026-12-01T08-c07",
+      "storyline_id": "sl-israel-election",
+      "published_at": "2026-12-01T12:25:28.000Z",
+      "sources": [
+        {
+          "outlet": "Al Jazeera",
+          "title": "Israel’s Eisenkot reaches coalition deal with Naftali Bennett, Yair Lapid",
+          "url": "https://www.aljazeera.com/news/2026/12/1/israels-eisenkot-reaches-coalition-deal-with-naftali-bennett-yair-lapid?traffic_source=rss"
+        },
+        {
+          "outlet": "Financial Times",
+          "title": "Eisenkot moves closer to forming government after coalition deals",
+          "url": "https://www.ft.com/content/56bce659-c810-49de-ad06-dd5ea245cd5c?syn-25a6b1a6=1"
+        }
+      ],
+      "has_article": true
+    },
+    {
+      "id": "2026-12-01T17-c10",
+      "drop": "2026-12-01T17",
+      "headline": "Trump says he had 'very good conversation' with Eisenkot",
+      "summary": "Trump told Axios he had a very good conversation with Eisenkot, their first call, which took place Monday. Eisenkot leads the Yashar party and could soon replace Netanyahu as prime minister.",
+      "why_it_matters": "Early US contact with Israel's likely next leader signals how Washington may handle Iran policy in a transition.",
+      "region": "Middle East",
+      "topics": [
+        "middle-east",
+        "us-politics"
+      ],
+      "entities": [
+        "Donald Trump",
+        "Gadi Eisenkot"
+      ],
+      "importance": 3,
+      "follows": "2026-12-01T08-c07",
+      "storyline_id": "sl-israel-election",
+      "published_at": "2026-12-01T16:52:33.000Z",
+      "sources": [
+        {
+          "outlet": "Axios",
+          "title": "Trump tells Axios he had \"very good conversation\" with Israel's Eisenkot",
+          "url": "https://www.axios.com/2026/12/01/eisenkot-trump-call-israel-netanyahu"
+        }
+      ],
+      "has_article": false
+    },
+    {
+      "id": "2026-12-01T17-c11",
+      "drop": "2026-12-01T17",
+      "headline": "Settlers burn West Bank churches; US envoy condemns attacks",
+      "summary": "Israeli settlers set fire to churches in Taybeh and Aboud, per Al Jazeera, BBC and the Guardian. The US ambassador condemned the attacks as terrorism, and the Guardian reports Italy is considering joining a boycott of settler goods.",
+      "why_it_matters": "The attacks drew rare condemnation across Israeli politics and from a close US ally, and they affect Christian sites tied to American communities.",
+      "region": "Middle East",
+      "topics": [
+        "middle-east",
+        "geopolitics"
+      ],
+      "entities": [
+        "West Bank",
+        "Israel",
+        "Italy"
+      ],
+      "importance": 3,
+      "follows": null,
+      "storyline_id": null,
+      "published_at": "2026-12-01T13:46:27.000Z",
+      "sources": [
+        {
+          "outlet": "BBC",
+          "title": "Israeli extremists set fire to West Bank churches as US envoy condemns 'disgusting acts'",
+          "url": "https://www.bbc.co.uk/news/articles/cmn907005893o?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "outlet": "The Guardian",
+          "title": "Israeli militants burn nativity scene in ‘acts of terrorism’ at West Bank churches",
+          "url": "https://www.theguardian.com/world/2026/dec/01/israeli-militants-set-fire-churches-west-bank-acts-terrorism"
+        },
+        {
+          "outlet": "Al Jazeera",
+          "title": "‘Intolerable’: Settler attacks on West Bank churches prompt condemnations",
+          "url": "https://www.aljazeera.com/news/2026/12/1/intolerable-settler-attacks-on-west-bank-churches-prompt-condemnations?traffic_source=rss"
+        }
+      ],
+      "has_article": true
+    },
+    {
+      "id": "2026-12-01T17-c12",
+      "drop": "2026-12-01T17",
+      "headline": "UN body cites crimes against humanity by Israel in Lebanon",
+      "summary": "The UN human rights office says it has reasonable grounds to believe Israel committed crimes against humanity and war crimes in Lebanon since March, and that Hezbollah committed war crimes. Israel's response was not in the articles provided.",
+      "why_it_matters": "The findings raise legal and diplomatic pressure on Israel and its partners, including the US.",
+      "region": "Middle East",
+      "topics": [
+        "middle-east",
+        "war-conflict"
+      ],
+      "entities": [
+        "United Nations",
+        "Israel",
+        "Hezbollah",
+        "Lebanon"
+      ],
+      "importance": 3,
+      "follows": null,
+      "storyline_id": null,
+      "published_at": "2026-12-01T10:38:36.000Z",
+      "sources": [
+        {
+          "outlet": "NPR",
+          "title": "The U.N. says it believes Israel may have committed crimes against humanity in Lebanon",
+          "url": "https://www.npr.org/2026/12/01/g-s1-156302/un-report-israel-lebanon"
+        },
+        {
+          "outlet": "The Guardian",
+          "title": "UN group accuses Israel of crimes against humanity in Lebanon",
+          "url": "https://www.theguardian.com/world/2026/dec/01/israel-crimes-against-humanity-lebanon-hezbollah-un-report-human-rights"
+        }
+      ],
+      "has_article": true
+    },
+    {
+      "id": "2026-12-01T17-c13",
+      "drop": "2026-12-01T17",
+      "headline": "Houthi strike reportedly kills 60 Yemeni soldiers in Saudi Arabia",
+      "summary": "An overnight Houthi missile attack across the Saudi border reportedly killed 60 Yemeni soldiers and injured 150, the Guardian reports. The toll has not been confirmed. Separately, Qatar says it is trying to revive US-Iran talks.",
+      "why_it_matters": "Escalation around Saudi Arabia threatens Gulf oil infrastructure and complicates efforts to end the US-Iran conflict.",
+      "region": "Middle East",
+      "topics": [
+        "middle-east",
+        "war-conflict"
+      ],
+      "entities": [
+        "Houthis",
+        "Saudi Arabia",
+        "Qatar",
+        "Iran"
+      ],
+      "importance": 3,
+      "follows": "2026-12-01T08-c08",
+      "storyline_id": "sl-us-iran-war",
+      "published_at": "2026-12-01T12:40:28.000Z",
+      "sources": [
+        {
+          "outlet": "The Guardian",
+          "title": "Houthi strike on Saudi Arabia reportedly kills 60 Yemeni soldiers",
+          "url": "https://www.theguardian.com/world/2026/dec/01/houthi-strike-saudi-arabia-reportedly-kills-yemeni-soldiers"
+        },
+        {
+          "outlet": "Al Jazeera",
+          "title": "Qatar says it’s trying to revive US-Iran talks",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/1/qatar-says-its-trying-to-revive-us-iran-talks?traffic_source=rss"
+        }
+      ],
+      "has_article": true
+    },
+    {
+      "id": "2026-12-01T17-c14",
+      "drop": "2026-12-01T17",
+      "headline": "Kim Jong Un meets Xi in Beijing on first state visit since 1982",
+      "summary": "Kim Jong Un arrived in Beijing by armored train and held talks with Xi Jinping, who vowed firm support, per the BBC. The Guardian says they discussed issues of common concern.",
+      "why_it_matters": "Closer China-North Korea ties complicate US efforts to pressure Pyongyang over missiles and sanctions.",
+      "region": "Asia",
+      "topics": [
+        "geopolitics",
+        "asia",
+        "china"
+      ],
+      "entities": [
+        "Kim Jong Un",
+        "Xi Jinping",
+        "North Korea",
+        "China"
+      ],
+      "importance": 3,
+      "follows": "2026-12-01T03-c18",
+      "storyline_id": null,
+      "published_at": "2026-12-01T12:57:05.000Z",
+      "sources": [
+        {
+          "outlet": "BBC",
+          "title": "China's Xi vows 'firm support' to Kim on first day of North Korean leader's state visit",
+          "url": "https://www.bbc.co.uk/news/articles/c6zjrp3lk84zo?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "outlet": "The Guardian",
+          "title": "Kim Jong-un holds talks with Xi Jinping during first state visit to China",
+          "url": "https://www.theguardian.com/world/2026/dec/01/kim-jong-un-arrives-in-beijing-on-armoured-train-for-first-state-visit-to-china"
+        }
+      ],
+      "has_article": true
+    },
+    {
+      "id": "2026-12-01T17-c15",
+      "drop": "2026-12-01T17",
+      "headline": "Yen weakens past 160 per dollar, raising intervention watch",
+      "summary": "The yen fell past the closely watched 160 per dollar level, its weakest since July, putting traders on alert for possible steps by Japanese authorities to support the currency, Bloomberg reports.",
+      "why_it_matters": "A weak yen and possible Japanese intervention can move global bond and currency markets, including US Treasuries.",
+      "region": "Asia",
+      "topics": [
+        "markets",
+        "economy"
+      ],
+      "entities": [
+        "Japan"
+      ],
+      "importance": 2,
+      "follows": null,
+      "storyline_id": null,
+      "published_at": "2026-12-01T16:55:23.000Z",
+      "sources": [
+        {
+          "outlet": "Bloomberg",
+          "title": "Yen at Weakest Since July Puts Traders on Intervention Watch",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-01/yen-at-weakest-since-july-puts-traders-on-intervention-watch"
+        }
+      ],
+      "has_article": false
+    },
+    {
+      "id": "2026-12-01T17-c16",
+      "drop": "2026-12-01T17",
+      "headline": "Eurozone inflation eases to 3.7% but rate hike still looms",
+      "summary": "Euro zone inflation eased from a three-year high to 3.7%, but a rate hike still looms, CNBC reports. Europe has been hit by an energy price shock tied to the Iran war and the Russia-Ukraine war.",
+      "why_it_matters": "Energy-driven inflation abroad shows the global reach of the Iran war and affects US exporters and the dollar.",
+      "region": "Europe",
+      "topics": [
+        "economy",
+        "energy"
+      ],
+      "entities": [
+        "European Central Bank"
+      ],
+      "importance": 3,
+      "follows": null,
+      "storyline_id": null,
+      "published_at": "2026-12-01T11:23:18.000Z",
+      "sources": [
+        {
+          "outlet": "CNBC",
+          "title": "Euro zone inflation eases from three-year high — but rate hike still looms",
+          "url": "https://www.cnbc.com/2026/12/01/euro-zone-inflation-interest-rates.html"
+        }
+      ],
+      "has_article": true
+    },
+    {
+      "id": "2026-12-01T17-c17",
+      "drop": "2026-12-01T17",
+      "headline": "Ford to end car production in Germany, cutting 2,300 jobs",
+      "summary": "Ford will stop making cars at its Cologne plant from mid-2028, ending a century of German production, with 2,300 jobs lost. The Guardian cites Chinese competition and a slowing EV transition.",
+      "why_it_matters": "The move shows pressure on legacy automakers from Chinese rivals, a trend affecting US carmakers' global plans.",
+      "region": "Europe",
+      "topics": [
+        "autos-transport",
+        "europe"
+      ],
+      "entities": [
+        "Ford",
+        "Cologne"
+      ],
+      "importance": 3,
+      "follows": null,
+      "storyline_id": null,
+      "published_at": "2026-12-01T11:58:29.000Z",
+      "sources": [
+        {
+          "outlet": "Financial Times",
+          "title": "Ford to end German car production after 100-year history",
+          "url": "https://www.ft.com/content/0501d9c4-5182-4808-adec-1938ec5d5586?syn-25a6b1a6=1"
+        },
+        {
+          "outlet": "The Guardian",
+          "title": "Ford to end car production in Germany after nearly a century",
+          "url": "https://www.theguardian.com/business/2026/dec/01/ford-end-german-car-production-cologne-plant-jobs"
+        }
+      ],
+      "has_article": true
+    },
+    {
+      "id": "2026-12-01T17-c18",
+      "drop": "2026-12-01T17",
+      "headline": "Spain's conservative winner vows to govern, needs Vox",
+      "summary": "Alberto Núñez Feijóo's People's Party won Sunday's election but lacks a majority without Vox. He promised to govern for all Spaniards without naming potential partners. Fox News reports the Trump administration hopes to work with the next government on migration.",
+      "why_it_matters": "A right-leaning Spanish government could change ties with Washington on NATO, migration and US base access.",
+      "region": "Europe",
+      "topics": [
+        "elections",
+        "europe"
+      ],
+      "entities": [
+        "Alberto Núñez Feijóo",
+        "People's Party",
+        "Vox",
+        "Spain"
+      ],
+      "importance": 3,
+      "follows": "2026-12-01T03-c15",
+      "storyline_id": null,
+      "published_at": "2026-12-01T12:30:08.000Z",
+      "sources": [
+        {
+          "outlet": "BBC",
+          "title": "Spain's vote-winner vows to govern but not cling to power at all costs",
+          "url": "https://www.bbc.co.uk/news/articles/cm1ew48pzg1jo?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "outlet": "The Guardian",
+          "title": "Feijóo omits mention of Vox as he vows to govern for all Spaniards",
+          "url": "https://www.theguardian.com/world/2026/dec/01/feijoo-speech-spain-election-peoples-party-vox"
+        },
+        {
+          "outlet": "Fox News",
+          "title": "Spain's right-wing victory could reshape ties with Trump after years of clashes over NATO, Iran",
+          "url": "https://www.foxnews.com/politics/spain-right-wing-victory-reshape-ties-trump-years-clashes-nato-iran"
+        }
+      ],
+      "has_article": true
+    },
+    {
+      "id": "2026-12-01T17-c19",
+      "drop": "2026-12-01T17",
+      "headline": "NATO's new Arctic force drills with Finnish troops",
+      "summary": "A new NATO force designed to move quickly from Sweden to defend Finland is training with Finnish troops in Lapland for the first time, testing reinforcement of the alliance's longest border with Russia.",
+      "why_it_matters": "The drill shows how NATO is shoring up its northern flank, a commitment that involves US forces.",
+      "region": "Europe",
+      "topics": [
+        "defense",
+        "europe"
+      ],
+      "entities": [
+        "NATO",
+        "Finland",
+        "Sweden",
+        "Russia"
+      ],
+      "importance": 2,
+      "follows": null,
+      "storyline_id": null,
+      "published_at": "2026-12-01T16:20:48.000Z",
+      "sources": [
+        {
+          "outlet": "Defense News",
+          "title": "NATO’s new Arctic force drills with Finnish troops for first time",
+          "url": "https://www.defensenews.com/global/europe/2026/12/01/natos-new-arctic-force-drills-with-finnish-troops-for-first-time/"
+        }
+      ],
+      "has_article": true
+    },
+    {
+      "id": "2026-12-01T17-c20",
+      "drop": "2026-12-01T17",
+      "headline": "Narva residents fear hardship after Estonia closes Russia border",
+      "summary": "Residents of Narva, a mostly Russian-speaking Estonian city, say the closure of the Russia crossing after a spate of attacks will make life harder, the Guardian reports.",
+      "why_it_matters": "The closure shows how the war is hardening NATO's eastern frontier and affecting civilians living along it.",
+      "region": "Europe",
+      "topics": [
+        "europe",
+        "geopolitics"
+      ],
+      "entities": [
+        "Estonia",
+        "Russia",
+        "Narva"
+      ],
+      "importance": 2,
+      "follows": "2026-12-01T03-c13",
+      "storyline_id": null,
+      "published_at": "2026-12-01T13:30:00.000Z",
+      "sources": [
+        {
+          "outlet": "The Guardian",
+          "title": "Fears of hardship in Estonian border city as crossing to Russia closed after spate of attacks",
+          "url": "https://www.theguardian.com/world/2026/dec/01/estonia-border-city-narva-russia-crossing-closed"
+        },
+        {
+          "outlet": "Defense News",
+          "title": "Estonia fully shuts border with Russia after months of increased hostility",
+          "url": "https://www.defensenews.com/global/europe/2026/12/01/estonia-fully-shuts-border-with-russia-after-months-of-increased-hostility/"
+        }
+      ],
+      "has_article": true
+    },
+    {
+      "id": "2026-12-01T17-c21",
+      "drop": "2026-12-01T17",
+      "headline": "Channel 4 board member quits over Huw Edwards documentary",
+      "summary": "A Channel 4 board member resigned over the broadcaster's plan to proceed with a documentary about Huw Edwards, who was convicted over indecent images of children. Channel 4 says there is public interest in confronting Edwards.",
+      "why_it_matters": "The row tests how UK media balance public interest against harm to victims; limited direct US relevance.",
+      "region": "Europe",
+      "topics": [
+        "culture-sports",
+        "europe"
+      ],
+      "entities": [
+        "Channel 4",
+        "Huw Edwards",
+        "Lisa Nandy"
+      ],
+      "importance": 2,
+      "follows": null,
+      "storyline_id": null,
+      "published_at": "2026-12-01T13:48:08.000Z",
+      "sources": [
+        {
+          "outlet": "The Guardian",
+          "title": "Channel 4 board member resigns over Huw Edwards documentary",
+          "url": "https://www.theguardian.com/media/2026/dec/01/channel-4-news-boss-considered-harm-victims-huw-edwards-documentary"
+        }
+      ],
+      "has_article": true
+    },
+    {
+      "id": "2026-12-01T17-c22",
+      "drop": "2026-12-01T17",
+      "headline": "Los Angeles floods as powerful storm brings evacuations",
+      "summary": "A powerful winter storm is bringing heavy rain and flash flood warnings to southern California, with at least an inch an hour in places. Forecasters expect 3 to 6 inches, and Universal Studios and the LA zoo closed.",
+      "why_it_matters": "Flash flooding threatens lives, roads and homes across the Los Angeles area.",
+      "region": "US",
+      "topics": [
+        "climate",
+        "science"
+      ],
+      "entities": [
+        "Los Angeles",
+        "National Weather Service"
+      ],
+      "importance": 4,
+      "follows": "2026-12-01T03-c36",
+      "storyline_id": null,
+      "published_at": "2026-12-01T15:55:36.000Z",
+      "sources": [
+        {
+          "outlet": "The Guardian",
+          "title": "Powerful storm threatens ‘significant flooding’ across southern California",
+          "url": "https://www.theguardian.com/us-news/2026/dec/01/la-storm-heavy-rain-flooding-california"
+        },
+        {
+          "outlet": "The Hill",
+          "title": "LA storm closes Universal Studios, zoo",
+          "url": "https://thehill.com/homenews/state-watch/6251142-la-storm-flooding-universal-studios-zoo-dune-part-three/"
+        }
+      ],
+      "has_article": true
+    },
+    {
+      "id": "2026-12-01T17-c23",
+      "drop": "2026-12-01T17",
+      "headline": "House Democrats split over procedural vote on energy permitting bill",
+      "summary": "Axios reports House Democratic leaders urged members not to help Republicans bring the Senate's permitting bill to the floor, even those who support it. The White House energy council director urged passage, saying it could lower energy costs.",
+      "why_it_matters": "The bill would speed energy and infrastructure projects, but critics raise environmental and historic-site concerns.",
+      "region": "US",
+      "topics": [
+        "policy-regulation",
+        "energy",
+        "us-politics"
+      ],
+      "entities": [
+        "House Democrats",
+        "National Energy Dominance Council"
+      ],
+      "importance": 3,
+      "follows": "2026-12-01T03-c25",
+      "storyline_id": null,
+      "published_at": "2026-12-01T15:26:17.000Z",
+      "sources": [
+        {
+          "outlet": "Axios",
+          "title": "House Democrats face 11th-hour standoff on energy permitting before taking power",
+          "url": "https://www.axios.com/2026/12/01/house-democrats-energy-permitting-baaja-vote"
+        },
+        {
+          "outlet": "Washington Examiner",
+          "title": "White House energy director urges Congress to pass permit reform legislation: ‘This could be Christmas come early’",
+          "url": "https://www.washingtonexaminer.com/policy/energy-and-environment/4818499/white-house-energy-director-permit-reform-christmas/"
+        },
+        {
+          "outlet": "Axios",
+          "title": "The Black history at stake in Congress' energy bill",
+          "url": "https://www.axios.com/2026/12/01/permitting-bill-historic-black-cemeteries-slavery"
+        }
+      ],
+      "has_article": false
+    },
+    {
+      "id": "2026-12-01T17-c24",
+      "drop": "2026-12-01T17",
+      "headline": "Trump says Schumer 'deserves' to lead Senate Democrats",
+      "summary": "Trump said Schumer deserves to lead Democrats for another two years and that he expects to work with incoming majorities on issues including healthcare, the Washington Examiner reports.",
+      "why_it_matters": "Signals of cooperation affect prospects for year-end spending and healthcare legislation.",
+      "region": "US",
+      "topics": [
+        "us-politics"
+      ],
+      "entities": [
+        "Donald Trump",
+        "Chuck Schumer"
+      ],
+      "importance": 2,
+      "follows": null,
+      "storyline_id": "sl-midterms-2026",
+      "published_at": "2026-12-01T17:02:19.000Z",
+      "sources": [
+        {
+          "outlet": "Washington Examiner",
+          "title": "Trump says Schumer ‘deserves’ to be Senate majority leader: ‘He did a good job’",
+          "url": "https://www.washingtonexaminer.com/news/white-house/4818779/trump-says-schumer-deserves-senate-majority-leader/"
+        }
+      ],
+      "has_article": false
+    },
+    {
+      "id": "2026-12-01T17-c25",
+      "drop": "2026-12-01T17",
+      "headline": "Trump withdraws Texas judge pick as GOP races to confirm nominees",
+      "summary": "Trump withdrew his nomination of a Justice Department official for a Texas federal judgeship and nominated Sen. John Cornyn's preferred candidate, as Republicans have limited time before losing the Senate majority.",
+      "why_it_matters": "Lifetime judgeships confirmed in the lame duck will shape federal courts for decades.",
+      "region": "US",
+      "topics": [
+        "courts",
+        "us-politics"
+      ],
+      "entities": [
+        "Donald Trump",
+        "John Cornyn"
+      ],
+      "importance": 2,
+      "follows": null,
+      "storyline_id": "sl-midterms-2026",
+      "published_at": "2026-12-01T16:35:35.000Z",
+      "sources": [
+        {
+          "outlet": "Washington Examiner",
+          "title": "Trump withdraws Texas judge pick and nominates Cornyn’s preferred candidate",
+          "url": "https://www.washingtonexaminer.com/news/justice/4818614/steve-fahey-texas-judge-cornyn-candidate/"
+        }
+      ],
+      "has_article": false
+    },
+    {
+      "id": "2026-12-01T17-c26",
+      "drop": "2026-12-01T17",
+      "headline": "Super PAC launches to block Newsom's 2028 White House bid",
+      "summary": "A new 'No to Newsom' PAC launched with the stated aim of preventing California Gov. Gavin Newsom from becoming president. Newsom is weighing a run; no Democrat has formally announced for 2028.",
+      "why_it_matters": "It signals the 2028 race is already taking shape, with opposition research starting early.",
+      "region": "US",
+      "topics": [
+        "elections",
+        "us-politics"
+      ],
+      "entities": [
+        "Gavin Newsom",
+        "No to Newsom PAC"
+      ],
+      "importance": 2,
+      "follows": null,
+      "storyline_id": null,
+      "published_at": "2026-12-01T16:09:13.000Z",
+      "sources": [
+        {
+          "outlet": "The Hill",
+          "title": "Anti-Newsom PAC launches amid 2028 buzz",
+          "url": "https://thehill.com/homenews/campaign/6250858-anti-newsom-pac-launches-amid-2028-buzz/"
+        },
+        {
+          "outlet": "Washington Examiner",
+          "title": "Super PAC opposing Newsom launches to stymie his 2028 hopes",
+          "url": "https://www.washingtonexaminer.com/news/campaigns/presidential/4818586/no-to-newsom-super-pac-2028/"
+        }
+      ],
+      "has_article": false
+    },
+    {
+      "id": "2026-12-01T17-c27",
+      "drop": "2026-12-01T17",
+      "headline": "Brookings projects US population may shrink for first time",
+      "summary": "Brookings projects the US population will shrink in 2026 for the first time as net migration turns negative, Fox News reports, linking the shift to the Trump immigration crackdown.",
+      "why_it_matters": "A shrinking population could affect labor supply, growth and entitlement financing.",
+      "region": "US",
+      "topics": [
+        "economy",
+        "policy-regulation",
+        "jobs-labor"
+      ],
+      "entities": [
+        "Brookings Institution"
+      ],
+      "importance": 3,
+      "follows": null,
+      "storyline_id": null,
+      "published_at": "2026-12-01T16:18:33.000Z",
+      "sources": [
+        {
+          "outlet": "Fox News",
+          "title": "Trump’s immigration crackdown puts US on brink of historic population reversal: study",
+          "url": "https://www.foxnews.com/politics/trumps-immigration-crackdown-puts-us-brink-historic-population-reversal-study"
+        }
+      ],
+      "has_article": true
+    },
+    {
+      "id": "2026-12-01T17-c28",
+      "drop": "2026-12-01T17",
+      "headline": "Democratic states sue HUD over rule on mixed-status households",
+      "summary": "Democratic attorneys general from 22 states and D.C., with Gov. Josh Shapiro, are suing HUD over Secretary Scott Turner's rule ending housing aid for mixed-status households. Critics of the suit say it puts illegal immigrants first.",
+      "why_it_matters": "The case will decide whether thousands of families, including US citizens, keep federal housing assistance.",
+      "region": "US",
+      "topics": [
+        "policy-regulation",
+        "courts"
+      ],
+      "entities": [
+        "HUD",
+        "Scott Turner",
+        "Josh Shapiro"
+      ],
+      "importance": 2,
+      "follows": null,
+      "storyline_id": null,
+      "published_at": "2026-12-01T10:00:26.000Z",
+      "sources": [
+        {
+          "outlet": "Fox News",
+          "title": "Dems accused of putting illegal immigrants first after suing Trump’s HUD over taxpayer-funded housing",
+          "url": "https://www.foxnews.com/politics/dems-accused-putting-illegal-immigrants-first-suing-trumps-hud-taxpayer-funded-housing"
+        }
+      ],
+      "has_article": true
+    },
+    {
+      "id": "2026-12-01T17-c29",
+      "drop": "2026-12-01T17",
+      "headline": "Report details ICE plan to monitor social media activity",
+      "summary": "A Christian Science Monitor and UC Berkeley investigation describes a sweeping ICE effort to monitor social media. ICE says it is necessary to keep its leaders and agents safe.",
+      "why_it_matters": "The program raises questions about surveillance, speech and privacy for citizens and noncitizens alike.",
+      "region": "US",
+      "topics": [
+        "policy-regulation",
+        "cybersecurity"
+      ],
+      "entities": [
+        "ICE",
+        "Christian Science Monitor"
+      ],
+      "importance": 2,
+      "follows": null,
+      "storyline_id": null,
+      "published_at": "2026-12-01T10:00:10.000Z",
+      "sources": [
+        {
+          "outlet": "Christian Science Monitor",
+          "title": "Inside ICE’s plan to monitor ‘all social media activities’",
+          "url": "https://www.csmonitor.com/USA/Justice/2026/1201/ice-social-media-monitoring-immigration?icid=rss"
+        }
+      ],
+      "has_article": true
+    },
+    {
+      "id": "2026-12-01T17-c30",
+      "drop": "2026-12-01T17",
+      "headline": "Nvidia to put AI servers in space with SpaceX next year",
+      "summary": "Nvidia said it co-designed a Kyber Galaxy AI server with SpaceX, linking 72 Rubin GPUs, to launch on satellites next year. Separately, Bloom Energy surged on a permit to power a $24 billion SpaceX data center in Texas.",
+      "why_it_matters": "AI computing is spreading into orbit and into huge power projects, driving energy demand and investor bets.",
+      "region": "US",
+      "topics": [
+        "ai",
+        "space",
+        "chips"
+      ],
+      "entities": [
+        "Nvidia",
+        "SpaceX",
+        "Bloom Energy"
+      ],
+      "importance": 3,
+      "follows": null,
+      "storyline_id": null,
+      "published_at": "2026-12-01T13:12:22.000Z",
+      "sources": [
+        {
+          "outlet": "CNBC",
+          "title": "Nvidia develops GPU system for space that will launch next year with SpaceX",
+          "url": "https://www.cnbc.com/2026/12/01/nvidia-kyber-galaxy-spacex-space.html"
+        },
+        {
+          "outlet": "Bloomberg",
+          "title": "Bloom Surges on Plan to Supply Power Systems for SpaceX Site",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-01/bloom-surges-on-deal-to-supply-power-systems-for-spacex-project"
+        }
+      ],
+      "has_article": true
+    },
+    {
+      "id": "2026-12-01T17-c31",
+      "drop": "2026-12-01T17",
+      "headline": "Anthropic says cryptography flaw is theoretical, no immediate threat",
+      "summary": "Anthropic says AI-driven research found a theoretical shortcut affecting math behind two US post-quantum cryptography standards. The company and MIT Technology Review say today's security systems are not at immediate risk, but it raises future questions.",
+      "why_it_matters": "Post-quantum standards are meant to protect banking and government data over decades.",
+      "region": "US",
+      "topics": [
+        "cybersecurity",
+        "ai"
+      ],
+      "entities": [
+        "Anthropic"
+      ],
+      "importance": 3,
+      "follows": "2026-12-01T03-c04",
+      "storyline_id": "sl-anthropic-pacing",
+      "published_at": "2026-12-01T10:25:16.000Z",
+      "sources": [
+        {
+          "outlet": "CNBC",
+          "title": "Anthropic says cryptography standards are vulnerable, but it poses no immediate threat",
+          "url": "https://www.cnbc.com/2026/12/01/anthropic-ai-math-security-shortcut.html"
+        },
+        {
+          "outlet": "MIT Technology Review",
+          "title": "Anthropic’s bombshell cryptography breakthrough is kind of fine, actually",
+          "url": "https://www.technologyreview.com/2026/12/01/1150237/anthropics-bombshell-cryptography-breakthrough-is-kind-of-fine-actually/"
+        }
+      ],
+      "has_article": true
+    },
+    {
+      "id": "2026-12-01T17-c32",
+      "drop": "2026-12-01T17",
+      "headline": "Microsoft AI chief says labs should halt models they can't control",
+      "summary": "Microsoft AI CEO Mustafa Suleyman told The Axios Show that AI companies should stop developing models they cannot reliably control, joining other AI leaders calling for more safety precautions.",
+      "why_it_matters": "Calls for limits from industry leaders may shape coming federal AI legislation.",
+      "region": "US",
+      "topics": [
+        "ai",
+        "policy-regulation"
+      ],
+      "entities": [
+        "Microsoft",
+        "Mustafa Suleyman"
+      ],
+      "importance": 2,
+      "follows": null,
+      "storyline_id": "sl-anthropic-pacing",
+      "published_at": "2026-12-01T10:00:09.000Z",
+      "sources": [
+        {
+          "outlet": "Axios",
+          "title": "Microsoft AI chief reveals when AI development should stop",
+          "url": "https://www.axios.com/2026/12/01/microsoft-ai-ceo-mustafa-suleyman-axios-show"
+        }
+      ],
+      "has_article": false
+    },
+    {
+      "id": "2026-12-01T17-c33",
+      "drop": "2026-12-01T17",
+      "headline": "Canada may take some public services offline after AI-powered hacks",
+      "summary": "Canada warned some public websites may go offline after unauthorized activity was detected on a web-based system last week. TechCrunch says Canada is the latest country hit by AI-driven attacks.",
+      "why_it_matters": "AI-enabled attacks on governments raise the risk for US agencies and infrastructure.",
+      "region": "Americas",
+      "topics": [
+        "cybersecurity",
+        "ai"
+      ],
+      "entities": [
+        "Canada"
+      ],
+      "importance": 3,
+      "follows": "2026-12-01T03-c37",
+      "storyline_id": null,
+      "published_at": "2026-12-01T12:44:26.000Z",
+      "sources": [
+        {
+          "outlet": "BBC",
+          "title": "Canada warns some public websites may go offline after AI cyber threats",
+          "url": "https://www.bbc.co.uk/news/articles/cqpv9dyxm4e3o?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "outlet": "TechCrunch",
+          "title": "Canada may take some public services offline following AI-powered hacks on government departments",
+          "url": "https://techcrunch.com/2026/12/01/canada-may-take-some-public-services-offline-following-ai-powered-hacks-on-government-departments/"
+        }
+      ],
+      "has_article": true
+    },
+    {
+      "id": "2026-12-01T17-c34",
+      "drop": "2026-12-01T17",
+      "headline": "Cerebras stock soars on Nvidia partnership",
+      "summary": "Shares of chipmaker Cerebras headed for their best day ever after a partnership with Nvidia, MarketWatch reports, though the stock remains well below its IPO price.",
+      "why_it_matters": "It shows investor appetite for AI chip alternatives amid volatility in the AI trade.",
+      "region": "US",
+      "topics": [
+        "chips",
+        "markets"
+      ],
+      "entities": [
+        "Cerebras",
+        "Nvidia"
+      ],
+      "importance": 2,
+      "follows": null,
+      "storyline_id": null,
+      "published_at": "2026-12-01T15:24:00.000Z",
+      "sources": [
+        {
+          "outlet": "MarketWatch",
+          "title": "Cerebras’s stock soars toward best day ever following Nvidia partnership",
+          "url": "https://www.marketwatch.com/story/cerebrass-stock-soars-toward-best-day-ever-following-nvidia-partnership-96e0d121?mod=mw_rss_topstories"
+        }
+      ],
+      "has_article": false
+    },
+    {
+      "id": "2026-12-01T17-c35",
+      "drop": "2026-12-01T17",
+      "headline": "Nvidia faces Dec. 4 deadline for delayed quarterly filing",
+      "summary": "MarketWatch reports that if Nvidia does not submit its 10-Q by Dec. 4, it could add to investor uncertainty, according to experts.",
+      "why_it_matters": "A missed filing could unsettle one of the market's largest holdings amid the Huang inquiry.",
+      "region": "US",
+      "topics": [
+        "markets",
+        "big-tech"
+      ],
+      "entities": [
+        "Nvidia"
+      ],
+      "importance": 2,
+      "follows": null,
+      "storyline_id": "sl-nvidia-huang",
+      "published_at": "2026-12-01T15:42:00.000Z",
+      "sources": [
+        {
+          "outlet": "MarketWatch",
+          "title": "Nvidia is coming up on a key financial filing deadline that investors are watching closely",
+          "url": "https://www.marketwatch.com/story/nvidia-is-coming-up-on-a-key-financial-filing-deadline-that-investors-are-watching-closely-48cb3171?mod=mw_rss_topstories"
+        }
+      ],
+      "has_article": false
+    },
+    {
+      "id": "2026-12-01T17-c36",
+      "drop": "2026-12-01T17",
+      "headline": "Dangote refinery lists in Africa's biggest IPO debut",
+      "summary": "Aliko Dangote's $48 billion refinery began trading after Africa's largest IPO, with an interim dividend of about $1.5 billion. Dangote Group also plans a $15 billion mining push into copper and bauxite.",
+      "why_it_matters": "The listing shows rising investor interest in African energy and could affect global fuel supply.",
+      "region": "Africa",
+      "topics": [
+        "energy",
+        "markets",
+        "africa"
+      ],
+      "entities": [
+        "Dangote Refinery",
+        "Aliko Dangote",
+        "Nigeria"
+      ],
+      "importance": 3,
+      "follows": null,
+      "storyline_id": null,
+      "published_at": "2026-12-01T09:57:48.000Z",
+      "sources": [
+        {
+          "outlet": "Bloomberg",
+          "title": "Dangote Refinery to Pay $1.5 Billion of Dividends on IPO",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-01/dangote-refinery-to-pay-1-5-billion-in-special-dividends-on-ipo"
+        },
+        {
+          "outlet": "Bloomberg",
+          "title": "Dangote Sees $15 Billion Mining Foray With Copper, Bauxite Focus",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-01/dangote-sees-15-billion-mining-foray-with-copper-bauxite-focus"
+        }
+      ],
+      "has_article": false
+    },
+    {
+      "id": "2026-12-01T17-c37",
+      "drop": "2026-12-01T17",
+      "headline": "Over 100 migrants die as boat capsizes off Mauritania",
+      "summary": "A boat from Senegal bound for Spain's Canary Islands capsized off Mauritania. Al Jazeera reports more than 100 dead, while the BBC cites an official saying more than 220 died.",
+      "why_it_matters": "It is one of the deadliest incidents on a dangerous migration route and highlights pressure behind European migration politics.",
+      "region": "Africa",
+      "topics": [
+        "africa",
+        "europe"
+      ],
+      "entities": [
+        "Mauritania",
+        "Senegal"
+      ],
+      "importance": 3,
+      "follows": null,
+      "storyline_id": null,
+      "published_at": "2026-12-01T13:41:44.000Z",
+      "sources": [
+        {
+          "outlet": "BBC",
+          "title": "More than 220 migrants die after boat capsizes off Mauritania, official says",
+          "url": "https://www.bbc.co.uk/news/articles/cqkg7d1z4yv1o?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "outlet": "Al Jazeera",
+          "title": "More than 100 killed after boat carrying migrants capsizes off Mauritania",
+          "url": "https://www.aljazeera.com/news/2026/12/1/more-than-100-killed-after-boat-carrying-migrants-capsizes-off-mauritania?traffic_source=rss"
+        }
+      ],
+      "has_article": true
+    },
+    {
+      "id": "2026-12-01T17-c38",
+      "drop": "2026-12-01T17",
+      "headline": "India's lower house passes bill to expand parliament by 50%",
+      "summary": "Modi's government narrowly passed a bill to increase the number of MPs by 50% and redraw electoral boundaries on its second attempt after several opposition parties switched sides. It now goes to the upper house.",
+      "why_it_matters": "Redrawing the political map of the world's most populous democracy could shift power among states and parties.",
+      "region": "Asia",
+      "topics": [
+        "asia",
+        "elections",
+        "policy-regulation"
+      ],
+      "entities": [
+        "Narendra Modi",
+        "India"
+      ],
+      "importance": 3,
+      "follows": null,
+      "storyline_id": null,
+      "published_at": "2026-12-01T13:26:17.000Z",
+      "sources": [
+        {
+          "outlet": "The Guardian",
+          "title": "India’s lower house passes divisive bill to increase number of MPs and redraw political map",
+          "url": "https://www.theguardian.com/world/2026/dec/01/india-passes-bill-increase-number-mps-redraw-political-map-modi"
+        },
+        {
+          "outlet": "BBC",
+          "title": "Modi government's bills to expand parliament clear first hurdle",
+          "url": "https://www.bbc.co.uk/news/articles/cmd91k1k1x98o?at_medium=RSS&at_campaign=rss"
+        }
+      ],
+      "has_article": true
+    },
+    {
+      "id": "2026-12-01T17-c39",
+      "drop": "2026-12-01T17",
+      "headline": "Duterte defense calls death squad accusations 'folklore' at ICC",
+      "summary": "Defense lawyers for former Philippine president Rodrigo Duterte questioned the existence of a death squad in Davao as his ICC trial on crimes against humanity continued.",
+      "why_it_matters": "The trial is a major test of international justice for drug-war killings.",
+      "region": "Asia",
+      "topics": [
+        "asia",
+        "crime-justice"
+      ],
+      "entities": [
+        "Rodrigo Duterte",
+        "International Criminal Court"
+      ],
+      "importance": 2,
+      "follows": "2026-12-01T03-c19",
+      "storyline_id": null,
+      "published_at": "2026-12-01T14:11:21.000Z",
+      "sources": [
+        {
+          "outlet": "BBC",
+          "title": "Ex-president Duterte defence dismiss death squad accusations as 'folklore'",
+          "url": "https://www.bbc.co.uk/news/articles/ckjwjy312ql3o?at_medium=RSS&at_campaign=rss"
+        }
+      ],
+      "has_article": true
+    },
+    {
+      "id": "2026-12-01T17-c40",
+      "drop": "2026-12-01T17",
+      "headline": "CBO report raises questions on cost of Navy shipbuilding plan",
+      "summary": "A new Congressional Budget Office report suggests the Navy's shipbuilding plan may cost considerably more than projected, raising questions about how much funding the Navy needs from Congress, Breaking Defense reports.",
+      "why_it_matters": "Shipbuilding costs drive the defense budget and the US ability to counter China at sea.",
+      "region": "US",
+      "topics": [
+        "defense",
+        "policy-regulation"
+      ],
+      "entities": [
+        "US Navy",
+        "Congressional Budget Office"
+      ],
+      "importance": 2,
+      "follows": null,
+      "storyline_id": null,
+      "published_at": "2026-12-01T16:55:00.000Z",
+      "sources": [
+        {
+          "outlet": "Breaking Defense",
+          "title": "The Navy’s shipbuilding plan may cost a lot more. Can Congress deliver?",
+          "url": "https://breakingdefense.com/2026/12/the-navys-shipbuilding-plan-may-cost-a-lot-more-can-congress-deliver/"
+        }
+      ],
+      "has_article": false
+    },
+    {
+      "id": "2026-12-01T17-c41",
+      "drop": "2026-12-01T17",
+      "headline": "Air Force drone wingmen reach live-fire milestones",
+      "summary": "General Atomics' YFQ-42A fired an AMRAAM missile from its internal weapons bay in the second live shot for the Collaborative Combat Aircraft program, and Boeing's MQ-28 launched a small diameter bomb for the first time.",
+      "why_it_matters": "Armed autonomous wingmen are moving toward service and could reshape US air combat.",
+      "region": "US",
+      "topics": [
+        "defense",
+        "robotics",
+        "ai"
+      ],
+      "entities": [
+        "General Atomics",
+        "Boeing",
+        "US Air Force"
+      ],
+      "importance": 3,
+      "follows": null,
+      "storyline_id": null,
+      "published_at": "2026-12-01T15:34:25.000Z",
+      "sources": [
+        {
+          "outlet": "Breaking Defense",
+          "title": "General Atomics drone wingman conducts first live shot",
+          "url": "https://breakingdefense.com/2026/12/general-atomics-drone-wingman-marks-first-live-shot/"
+        },
+        {
+          "outlet": "Defense News",
+          "title": "Boeing’s Ghost Bat combat drone executes its first air-to-ground strike",
+          "url": "https://www.defensenews.com/video/2026/12/01/boeings-ghost-bat-combat-drone-executes-its-first-air-to-ground-strike/"
+        }
+      ],
+      "has_article": false
+    },
+    {
+      "id": "2026-12-01T17-c42",
+      "drop": "2026-12-01T17",
+      "headline": "China tightens humanoid robot export controls",
+      "summary": "China restricted exports of the most powerful humanoid robots and underlying technology, CNBC reports, the latest measure aimed at limiting the country's tech going overseas.",
+      "why_it_matters": "The controls could limit US access to Chinese robotics as the two countries compete in the field.",
+      "region": "Asia",
+      "topics": [
+        "robotics",
+        "china",
+        "trade"
+      ],
+      "entities": [
+        "China"
+      ],
+      "importance": 3,
+      "follows": "2026-12-01T03-c06",
+      "storyline_id": null,
+      "published_at": "2026-12-01T15:37:08.000Z",
+      "sources": [
+        {
+          "outlet": "CNBC",
+          "title": "China restricts exports of humanoid robots — and underlying tech",
+          "url": "https://www.cnbc.com/2026/12/01/china-humanoid-robot-export-controls.html"
+        }
+      ],
+      "has_article": true
+    },
+    {
+      "id": "2026-12-01T17-c43",
+      "drop": "2026-12-01T17",
+      "headline": "Earth spends a full week above 2°C of warming for first time",
+      "summary": "Ars Technica reports the planet spent a full week more than 2 degrees Celsius above pre-industrial levels, a new milestone, after November became the first month to reach that level.",
+      "why_it_matters": "Sustained warming at this level brings more extreme heat, storms and costs for US communities.",
+      "region": "Global",
+      "topics": [
+        "climate",
+        "science"
+      ],
+      "entities": [],
+      "importance": 3,
+      "follows": "2026-12-01T08-c09",
+      "storyline_id": null,
+      "published_at": "2026-12-01T14:15:12.000Z",
+      "sources": [
+        {
+          "outlet": "Ars Technica",
+          "title": "Earth just spent a full week above 2° C of warming for the first time",
+          "url": "https://arstechnica.com/science/2026/12/earth-just-spent-a-full-week-above-2-c-of-warming-for-the-first-time/"
+        }
+      ],
+      "has_article": true
+    },
+    {
+      "id": "2026-12-01T17-c44",
+      "drop": "2026-12-01T17",
+      "headline": "Colossal unveils two new dire wolf cubs",
+      "summary": "Colossal Biosciences revealed two new genetically engineered dire wolf cubs from a different donor cell line than its earlier three wolves, as part of its de-extinction project.",
+      "why_it_matters": "The work raises scientific and ethical questions about de-extinction and conservation priorities.",
+      "region": "US",
+      "topics": [
+        "science",
+        "startups-vc"
+      ],
+      "entities": [
+        "Colossal Biosciences"
+      ],
+      "importance": 2,
+      "follows": null,
+      "storyline_id": null,
+      "published_at": "2026-12-01T13:47:39.000Z",
+      "sources": [
+        {
+          "outlet": "TechCrunch",
+          "title": "Colossal Biosciences unveils two new dire wolf cubs as part of its de-extinction project",
+          "url": "https://techcrunch.com/2026/12/01/colossal-biosciences-unveils-two-new-dire-wolf-cubs-as-part-of-its-de-extinction-project/"
+        }
+      ],
+      "has_article": true
+    },
+    {
+      "id": "2026-12-01T17-c45",
+      "drop": "2026-12-01T17",
+      "headline": "Sanofi weighs $35 billion bond sale to refinance Insmed loan",
+      "summary": "Sanofi is considering a jumbo bond sale as early as the first quarter to replace a $35 billion bridge loan used to finance its acquisition of Insmed, Bloomberg reports citing people familiar.",
+      "why_it_matters": "A deal this size would be among the largest corporate bond sales and shows big pharma's appetite for acquisitions.",
+      "region": "Europe",
+      "topics": [
+        "health",
+        "markets"
+      ],
+      "entities": [
+        "Sanofi",
+        "Insmed"
+      ],
+      "importance": 2,
+      "follows": null,
+      "storyline_id": null,
+      "published_at": "2026-12-01T16:27:27.000Z",
+      "sources": [
+        {
+          "outlet": "Bloomberg",
+          "title": "Sanofi Weighs $35 Billion Bond Offering to Replace Insmed Loan",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-01/sanofi-weighs-35-billion-bond-offering-to-replace-insmed-loan"
+        }
+      ],
+      "has_article": false
+    },
+    {
+      "id": "2026-12-01T17-c46",
+      "drop": "2026-12-01T17",
+      "headline": "Exxon negotiates Iraq oil field that could lift exports by a fifth",
+      "summary": "ExxonMobil is negotiating with Iraq over a combined oil field and infrastructure project that could expand Iraq's crude export capacity by a fifth, Bloomberg reports.",
+      "why_it_matters": "More Iraqi supply could ease oil prices, though regional conflict adds risk.",
+      "region": "Middle East",
+      "topics": [
+        "energy",
+        "middle-east"
+      ],
+      "entities": [
+        "ExxonMobil",
+        "Iraq"
+      ],
+      "importance": 2,
+      "follows": null,
+      "storyline_id": null,
+      "published_at": "2026-12-01T16:26:06.000Z",
+      "sources": [
+        {
+          "outlet": "Bloomberg",
+          "title": "Exxon Seeks Iraq Expansion With 1 Million Barrel a Day Oil Field",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-01/exxon-seeks-iraq-expansion-with-1-million-barrel-a-day-oil-field"
+        }
+      ],
+      "has_article": false
+    },
+    {
+      "id": "2026-12-01T17-c47",
+      "drop": "2026-12-01T17",
+      "headline": "California sues Berkshire units over alleged gas price manipulation",
+      "summary": "California sued Berkshire Hathaway units, including Pilot Travel Centers, alleging they manipulated gasoline prices in the state in 2023 and cost consumers hundreds of millions of dollars. Berkshire's response was not in the article.",
+      "why_it_matters": "The case could shape how regulators police fuel pricing in a high-cost market.",
+      "region": "US",
+      "topics": [
+        "crime-justice",
+        "energy",
+        "policy-regulation"
+      ],
+      "entities": [
+        "California",
+        "Berkshire Hathaway",
+        "Pilot Travel Centers"
+      ],
+      "importance": 2,
+      "follows": null,
+      "storyline_id": null,
+      "published_at": "2026-12-01T15:13:22.000Z",
+      "sources": [
+        {
+          "outlet": "Bloomberg",
+          "title": "California Sues Berkshire Over Alleged Gas Price Gouging",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-01/california-sues-berkshire-over-alleged-gas-manipulation-scheme"
+        }
+      ],
+      "has_article": false
+    },
+    {
+      "id": "2026-12-01T17-c48",
+      "drop": "2026-12-01T17",
+      "headline": "Disney+ and Hulu merge into one streaming app",
+      "summary": "Disney+ and Hulu officially combined into one app, with Hulu with Live TV subscribers getting more than 100 channels through Disney Plus over the next few days.",
+      "why_it_matters": "Subscribers get one app and bundle, and the merger changes streaming competition.",
+      "region": "US",
+      "topics": [
+        "big-tech",
+        "culture-sports"
+      ],
+      "entities": [
+        "Disney",
+        "Hulu"
+      ],
+      "importance": 2,
+      "follows": null,
+      "storyline_id": null,
+      "published_at": "2026-12-01T16:00:00.000Z",
+      "sources": [
+        {
+          "outlet": "TechCrunch",
+          "title": "Disney+ and Hulu officially merge into one streaming app",
+          "url": "https://techcrunch.com/2026/12/01/disney-and-hulu-officially-merge-into-one-streaming-app/"
+        },
+        {
+          "outlet": "The Verge",
+          "title": "Disney Plus finishes adding Hulu’s biggest features",
+          "url": "https://www.theverge.com/streaming/1048107/disney-plus-hulu-combined-app-launch"
+        }
+      ],
+      "has_article": true
+    },
+    {
+      "id": "2026-12-01T17-c49",
+      "drop": "2026-12-01T17",
+      "headline": "Mercedes-Benz partners with Meta on smart glasses in cars",
+      "summary": "Mercedes-Benz announced a strategic collaboration with Meta to improve how Meta smart glasses integrate with the car's infotainment system, starting with audio-based interactions.",
+      "why_it_matters": "It points to wearable AI moving into vehicles, affecting drivers' tech choices.",
+      "region": "Global",
+      "topics": [
+        "autos-transport",
+        "big-tech",
+        "ai"
+      ],
+      "entities": [
+        "Mercedes-Benz",
+        "Meta"
+      ],
+      "importance": 1,
+      "follows": null,
+      "storyline_id": null,
+      "published_at": "2026-12-01T15:58:17.000Z",
+      "sources": [
+        {
+          "outlet": "The Verge",
+          "title": "Mercedes-Benz is partnering with Meta to better integrate smart glasses with your car",
+          "url": "https://www.theverge.com/tech/1048085/meta-mercedes-benz-partnership-ai-glasses-audio-integration"
+        }
+      ],
+      "has_article": false
+    },
+    {
+      "id": "2026-12-01T17-c50",
+      "drop": "2026-12-01T17",
+      "headline": "Khosla Ventures files to raise over $6 billion in three funds",
+      "summary": "Khosla Ventures filed with the SEC to raise more than $6 billion across three new venture funds, TechCrunch reports.",
+      "why_it_matters": "Large fundraises show continued venture appetite for AI-era startups despite market swings.",
+      "region": "US",
+      "topics": [
+        "startups-vc",
+        "ai"
+      ],
+      "entities": [
+        "Khosla Ventures"
+      ],
+      "importance": 2,
+      "follows": null,
+      "storyline_id": null,
+      "published_at": "2026-12-01T14:20:50.000Z",
+      "sources": [
+        {
+          "outlet": "TechCrunch",
+          "title": "Khosla Ventures files to raise more than $6B across three new funds",
+          "url": "https://techcrunch.com/2026/12/01/khosla-ventures-files-to-raise-more-than-6b-across-three-new-funds/"
+        }
+      ],
+      "has_article": false
+    }
+  ]
+}
