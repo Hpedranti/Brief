@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-02T15:29:58Z",
+  "updated_at": "2026-12-02T22:26:45Z",
   "storylines": [
     {
       "id": "sl-france-unrest",
@@ -75,11 +75,16 @@
     {
       "id": "sl-ukraine-us-rift",
       "title": "US-Ukraine rift over Starlink and strikes",
-      "summary": "Russia escalates the air war: a Russian strike on a Kharkiv bus station killed at least six and a drone landed near Germany's Kyiv embassy, a day after a key Kyiv bridge was hit. Rubio warned at NATO the war risks spreading.",
+      "summary": "Russian attacks across Ukraine killed 25 people and a drone damaged Germany's Kyiv embassy, after a Kharkiv bus station strike and a Kyiv bridge hit. Rubio warned at NATO the war risks spreading.",
       "status": "active",
       "first_seen": "2026-10-16",
       "last_updated": "2026-12-02",
       "events": [
+        {
+          "date": "2026-12-02",
+          "text": "Officials say 25 people were killed in Russian attacks across Ukraine; a drone damaged the German embassy in Kyiv, BBC reports.",
+          "url": "https://www.bbc.co.uk/news/articles/cx7v2m90p87qo?at_medium=RSS&at_campaign=rss"
+        },
         {
           "date": "2026-12-02",
           "text": "A Russian strike on a Kharkiv bus station kills at least six; Ukraine says a Russian drone struck near the German embassy in Kyiv.",
@@ -169,22 +174,22 @@
           "date": "2026-11-06",
           "text": "Al Jazeera reports Russia's territorial gains are dwindling and US traders reportedly refuse to honor Trump's diesel deal with Putin.",
           "url": "https://www.aljazeera.com/news/2026/11/6/in-ukraine-russias-territorial-gains-dwindle-as-its-diesel-goes-unsold?traffic_source=rss"
-        },
-        {
-          "date": "2026-11-05",
-          "text": "Trump says a Russia-Ukraine deal is 'very close' after meeting Putin's envoy, giving no specifics; he did not meet the Ukrainian delegation.",
-          "url": "https://www.aljazeera.com/news/2026/11/6/trump-met-russian-envoy-after-he-appeared-with-melania-trump-and-ukrainians?traffic_source=rss"
         }
       ]
     },
     {
       "id": "sl-ai-debt-selloff",
       "title": "AI debt worries and market selloff",
-      "summary": "AI stocks plunged after Democrats won Congress, then rebounded. SoftBank posted a roughly $7 billion loss; OpenAI struggles to close funding. Dec. 2: Anthropic shares are up over 30% in three sessions, while Marvell's weak forecast pressures chip stocks.",
+      "summary": "AI stocks plunged after Democrats won Congress, then rebounded. SoftBank posted a roughly $7 billion loss; OpenAI struggles to close funding. Dec. 2: Amazon's $13 billion convertible joins a $486 billion tech raising spree; Anthropic is up over 30% in three sessions.",
       "status": "active",
       "first_seen": "2026-10-16",
       "last_updated": "2026-12-02",
       "events": [
+        {
+          "date": "2026-12-02",
+          "text": "Amazon's $13 billion convertible bond sale joins a $486 billion Big Tech equity-raising spree to fund AI spending, Bloomberg reports.",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-02/amazon-deal-adds-to-big-tech-s-486-billion-equity-raising-spree"
+        },
         {
           "date": "2026-12-02",
           "text": "Anthropic shares have risen more than 30% in three sessions since Thanksgiving, Bloomberg reports; chips slip after Marvell's disappointing forecast.",
@@ -285,7 +290,7 @@
     {
       "id": "sl-fed-warsh",
       "title": "Fed under Warsh weighs further hikes",
-      "summary": "After a September hike, the Fed held in October. October CPI rose 0.4%, payrolls rose 165,000, job openings hit 7.74 million, and ADP showed 76,000 private jobs in November. Markets price a 25bp hike Dec. 9 at 94%.",
+      "summary": "After a September hike, the Fed held in October. October CPI rose 0.4%, payrolls rose 165,000, job openings hit 7.74 million, and ADP showed 76,000 private jobs in November. Markets price a 25bp hike Dec. 9 at 95%.",
       "status": "active",
       "first_seen": "2026-10-16",
       "last_updated": "2026-12-02",
@@ -380,11 +385,16 @@
     {
       "id": "sl-midterms-2026",
       "title": "2026 midterm elections",
-      "summary": "Democrats won the House, Senate and most governorships. Senate Democrats re-elected Schumer over Van Hollen; Republicans chose Jim Jordan as House minority leader and an RNC chair challenge has emerged. A Louisiana runoff in mid-December worries Republicans.",
+      "summary": "Democrats won the House, Senate and most governorships. Senate Democrats re-elected Schumer over Van Hollen; Republicans chose Jim Jordan as House minority leader. A House GOP rules fight fizzled, and a Louisiana runoff Dec. 12 worries Republicans.",
       "status": "active",
       "first_seen": "2026-10-16",
       "last_updated": "2026-12-02",
       "events": [
+        {
+          "date": "2026-12-02",
+          "text": "A House Republican push to punish members who defy leadership on rule votes falls flat after the Main Street Caucus backs down, Axios reports.",
+          "url": "https://www.axios.com/2026/12/02/house-republicans-rule-breakers-change-freedom-caucus"
+        },
         {
           "date": "2026-12-02",
           "text": "Politico reports Republicans are racing to shore up a deep-red Louisiana seat before a mid-December runoff, fearing another Democratic gain.",
@@ -479,22 +489,22 @@
           "date": "2026-11-08",
           "text": "Trump tells '60 Minutes' his deportation policy 'might be too tough' and helped and hurt Republicans, and offers Democrats an immigration deal, The Hill reports.",
           "url": "https://thehill.com/homenews/6207170-trump-immigration-policy-midterm-losses/"
-        },
-        {
-          "date": "2026-11-08",
-          "text": "Attorney General Todd Blanche backs Trump's call for a DOJ probe of Democrats' impeachment threats and declines to rule out prosecuting lawmakers, Axios reports.",
-          "url": "https://www.axios.com/2026/11/08/todd-blanche-doj-prosecuting-democrats-oversight"
         }
       ]
     },
     {
       "id": "sl-us-iran-war",
       "title": "US-Iran war and oil prices",
-      "summary": "Trump called the war effectively over in early November, but Iran dismissed that. Iran signals it will try to break the US blockade of Hormuz. Houthi attacks hit Saudi Arabia; Senate Democrats seek Iran war funding limits and Treasury touts sanctions pressure.",
+      "summary": "Trump called the war effectively over in early November, but Iran dismissed that. Iran vows to break the US Hormuz blockade. Houthi attacks hit Saudi Arabia; Senate Democrats seek Iran war funding limits, which Rubio says endanger troops.",
       "status": "active",
       "first_seen": "2026-10-16",
       "last_updated": "2026-12-02",
       "events": [
+        {
+          "date": "2026-12-02",
+          "text": "Rubio says the Democratic effort to restrict Iran war funding could embolden Iran and endanger US troops, Fox News reports.",
+          "url": "https://www.foxnews.com/politics/rubio-warns-democratic-effort-defund-iran-operations-puts-us-troops-danger"
+        },
         {
           "date": "2026-12-02",
           "text": "Senate Democrats propose Iran war funding restrictions in the stopgap spending bill; Treasury says its sanctions campaign is squeezing Iran.",
@@ -730,11 +740,21 @@
     {
       "id": "sl-nvidia-huang",
       "title": "Nvidia CEO Huang spy scandal",
-      "summary": "Nvidia's board is investigating CEO Jensen Huang over his affair with an alleged Chinese spy. After 12 hours of House questioning, Republican chairs cited 'willful blindness' and said he acknowledged chip diversion; general counsel Teter was questioned Wednesday; Lutnick will testify.",
+      "summary": "Nvidia's board is investigating CEO Jensen Huang over his affair with an alleged Chinese spy. After 12 hours of House questioning, Republican chairs cited 'willful blindness'. Blanche says Nvidia is not a DOJ target; Lutnick testifies Dec. 17.",
       "status": "active",
       "first_seen": "2026-11-08",
       "last_updated": "2026-12-02",
       "events": [
+        {
+          "date": "2026-12-02",
+          "text": "Attorney General Blanche says Nvidia has never been a target of DOJ chip-sale investigations; Lutnick will sit for a sworn Senate interview Dec. 17.",
+          "url": "https://www.washingtonexaminer.com/news/justice/4820792/todd-blanche-doj-illegal-microchip-sales-investigations-not-include-nvidia/"
+        },
+        {
+          "date": "2026-12-02",
+          "text": "Sens. Warren and Wyden question whether Nvidia changed accounting practices to conceal chip sales tied to suspected smuggling to China.",
+          "url": "https://www.cnbc.com/2026/12/02/warren-wyden-nvidia-accounting-china-chip-smuggling.html"
+        },
         {
           "date": "2026-12-02",
           "text": "Nvidia general counsel Tim Teter is questioned by House committees a day after Huang; Huang meets the House Intelligence panel Wednesday.",
@@ -795,11 +815,21 @@
     {
       "id": "sl-anthropic-pacing",
       "title": "Anthropic delays model, urges AI limits",
-      "summary": "Anthropic delayed pretraining its next model to at least January and Amodei urged laws to pace AI. Microsoft's AI chief also urged halting uncontrollable models; Axios says top labs are asking to be slowed, and Sanders plans to call AI a national emergency.",
+      "summary": "Anthropic delayed pretraining its next model to at least January and Amodei urged laws to pace AI. Sanders called AI a national emergency on the Senate floor, and the NSA urged immediate post-quantum encryption upgrades after AI labs' private warnings.",
       "status": "active",
       "first_seen": "2026-11-30",
       "last_updated": "2026-12-02",
       "events": [
+        {
+          "date": "2026-12-02",
+          "text": "The NSA urges an immediate shift to post-quantum encryption after frontier AI companies privately disclosed discoveries, Axios reports; it says no immediate threat.",
+          "url": "https://www.axios.com/2026/12/02/nsa-ai-encryption-upgrade-warning"
+        },
+        {
+          "date": "2026-12-02",
+          "text": "Sen. Bernie Sanders declares AI a national emergency on the Senate floor and urges Congress to act, Fox News and The Hill report.",
+          "url": "https://www.foxnews.com/politics/bernie-sanders-calls-ai-national-emergency-warns-grim-outcomes"
+        },
         {
           "date": "2026-12-02",
           "text": "Sen. Bernie Sanders plans to declare AI a national emergency on the Senate floor Wednesday, Axios reports.",
