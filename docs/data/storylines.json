@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-02T11:37:35Z",
+  "updated_at": "2026-12-02T15:29:58Z",
   "storylines": [
     {
       "id": "sl-france-unrest",
@@ -75,11 +75,16 @@
     {
       "id": "sl-ukraine-us-rift",
       "title": "US-Ukraine rift over Starlink and strikes",
-      "summary": "Russia escalates the air war: Ukraine says drones hit Russia overnight, while a Dec. 1 Russian missile attack hit a key Kyiv bridge. At NATO, Rubio warned the war risks spreading; Germany rejected shooting down Russian missiles.",
+      "summary": "Russia escalates the air war: a Russian strike on a Kharkiv bus station killed at least six and a drone landed near Germany's Kyiv embassy, a day after a key Kyiv bridge was hit. Rubio warned at NATO the war risks spreading.",
       "status": "active",
       "first_seen": "2026-10-16",
       "last_updated": "2026-12-02",
       "events": [
+        {
+          "date": "2026-12-02",
+          "text": "A Russian strike on a Kharkiv bus station kills at least six; Ukraine says a Russian drone struck near the German embassy in Kyiv.",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/2/several-people-killed-in-russian-strike-on-ukraine-bus-station?traffic_source=rss"
+        },
         {
           "date": "2026-12-02",
           "text": "Rubio warns at NATO talks that the war risks spreading; Germany rejects Poland's call to shoot down Russian missiles over Ukraine.",
@@ -169,22 +174,22 @@
           "date": "2026-11-05",
           "text": "Trump says a Russia-Ukraine deal is 'very close' after meeting Putin's envoy, giving no specifics; he did not meet the Ukrainian delegation.",
           "url": "https://www.aljazeera.com/news/2026/11/6/trump-met-russian-envoy-after-he-appeared-with-melania-trump-and-ukrainians?traffic_source=rss"
-        },
-        {
-          "date": "2026-11-05",
-          "text": "Melania Trump hosts Russian and Ukrainian officials at the White House and urges them to build on the recent local truce.",
-          "url": "https://www.bbc.co.uk/news/articles/c9p8g085mz07o?at_medium=RSS&at_campaign=rss"
         }
       ]
     },
     {
       "id": "sl-ai-debt-selloff",
       "title": "AI debt worries and market selloff",
-      "summary": "AI stocks plunged after Democrats won Congress, then rebounded. SoftBank posted a roughly $7 billion loss. Anthropic's IPO shares climbed above $100; OpenAI struggles to close its funding round. Dec. 2: strategists argue the AI trade is intact; futures dipped on Huang testimony.",
+      "summary": "AI stocks plunged after Democrats won Congress, then rebounded. SoftBank posted a roughly $7 billion loss; OpenAI struggles to close funding. Dec. 2: Anthropic shares are up over 30% in three sessions, while Marvell's weak forecast pressures chip stocks.",
       "status": "active",
       "first_seen": "2026-10-16",
       "last_updated": "2026-12-02",
       "events": [
+        {
+          "date": "2026-12-02",
+          "text": "Anthropic shares have risen more than 30% in three sessions since Thanksgiving, Bloomberg reports; chips slip after Marvell's disappointing forecast.",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-02/anthropic-s-rapid-500-billion-rally-shows-leadership-potential"
+        },
         {
           "date": "2026-12-02",
           "text": "HSBC strategists argue the AI trade is not broken, citing cloud forecasts; the FT says US futures fell after Huang's testimony.",
@@ -274,27 +279,22 @@
           "date": "2026-11-06",
           "text": "Democrats and Sen. Bernie Sanders renew calls for data center moratoriums after the midterms, the Guardian reports.",
           "url": "https://www.theguardian.com/us-news/2026/nov/06/democrats-renew-calls-for-datacenter-pauses"
-        },
-        {
-          "date": "2026-11-06",
-          "text": "FT says Anthropic will press ahead with an IPO before Thanksgiving; CNBC says investors expect a valuation below $1.5 trillion.",
-          "url": "https://www.ft.com/content/314e17df-e7af-4814-b208-70a0557cb452?syn-25a6b1a6=1"
-        },
-        {
-          "date": "2026-11-06",
-          "text": "OpenAI reportedly raises an additional $11 billion at a $1.25 trillion valuation in a round not yet closed, TechCrunch reports.",
-          "url": "https://techcrunch.com/2026/11/06/openai-reportedly-raises-an-additional-11-billion-at-a-1-25-trillion-valuation/"
         }
       ]
     },
     {
       "id": "sl-fed-warsh",
       "title": "Fed under Warsh weighs further hikes",
-      "summary": "After a September hike, the Fed held in October. October CPI rose 0.4%, payrolls rose 165,000, and October job openings hit 7.74 million. Markets price a 25bp hike Dec. 9 at 94%; the 10-year yield is near 5%.",
+      "summary": "After a September hike, the Fed held in October. October CPI rose 0.4%, payrolls rose 165,000, job openings hit 7.74 million, and ADP showed 76,000 private jobs in November. Markets price a 25bp hike Dec. 9 at 94%.",
       "status": "active",
       "first_seen": "2026-10-16",
-      "last_updated": "2026-12-01",
+      "last_updated": "2026-12-02",
       "events": [
+        {
+          "date": "2026-12-02",
+          "text": "ADP says private employers added 76,000 jobs in November, after a revised 67,000 in October; payrolls report due Friday.",
+          "url": "https://www.cnbc.com/2026/12/02/private-companies-added-76000-jobs-in-november-close-to-expectations.html"
+        },
         {
           "date": "2026-12-01",
           "text": "October job openings rise to 7.74 million, the highest since May 2024; the 10-year Treasury yield tops 5% as Fed hike bets mount.",
@@ -380,11 +380,16 @@
     {
       "id": "sl-midterms-2026",
       "title": "2026 midterm elections",
-      "summary": "Democrats won the House, Senate and most governorships. Senate Democrats re-elected Schumer over Van Hollen on Dec. 1, who now promises reforms; Republicans chose Jim Jordan as House minority leader, and an RNC chair challenge has emerged.",
+      "summary": "Democrats won the House, Senate and most governorships. Senate Democrats re-elected Schumer over Van Hollen; Republicans chose Jim Jordan as House minority leader and an RNC chair challenge has emerged. A Louisiana runoff in mid-December worries Republicans.",
       "status": "active",
       "first_seen": "2026-10-16",
       "last_updated": "2026-12-02",
       "events": [
+        {
+          "date": "2026-12-02",
+          "text": "Politico reports Republicans are racing to shore up a deep-red Louisiana seat before a mid-December runoff, fearing another Democratic gain.",
+          "url": "https://www.politico.com/news/2026/12/02/louisiana-election-runoff-2026-01187591"
+        },
         {
           "date": "2026-12-02",
           "text": "Schumer promises caucus reforms with few specifics, The Hill reports; KC Crosbie challenges RNC chair Joe Gruters after the GOP's midterm losses.",
@@ -725,11 +730,16 @@
     {
       "id": "sl-nvidia-huang",
       "title": "Nvidia CEO Huang spy scandal",
-      "summary": "Nvidia's board is investigating CEO Jensen Huang over his affair with an alleged Chinese spy. After 12 hours of House questioning, Republican chairs cited 'willful blindness' and said he acknowledged chip diversion; Khanna says Vance urged his reinstatement. Lutnick will testify.",
+      "summary": "Nvidia's board is investigating CEO Jensen Huang over his affair with an alleged Chinese spy. After 12 hours of House questioning, Republican chairs cited 'willful blindness' and said he acknowledged chip diversion; general counsel Teter was questioned Wednesday; Lutnick will testify.",
       "status": "active",
       "first_seen": "2026-11-08",
       "last_updated": "2026-12-02",
       "events": [
+        {
+          "date": "2026-12-02",
+          "text": "Nvidia general counsel Tim Teter is questioned by House committees a day after Huang; Huang meets the House Intelligence panel Wednesday.",
+          "url": "https://www.cnbc.com/2026/12/02/jensen-huang-nvidia-tim-teter-congress.html"
+        },
         {
           "date": "2026-12-02",
           "text": "After about 12 hours of House questioning, Republican chairs say Huang acknowledged chip diversion to China and showed 'willful blindness'; Huang denied sharing secrets.",
