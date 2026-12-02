@@ -1,7 +1,7 @@
 {
   "version": 2,
-  "updated_at": "2026-12-01T17:04:35Z",
-  "read": "The US economy looks firm but price-pressured. Unemployment is 4.10% and October job openings rose to 7.74 million, the highest since May 2024. Treasury yields are near or above 5% as traders fully price a quarter-point Fed hike on Dec. 9, and mortgage rates remain above 7%.",
+  "updated_at": "2026-12-02T11:37:35Z",
+  "read": "Inflation is the main concern: October CPI rose 0.4%, job openings hit a 2.5-year high of 7.74 million and unemployment is 4.10%. The Fed raised rates in September and markets expect another hike Dec. 9, with the 10-year yield near 5%.",
   "indicators": [
     {
       "key": "fedfunds",
@@ -9,17 +9,17 @@
       "value": "3.75–4.00",
       "unit": "%",
       "as_of": "2026-12-01",
-      "change": "up from 3.50–3.75",
-      "note": "Range raised since the September meeting"
+      "change": "up 0.25",
+      "note": "Range raised from 3.50–3.75"
     },
     {
       "key": "fedfunds_effective",
       "label": "Fed funds (effective)",
       "value": "3.88",
       "unit": "%",
-      "as_of": "2026-10-01",
-      "change": "up 0.13",
-      "note": "Effective rate tracks the higher target"
+      "as_of": "2026-11-01",
+      "change": "unch",
+      "note": "Unchanged from October"
     },
     {
       "key": "unrate",
@@ -28,25 +28,25 @@
       "unit": "%",
       "as_of": "2026-10-01",
       "change": "down 0.1",
-      "note": "Joblessness edged lower in October"
+      "note": "Eased from 4.20 in September"
     },
     {
       "key": "dgs10",
       "label": "10-yr Treasury",
-      "value": "4.94",
+      "value": "4.93",
       "unit": "%",
-      "as_of": "2026-11-27",
-      "change": "up 0.09",
-      "note": "Yield rising on rate-hike expectations"
+      "as_of": "2026-11-30",
+      "change": "down 0.01",
+      "note": "Roughly flat near 5%"
     },
     {
       "key": "dgs2",
       "label": "2-yr Treasury",
-      "value": "4.69",
+      "value": "4.74",
       "unit": "%",
-      "as_of": "2026-11-27",
-      "change": "up 0.08",
-      "note": "Short yields follow Fed hike bets"
+      "as_of": "2026-11-30",
+      "change": "up 0.05",
+      "note": "Short yields rise on hike bets"
     },
     {
       "key": "mortgage30",
@@ -55,7 +55,7 @@
       "unit": "%",
       "as_of": "2026-11-25",
       "change": "down 0.07",
-      "note": "Still above 7%, weighing on housing"
+      "note": "Still above 7%"
     }
   ],
   "fed": {
@@ -63,11 +63,11 @@
     "odds": [
       {
         "label": "Hike 25bps",
-        "prob": 0.95
+        "prob": 0.94
       },
       {
         "label": "Hike >25bps",
-        "prob": 0.05
+        "prob": 0.06
       },
       {
         "label": "Fed maintains rate",
@@ -82,18 +82,18 @@
         "prob": 0.01
       }
     ],
-    "note": "Markets price a quarter-point hike; this week's jobs report may shape the path beyond December."
+    "note": "Markets overwhelmingly expect a quarter-point hike at the December meeting."
   },
   "week_ahead": [
     {
-      "date": "2026-12-04",
-      "event": "Nvidia 10-Q filing deadline",
-      "why_it_matters": "A missed filing could add uncertainty for a major market weight."
+      "date": "2026-12-09",
+      "event": "FOMC rate decision",
+      "why_it_matters": "Markets price a hike; guidance on 2027 matters."
     },
     {
       "date": "2026-12-09",
-      "event": "FOMC rate decision",
-      "why_it_matters": "Markets expect a quarter-point hike."
+      "event": "First December Social Security payments",
+      "why_it_matters": "Monthly benefits for retirees born on or before the 10th."
     }
   ]
 }

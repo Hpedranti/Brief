@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-01T17:04:35Z",
+  "updated_at": "2026-12-02T11:37:35Z",
   "storylines": [
     {
       "id": "sl-france-unrest",
@@ -75,11 +75,21 @@
     {
       "id": "sl-ukraine-us-rift",
       "title": "US-Ukraine rift over Starlink and strikes",
-      "summary": "US-mediated talks continue while Russia escalates: a major Dec. 1 missile attack hit a key bridge and killed five in Kyiv. Zelenskyy says Patriot deliveries depend on Hegseth; Kushner called talks with him intense and serious.",
+      "summary": "Russia escalates the air war: Ukraine says drones hit Russia overnight, while a Dec. 1 Russian missile attack hit a key Kyiv bridge. At NATO, Rubio warned the war risks spreading; Germany rejected shooting down Russian missiles.",
       "status": "active",
       "first_seen": "2026-10-16",
-      "last_updated": "2026-12-01",
+      "last_updated": "2026-12-02",
       "events": [
+        {
+          "date": "2026-12-02",
+          "text": "Rubio warns at NATO talks that the war risks spreading; Germany rejects Poland's call to shoot down Russian missiles over Ukraine.",
+          "url": "https://www.theguardian.com/world/2026/dec/02/germany-rejects-call-nato-shoot-down-russian-missiles-over-ukraine"
+        },
+        {
+          "date": "2026-12-02",
+          "text": "Russia says it shot down more than 850 drones in a massive Ukrainian attack; at least three died.",
+          "url": "https://www.aljazeera.com/news/2026/12/2/russia-says-more-than-850-drones-shot-down-in-massive-ukrainian-attack?traffic_source=rss"
+        },
         {
           "date": "2026-12-01",
           "text": "Russia hits a key bridge in a major daytime missile attack, killing five in Kyiv; the UK ambassador's residence is damaged, BBC and Guardian report.",
@@ -164,27 +174,22 @@
           "date": "2026-11-05",
           "text": "Melania Trump hosts Russian and Ukrainian officials at the White House and urges them to build on the recent local truce.",
           "url": "https://www.bbc.co.uk/news/articles/c9p8g085mz07o?at_medium=RSS&at_campaign=rss"
-        },
-        {
-          "date": "2026-11-04",
-          "text": "Zelenskyy says he spoke for 90 minutes with Witkoff and Kushner ahead of trilateral talks; he and EU officials hope a Democratic Congress will help.",
-          "url": "https://thehill.com/policy/international/6200015-zelensky-witkoff-kushner-talks/"
-        },
-        {
-          "date": "2026-11-04",
-          "text": "Kyiv says bodycam video shows a double-tap Russian strike on Komyshuvakha; at least 40 are dead and about 30 may be under rubble.",
-          "url": "https://www.bbc.co.uk/news/articles/c98rz6penv86o?at_medium=RSS&at_campaign=rss"
         }
       ]
     },
     {
       "id": "sl-ai-debt-selloff",
       "title": "AI debt worries and market selloff",
-      "summary": "AI stocks plunged after Democrats won Congress, then rebounded. SoftBank posted a roughly $7 billion loss. Anthropic's IPO shares climbed above $100; OpenAI struggles to close its funding round. Dec. 1: tech-led rally for a third day, Cerebras surges.",
+      "summary": "AI stocks plunged after Democrats won Congress, then rebounded. SoftBank posted a roughly $7 billion loss. Anthropic's IPO shares climbed above $100; OpenAI struggles to close its funding round. Dec. 2: strategists argue the AI trade is intact; futures dipped on Huang testimony.",
       "status": "active",
       "first_seen": "2026-10-16",
-      "last_updated": "2026-12-01",
+      "last_updated": "2026-12-02",
       "events": [
+        {
+          "date": "2026-12-02",
+          "text": "HSBC strategists argue the AI trade is not broken, citing cloud forecasts; the FT says US futures fell after Huang's testimony.",
+          "url": "https://www.marketwatch.com/story/is-the-ai-trade-broken-these-strategists-say-booming-cloud-forecasts-and-50-higher-gpu-prices-prove-otherwise-31b645f6?mod=mw_rss_topstories"
+        },
         {
           "date": "2026-12-01",
           "text": "US stocks rise for a third day on a resurgent tech trade; Cerebras heads for its best day after a Nvidia partnership, Bloomberg and MarketWatch report.",
@@ -279,18 +284,13 @@
           "date": "2026-11-06",
           "text": "OpenAI reportedly raises an additional $11 billion at a $1.25 trillion valuation in a round not yet closed, TechCrunch reports.",
           "url": "https://techcrunch.com/2026/11/06/openai-reportedly-raises-an-additional-11-billion-at-a-1-25-trillion-valuation/"
-        },
-        {
-          "date": "2026-11-06",
-          "text": "US stocks rebound, with the Nasdaq 100 up over 1% in afternoon trading as chipmakers recover; options volume hit a record Thursday.",
-          "url": "https://www.ft.com/content/642b32dc-e3a1-4df8-ae91-5c84bdeb89e0?syn-25a6b1a6=1"
         }
       ]
     },
     {
       "id": "sl-fed-warsh",
       "title": "Fed under Warsh weighs further hikes",
-      "summary": "After a September hike, the Fed held in October. October CPI rose 0.4%, payrolls rose 165,000, and October job openings hit 7.74 million. Markets fully price a 25bp hike Dec. 9; the 10-year yield is back above 5%.",
+      "summary": "After a September hike, the Fed held in October. October CPI rose 0.4%, payrolls rose 165,000, and October job openings hit 7.74 million. Markets price a 25bp hike Dec. 9 at 94%; the 10-year yield is near 5%.",
       "status": "active",
       "first_seen": "2026-10-16",
       "last_updated": "2026-12-01",
@@ -380,11 +380,16 @@
     {
       "id": "sl-midterms-2026",
       "title": "2026 midterm elections",
-      "summary": "Democrats won the House, Senate and most governorships. Senate Democrats re-elected Schumer as leader over Van Hollen on Dec. 1; Republicans chose Jim Jordan as House minority leader. Trump said Schumer deserves the job; Miller urges Republicans to work nights and weekends.",
+      "summary": "Democrats won the House, Senate and most governorships. Senate Democrats re-elected Schumer over Van Hollen on Dec. 1, who now promises reforms; Republicans chose Jim Jordan as House minority leader, and an RNC chair challenge has emerged.",
       "status": "active",
       "first_seen": "2026-10-16",
-      "last_updated": "2026-12-01",
+      "last_updated": "2026-12-02",
       "events": [
+        {
+          "date": "2026-12-02",
+          "text": "Schumer promises caucus reforms with few specifics, The Hill reports; KC Crosbie challenges RNC chair Joe Gruters after the GOP's midterm losses.",
+          "url": "https://thehill.com/homenews/senate/6252396-schumer-senate-democratic-leadership-change-doubts/"
+        },
         {
           "date": "2026-12-01",
           "text": "Senate Democrats re-elect Chuck Schumer as leader, 38-12 over Chris Van Hollen per The Hill; Trump says Schumer 'deserves' the job.",
@@ -474,22 +479,22 @@
           "date": "2026-11-08",
           "text": "Attorney General Todd Blanche backs Trump's call for a DOJ probe of Democrats' impeachment threats and declines to rule out prosecuting lawmakers, Axios reports.",
           "url": "https://www.axios.com/2026/11/08/todd-blanche-doj-prosecuting-democrats-oversight"
-        },
-        {
-          "date": "2026-11-07",
-          "text": "Trump asks the Justice Department to investigate Democrats, including Sen. Elissa Slotkin, over what he calls 'extortion' in impeachment threats against officials.",
-          "url": "https://www.aljazeera.com/news/2026/11/7/trump-orders-doj-to-investigate-democrats-for-threatening-people?traffic_source=rss"
         }
       ]
     },
     {
       "id": "sl-us-iran-war",
       "title": "US-Iran war and oil prices",
-      "summary": "Trump called the war effectively over in early November, but Iran dismissed that. Iran signals it will try to break the US blockade of Hormuz. Houthi attacks continue to hit Saudi Arabia, and Qatar says it is working to revive US-Iran talks.",
+      "summary": "Trump called the war effectively over in early November, but Iran dismissed that. Iran signals it will try to break the US blockade of Hormuz. Houthi attacks hit Saudi Arabia; Senate Democrats seek Iran war funding limits and Treasury touts sanctions pressure.",
       "status": "active",
       "first_seen": "2026-10-16",
-      "last_updated": "2026-12-01",
+      "last_updated": "2026-12-02",
       "events": [
+        {
+          "date": "2026-12-02",
+          "text": "Senate Democrats propose Iran war funding restrictions in the stopgap spending bill; Treasury says its sanctions campaign is squeezing Iran.",
+          "url": "https://breakingdefense.com/2026/12/senate-democrats-propose-adding-iran-war-funding-restrictions-to-cr/"
+        },
         {
           "date": "2026-12-01",
           "text": "A Houthi strike across the Saudi border reportedly kills 60 Yemeni soldiers, the Guardian reports; Qatar says it is trying to revive US-Iran talks.",
@@ -579,11 +584,6 @@
           "date": "2026-11-07",
           "text": "Iran's IRGC says it is building underground sites for weapons production and storage so missile output can continue under bombardment.",
           "url": "https://www.aljazeera.com/news/2026/11/7/irans-irgc-says-building-underground-sites-for-weapons-production-storage?traffic_source=rss"
-        },
-        {
-          "date": "2026-11-07",
-          "text": "The Guardian reports Qatar is urging Iran to admit UN inspectors to bombed nuclear sites, possibly tied to reopening Hormuz.",
-          "url": "https://www.theguardian.com/world/2026/nov/07/strait-of-hormuz-qatar-plan-iran-nuclear-inspections"
         }
       ]
     },
@@ -725,11 +725,26 @@
     {
       "id": "sl-nvidia-huang",
       "title": "Nvidia CEO Huang spy scandal",
-      "summary": "Nvidia's board is investigating CEO Jensen Huang over his affair with an alleged Chinese spy; he was reinstated at Trump's urging. On Dec. 1 Huang told House panels he did not believe Alice Huang was a spy and denied export violations.",
+      "summary": "Nvidia's board is investigating CEO Jensen Huang over his affair with an alleged Chinese spy. After 12 hours of House questioning, Republican chairs cited 'willful blindness' and said he acknowledged chip diversion; Khanna says Vance urged his reinstatement. Lutnick will testify.",
       "status": "active",
       "first_seen": "2026-11-08",
-      "last_updated": "2026-12-01",
+      "last_updated": "2026-12-02",
       "events": [
+        {
+          "date": "2026-12-02",
+          "text": "After about 12 hours of House questioning, Republican chairs say Huang acknowledged chip diversion to China and showed 'willful blindness'; Huang denied sharing secrets.",
+          "url": "https://www.bbc.co.uk/news/articles/ckjrej1x8zdno?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "date": "2026-12-02",
+          "text": "Rep. Ro Khanna says Huang told lawmakers Vice President Vance urged Nvidia's board to reinstate him.",
+          "url": "https://www.axios.com/2026/12/02/vance-huang-nvidia-congress-interview-khanna"
+        },
+        {
+          "date": "2026-12-02",
+          "text": "Commerce Secretary Lutnick agrees to a rescheduled Senate Banking hearing after Sen. Tim Scott threatened a subpoena.",
+          "url": "https://thehill.com/homenews/senate/6253104-lutnick-reverses-decision-to-pull-out-of-senate-hearing/"
+        },
         {
           "date": "2026-12-01",
           "text": "Huang tells House committees in closed-door testimony he did not believe Alice Huang was a Chinese spy and did not give her sensitive information.",
@@ -770,11 +785,21 @@
     {
       "id": "sl-anthropic-pacing",
       "title": "Anthropic delays model, urges AI limits",
-      "summary": "Anthropic delayed pretraining its next model to at least January and Amodei urged laws to pace AI. Anthropic also reported a theoretical attack on post-quantum cryptography; it and outside experts say there is no immediate risk. Microsoft's AI chief also urged halting uncontrollable models.",
+      "summary": "Anthropic delayed pretraining its next model to at least January and Amodei urged laws to pace AI. Microsoft's AI chief also urged halting uncontrollable models; Axios says top labs are asking to be slowed, and Sanders plans to call AI a national emergency.",
       "status": "active",
       "first_seen": "2026-11-30",
-      "last_updated": "2026-12-01",
+      "last_updated": "2026-12-02",
       "events": [
+        {
+          "date": "2026-12-02",
+          "text": "Sen. Bernie Sanders plans to declare AI a national emergency on the Senate floor Wednesday, Axios reports.",
+          "url": "https://www.axios.com/2026/12/02/bernie-sanders-ai-national-emergency"
+        },
+        {
+          "date": "2026-12-02",
+          "text": "Axios reports leading AI builders say plainly they do not trust themselves to control what they are making.",
+          "url": "https://www.axios.com/2026/12/02/anthropic-openai-google-ai-regulation-plea"
+        },
         {
           "date": "2026-12-01",
           "text": "Microsoft AI CEO Mustafa Suleyman says labs should stop developing models they cannot reliably control, Axios reports.",
