@@ -1,14 +1,14 @@
 {
   "version": 2,
-  "updated_at": "2026-12-02T22:26:45Z",
-  "read": "The economy is running warm with sticky inflation. Job openings hit a 2.5-year high and unemployment is 4.1%, while ADP showed 76,000 private hires in November. The 10-year yield has topped 5% on bets the Fed hikes again Dec. 9, and mortgage rates remain above 7%.",
+  "updated_at": "2026-12-03T15:41:06Z",
+  "read": "The economy looks hot: job openings hit 7.74 million, payrolls rose 165,000 in October, jobless claims fell to 181,000, and the 10-year yield topped 5 percent. Inflation remains the Fed's focus, with a December hike priced near certain, while layoffs announcements and a falling Bitcoin add caution.",
   "indicators": [
     {
       "key": "fedfunds",
       "label": "Fed funds target",
       "value": "3.75–4.00",
       "unit": "%",
-      "as_of": "2026-12-02",
+      "as_of": "2026-12-03",
       "change": "up 0.25",
       "note": "Raised from 3.50–3.75 in September"
     },
@@ -19,7 +19,7 @@
       "unit": "%",
       "as_of": "2026-11-01",
       "change": "unch",
-      "note": "Unchanged from October"
+      "note": "Steady month over month"
     },
     {
       "key": "unrate",
@@ -28,7 +28,7 @@
       "unit": "%",
       "as_of": "2026-10-01",
       "change": "down 0.1",
-      "note": "Eased from September"
+      "note": "October reading eased from September"
     },
     {
       "key": "dgs10",
@@ -46,7 +46,7 @@
       "unit": "%",
       "as_of": "2026-12-01",
       "change": "up 0.10",
-      "note": "Short yields rise with hike expectations"
+      "note": "Short-term yields rising with hike expectations"
     },
     {
       "key": "mortgage30",
@@ -55,45 +55,13 @@
       "unit": "%",
       "as_of": "2026-11-25",
       "change": "down 0.07",
-      "note": "Slight dip, still above 7%"
+      "note": "Still above 7%"
     }
   ],
   "fed": {
     "next_meeting": "2026-12-09",
-    "odds": [
-      {
-        "label": "Hike 25bps",
-        "prob": 0.95
-      },
-      {
-        "label": "Hike >25bps",
-        "prob": 0.05
-      },
-      {
-        "label": "Fed maintains rate",
-        "prob": 0.02
-      },
-      {
-        "label": "Cut 25bps",
-        "prob": 0.01
-      },
-      {
-        "label": "Cut >25bps",
-        "prob": 0.01
-      }
-    ],
-    "note": "Markets overwhelmingly expect a quarter-point hike; Friday's jobs report is the last major data before then."
+    "odds": [],
+    "note": ""
   },
-  "week_ahead": [
-    {
-      "date": "2026-12-04",
-      "event": "November jobs report (nonfarm payrolls)",
-      "why_it_matters": "Last major jobs data before the Fed's Dec. 9 decision."
-    },
-    {
-      "date": "2026-12-09",
-      "event": "FOMC rate decision",
-      "why_it_matters": "Markets expect another 25 basis point hike."
-    }
-  ]
+  "week_ahead": []
 }
