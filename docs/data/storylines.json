@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-03T15:41:06Z",
+  "updated_at": "2026-12-03T20:05:14Z",
   "storylines": [
     {
       "id": "sl-france-unrest",
@@ -290,11 +290,16 @@
     {
       "id": "sl-fed-warsh",
       "title": "Fed under Warsh weighs further hikes",
-      "summary": "After a September hike, the Fed held in October. October CPI rose 0.4%, payrolls rose 165,000, job openings hit 7.74 million, and ADP showed 76,000 private jobs in November. Markets price a 25bp hike Dec. 9 at 95%.",
+      "summary": "After a September hike, the Fed held in October. October CPI rose 0.4%, payrolls rose 165,000, job openings hit 7.74 million, and ADP showed 76,000 private jobs in November. Markets price a 25bp hike Dec. 9 at 95%; banks see yields easing in 2027.",
       "status": "active",
       "first_seen": "2026-10-16",
-      "last_updated": "2026-12-02",
+      "last_updated": "2026-12-03",
       "events": [
+        {
+          "date": "2026-12-03",
+          "text": "Big banks forecast a Treasury market rebound in 2027 after yields hit multi-decade highs, assuming the Fed concludes its hikes, Bloomberg reports.",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-03/big-banks-see-treasury-rebound-in-2027-as-fed-concludes-hikes"
+        },
         {
           "date": "2026-12-02",
           "text": "ADP says private employers added 76,000 jobs in November, after a revised 67,000 in October; payrolls report due Friday.",
@@ -385,11 +390,16 @@
     {
       "id": "sl-midterms-2026",
       "title": "2026 midterm elections",
-      "summary": "Democrats won the House, Senate and most governorships. Senate Democrats re-elected Schumer over Van Hollen; Republicans chose Jim Jordan as House minority leader. A House GOP rules fight fizzled, and a Louisiana runoff Dec. 12 worries Republicans.",
+      "summary": "Democrats won the House, Senate and most governorships. Senate Democrats re-elected Schumer; Republicans chose Jim Jordan as House minority leader. Trump spoke with Jeffries and Schumer on Dec. 3. A Louisiana runoff Dec. 12 worries Republicans.",
       "status": "active",
       "first_seen": "2026-10-16",
-      "last_updated": "2026-12-02",
+      "last_updated": "2026-12-03",
       "events": [
+        {
+          "date": "2026-12-03",
+          "text": "Trump speaks with Jeffries for the first time since the midterms, on healthcare and immigration, and a source says he called Schumer to congratulate him.",
+          "url": "https://www.foxnews.com/politics/jeffries-trump-phone-call-focused-healthcare-immigration-ahead-new-congress-taking-office"
+        },
         {
           "date": "2026-12-02",
           "text": "A House Republican push to punish members who defy leadership on rule votes falls flat after the Main Street Caucus backs down, Axios reports.",
@@ -484,22 +494,27 @@
           "date": "2026-11-09",
           "text": "House Ways and Means Chair Jason Smith urges delaying Tuesday's GOP leadership election, The Hill reports.",
           "url": "https://thehill.com/homenews/6209196-jason-smith-calls-delay-gop-elections/"
-        },
-        {
-          "date": "2026-11-08",
-          "text": "Trump tells '60 Minutes' his deportation policy 'might be too tough' and helped and hurt Republicans, and offers Democrats an immigration deal, The Hill reports.",
-          "url": "https://thehill.com/homenews/6207170-trump-immigration-policy-midterm-losses/"
         }
       ]
     },
     {
       "id": "sl-us-iran-war",
       "title": "US-Iran war and oil prices",
-      "summary": "Trump called the war effectively over in early November, but Iran dismissed that. Iran vows to break the US Hormuz blockade. Houthi attacks hit Saudi Arabia; Senate Democrats seek Iran war funding limits, which Rubio says endanger troops.",
+      "summary": "Trump called the war effectively over in early November, but Iran dismissed that. Iran vows to break the US Hormuz blockade. Houthi attacks hit Saudi Arabia, including a strike that Syria says killed its navy chief; the US curbed UAE branches of a Pakistani bank over Iran links.",
       "status": "active",
       "first_seen": "2026-10-16",
-      "last_updated": "2026-12-02",
+      "last_updated": "2026-12-03",
       "events": [
+        {
+          "date": "2026-12-03",
+          "text": "Syria says its navy chief died in Saudi Arabia; Syrian officials cite a Houthi strike, Saudi Arabia cites a joint naval exercise, and the Houthis claim attacks on two bases.",
+          "url": "https://www.bbc.co.uk/news/articles/cmwy8161dg59o?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "date": "2026-12-03",
+          "text": "US curbs UAE branches of Pakistan's UBL, alleging it facilitated $775 million in transactions tied to Iran's shadow banking network, Al Jazeera reports.",
+          "url": "https://www.aljazeera.com/news/2026/12/3/pakistan-to-uae-what-is-irans-shadow-banking-network-us-is-targeting?traffic_source=rss"
+        },
         {
           "date": "2026-12-02",
           "text": "Rubio says the Democratic effort to restrict Iran war funding could embolden Iran and endanger US troops, Fox News reports.",
@@ -589,16 +604,6 @@
           "date": "2026-11-07",
           "text": "US launches a task force to stop Iran moving weapons and materials over land routes; Iranian media report blasts on Qeshm and in Bandar Abbas.",
           "url": "https://www.aljazeera.com/news/2026/11/8/us-launches-task-force-to-disrupt-irans-land-based-supply-routes?traffic_source=rss"
-        },
-        {
-          "date": "2026-11-07",
-          "text": "CENTCOM says it disabled a commercial vessel in the Gulf of Oman after its crew ignored repeated warnings.",
-          "url": "https://thehill.com/policy/defense/6206359-us-military-disables-oman-vessel/"
-        },
-        {
-          "date": "2026-11-07",
-          "text": "Iran's IRGC says it is building underground sites for weapons production and storage so missile output can continue under bombardment.",
-          "url": "https://www.aljazeera.com/news/2026/11/7/irans-irgc-says-building-underground-sites-for-weapons-production-storage?traffic_source=rss"
         }
       ]
     },
@@ -655,11 +660,16 @@
     {
       "id": "sl-israel-election",
       "title": "Israel election deadlock",
-      "summary": "Herzog tasked Gadi Eisenkot with forming a government. He has now sealed coalition deals with Naftali Bennett and Yair Lapid, has until Dec. 6 per Al Jazeera, and spoke with Trump Monday. Netanyahu claims the vote was stolen.",
+      "summary": "Herzog tasked Gadi Eisenkot with forming a government. He sealed deals with Bennett and Lapid and has until Dec. 6 per Al Jazeera, but Bennett now says he will not join a government relying on an Arab party. Netanyahu claims the vote was stolen.",
       "status": "active",
       "first_seen": "2026-11-01",
-      "last_updated": "2026-12-01",
+      "last_updated": "2026-12-03",
       "events": [
+        {
+          "date": "2026-12-03",
+          "text": "Axios says Eisenkot is closer than ever to a government after overnight talks; the BBC reports Bennett rules out relying on Arab party support.",
+          "url": "https://www.axios.com/2026/12/03/eisenkot-new-government-netanyahu-bennett"
+        },
         {
           "date": "2026-12-01",
           "text": "Eisenkot reaches coalition deals with Bennett and Lapid and says he will move quickly to present a government; Trump calls their first call very good.",
@@ -740,11 +750,21 @@
     {
       "id": "sl-nvidia-huang",
       "title": "Nvidia CEO Huang spy scandal",
-      "summary": "Nvidia's board is investigating CEO Jensen Huang over his affair with an alleged Chinese spy. After 12 hours of House questioning, Republican chairs cited 'willful blindness'. Blanche says Nvidia is not a DOJ target; Lutnick testifies Dec. 17.",
+      "summary": "Nvidia's board is investigating CEO Jensen Huang over his affair with an alleged Chinese spy. At a Dec. 3 Senate Banking hearing, senators of both parties pressed him, and he said chip diversion to China was possible. Lutnick testifies Dec. 17.",
       "status": "active",
       "first_seen": "2026-11-08",
-      "last_updated": "2026-12-02",
+      "last_updated": "2026-12-03",
       "events": [
+        {
+          "date": "2026-12-03",
+          "text": "Huang tells Senate Banking diversion of chips to China was possible and he continued the affair for months; senators of both parties criticize him, NPR and Axios report.",
+          "url": "https://www.npr.org/2026/12/03/nx-s1-6062183/takeaways-nvidia-jensen-huang-senate-testimony"
+        },
+        {
+          "date": "2026-12-03",
+          "text": "Senate Banking authorizes a subpoena for Commerce Secretary Lutnick if he again fails to testify publicly on the Huang matter.",
+          "url": "https://www.axios.com/2026/12/03/lutnick-subpoena-nvidia-jensen-huang"
+        },
         {
           "date": "2026-12-02",
           "text": "Attorney General Blanche says Nvidia has never been a target of DOJ chip-sale investigations; Lutnick will sit for a sworn Senate interview Dec. 17.",
@@ -815,11 +835,16 @@
     {
       "id": "sl-anthropic-pacing",
       "title": "Anthropic delays model, urges AI limits",
-      "summary": "Anthropic delayed pretraining its next model to at least January and Amodei urged laws to pace AI. Sanders called AI a national emergency on the Senate floor, and the NSA urged immediate post-quantum encryption upgrades after AI labs' private warnings.",
+      "summary": "Anthropic delayed pretraining its next model to at least January and Amodei urged laws to pace AI. The NSA and eight tech firms urged immediate post-quantum encryption upgrades; the UK confirmed a real threat, and bitcoin and crypto stocks fell.",
       "status": "active",
       "first_seen": "2026-11-30",
-      "last_updated": "2026-12-02",
+      "last_updated": "2026-12-03",
       "events": [
+        {
+          "date": "2026-12-03",
+          "text": "UK's National Cyber Security Centre confirms a genuine new threat to encryption with details classified; the FT says banks brace for a costly overhaul.",
+          "url": "https://www.newscientist.com/article/2602346-uk-security-agency-confirms-there-is-a-real-threat-to-encryption/?utm_campaign=RSS&#124;NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS"
+        },
         {
           "date": "2026-12-02",
           "text": "The NSA urges an immediate shift to post-quantum encryption after frontier AI companies privately disclosed discoveries, Axios reports; it says no immediate threat.",
