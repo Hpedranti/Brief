@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-03T20:05:14Z",
+  "updated_at": "2026-12-04T01:47:22Z",
   "storylines": [
     {
       "id": "sl-france-unrest",
@@ -75,11 +75,16 @@
     {
       "id": "sl-ukraine-us-rift",
       "title": "US-Ukraine rift over Starlink and strikes",
-      "summary": "Russian attacks across Ukraine killed 25 people and a drone damaged Germany's Kyiv embassy, after a Kharkiv bus station strike and a Kyiv bridge hit. Rubio warned at NATO the war risks spreading.",
+      "summary": "Russian attacks hit Kyiv a third straight day, including a shopping centre, after a strike damaged Germany's Kyiv embassy. Zelenskyy is pressing for interceptors; Rubio says the US wants Europe to help supply Ukraine.",
       "status": "active",
       "first_seen": "2026-10-16",
-      "last_updated": "2026-12-02",
+      "last_updated": "2026-12-03",
       "events": [
+        {
+          "date": "2026-12-03",
+          "text": "Zelenskyy pushes for interceptors as attacks intensify; Rubio says the US is seeking European help to supply Ukraine amid an interceptor shortage, Al Jazeera reports.",
+          "url": "https://www.aljazeera.com/news/2026/12/3/zelenskyy-pushes-for-interceptors-as-russian-attacks-intensify?traffic_source=rss"
+        },
         {
           "date": "2026-12-02",
           "text": "Officials say 25 people were killed in Russian attacks across Ukraine; a drone damaged the German embassy in Kyiv, BBC reports.",
@@ -169,22 +174,22 @@
           "date": "2026-11-06",
           "text": "Russia fires missiles at Kyiv, damaging buildings and injuring two civilians after Zelenskyy warned of new attacks, Al Jazeera reports.",
           "url": "https://www.aljazeera.com/news/2026/11/7/russia-launches-missile-attack-on-kyiv-injuring-residents?traffic_source=rss"
-        },
-        {
-          "date": "2026-11-06",
-          "text": "Al Jazeera reports Russia's territorial gains are dwindling and US traders reportedly refuse to honor Trump's diesel deal with Putin.",
-          "url": "https://www.aljazeera.com/news/2026/11/6/in-ukraine-russias-territorial-gains-dwindle-as-its-diesel-goes-unsold?traffic_source=rss"
         }
       ]
     },
     {
       "id": "sl-ai-debt-selloff",
       "title": "AI debt worries and market selloff",
-      "summary": "AI stocks plunged after Democrats won Congress, then rebounded. SoftBank posted a roughly $7 billion loss; OpenAI struggles to close funding. Dec. 2: Amazon's $13 billion convertible joins a $486 billion tech raising spree; Anthropic is up over 30% in three sessions.",
+      "summary": "AI stocks plunged after Democrats won Congress, then rebounded. SoftBank posted a roughly $7 billion loss; OpenAI struggles to close funding. Amazon's $13 billion convertible joins a $486 billion tech raising spree; Anthropic closed Dec. 3 above its $111.50 debut price.",
       "status": "active",
       "first_seen": "2026-10-16",
-      "last_updated": "2026-12-02",
+      "last_updated": "2026-12-03",
       "events": [
+        {
+          "date": "2026-12-03",
+          "text": "Anthropic rises 8% to close above its $111.50 debut price after the record November IPO, CNBC reports.",
+          "url": "https://www.cnbc.com/2026/12/03/anthropic-rises-8percent-closing-above-111point50-debut-price-.html"
+        },
         {
           "date": "2026-12-02",
           "text": "Amazon's $13 billion convertible bond sale joins a $486 billion Big Tech equity-raising spree to fund AI spending, Bloomberg reports.",
@@ -279,22 +284,22 @@
           "date": "2026-11-06",
           "text": "Crusoe sells a troubled Wyoming data center project to Google, TechCrunch reports.",
           "url": "https://techcrunch.com/2026/11/06/crusoe-sells-troubled-wyoming-data-center-project-to-google/"
-        },
-        {
-          "date": "2026-11-06",
-          "text": "Democrats and Sen. Bernie Sanders renew calls for data center moratoriums after the midterms, the Guardian reports.",
-          "url": "https://www.theguardian.com/us-news/2026/nov/06/democrats-renew-calls-for-datacenter-pauses"
         }
       ]
     },
     {
       "id": "sl-fed-warsh",
       "title": "Fed under Warsh weighs further hikes",
-      "summary": "After a September hike, the Fed held in October. October CPI rose 0.4%, payrolls rose 165,000, job openings hit 7.74 million, and ADP showed 76,000 private jobs in November. Markets price a 25bp hike Dec. 9 at 95%; banks see yields easing in 2027.",
+      "summary": "After a September hike, the Fed held in October. October CPI rose 0.4%, payrolls rose 165,000, and ADP showed 76,000 private jobs in November. November payrolls are due Friday, expected near 86,000. Markets price a 25bp hike Dec. 9 at 95%.",
       "status": "active",
       "first_seen": "2026-10-16",
       "last_updated": "2026-12-03",
       "events": [
+        {
+          "date": "2026-12-03",
+          "text": "Trump says Warsh phoned him before the Fed meeting to discuss the economy and labor market; CNBC previews Friday's jobs report, expected at 86,000.",
+          "url": "https://www.cnbc.com/2026/12/03/trump-says-he-received-phone-call-from-warsh-ahead-of-fed-meeting.html"
+        },
         {
           "date": "2026-12-03",
           "text": "Big banks forecast a Treasury market rebound in 2027 after yields hit multi-decade highs, assuming the Fed concludes its hikes, Bloomberg reports.",
@@ -390,11 +395,16 @@
     {
       "id": "sl-midterms-2026",
       "title": "2026 midterm elections",
-      "summary": "Democrats won the House, Senate and most governorships. Senate Democrats re-elected Schumer; Republicans chose Jim Jordan as House minority leader. Trump spoke with Jeffries and Schumer on Dec. 3. A Louisiana runoff Dec. 12 worries Republicans.",
+      "summary": "Democrats won the House, Senate and most governorships; a Minnesota recount made Jake Johnson the 260th House Democrat. Schumer was re-elected leader; Republicans chose Jim Jordan as House minority leader. Trump spoke with Jeffries and Schumer. A Louisiana runoff is Dec. 12.",
       "status": "active",
       "first_seen": "2026-10-16",
       "last_updated": "2026-12-03",
       "events": [
+        {
+          "date": "2026-12-03",
+          "text": "A Minnesota recount confirms Democrat Jake Johnson's win over Rep. Brad Finstad, making him the 260th House Democrat, Politico reports.",
+          "url": "https://www.politico.com/news/2026/12/03/minnesotas-jake-johnson-becomes-the-260th-house-democrat-after-recount-confirms-his-victory-01192813"
+        },
         {
           "date": "2026-12-03",
           "text": "Trump speaks with Jeffries for the first time since the midterms, on healthcare and immigration, and a source says he called Schumer to congratulate him.",
@@ -489,22 +499,22 @@
           "date": "2026-11-09",
           "text": "Sullivan campaign moves to intervene against Peltola's ballot-records lawsuit in Alaska, The Hill reports.",
           "url": "https://thehill.com/regulation/court-battles/6209007-sullivan-campaign-intervenes-peltola-lawsuit/"
-        },
-        {
-          "date": "2026-11-09",
-          "text": "House Ways and Means Chair Jason Smith urges delaying Tuesday's GOP leadership election, The Hill reports.",
-          "url": "https://thehill.com/homenews/6209196-jason-smith-calls-delay-gop-elections/"
         }
       ]
     },
     {
       "id": "sl-us-iran-war",
       "title": "US-Iran war and oil prices",
-      "summary": "Trump called the war effectively over in early November, but Iran dismissed that. Iran vows to break the US Hormuz blockade. Houthi attacks hit Saudi Arabia, including a strike that Syria says killed its navy chief; the US curbed UAE branches of a Pakistani bank over Iran links.",
+      "summary": "Trump called the war effectively over in early November, but Iran dismissed that. Iran vows to break the US Hormuz blockade and claims tankers hit mines there; oil steadied. Houthi attacks hit Saudi Arabia; the US curbed UAE branches of a Pakistani bank over Iran links.",
       "status": "active",
       "first_seen": "2026-10-16",
       "last_updated": "2026-12-03",
       "events": [
+        {
+          "date": "2026-12-03",
+          "text": "Oil steadies as US-Iran clashes compete with ample supply expectations, Bloomberg reports; Iran's Guards claim tankers hit sea mines in Hormuz.",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-03/latest-oil-market-news-and-analysis-for-dec-4"
+        },
         {
           "date": "2026-12-03",
           "text": "Syria says its navy chief died in Saudi Arabia; Syrian officials cite a Houthi strike, Saudi Arabia cites a joint naval exercise, and the Houthis claim attacks on two bases.",
@@ -594,16 +604,6 @@
           "date": "2026-11-08",
           "text": "Rubio calls the Iran war unpopular but necessary and Tehran's negotiating demands 'outrageous and ridiculous,' Al Jazeera reports.",
           "url": "https://www.aljazeera.com/news/2026/11/9/rubio-says-war-on-iran-unpopular-but-necessary-to-stop-nuclear-threat?traffic_source=rss"
-        },
-        {
-          "date": "2026-11-08",
-          "text": "Iran's foreign minister gives the US two days to accept Tehran's offer or face escalation; Trump says renewed strikes are 'highly unlikely' if talks progress.",
-          "url": "https://thehill.com/policy/international/6206904-iran-gives-us-two-day-diplomacy-ultimatum/"
-        },
-        {
-          "date": "2026-11-07",
-          "text": "US launches a task force to stop Iran moving weapons and materials over land routes; Iranian media report blasts on Qeshm and in Bandar Abbas.",
-          "url": "https://www.aljazeera.com/news/2026/11/8/us-launches-task-force-to-disrupt-irans-land-based-supply-routes?traffic_source=rss"
         }
       ]
     },
@@ -750,11 +750,16 @@
     {
       "id": "sl-nvidia-huang",
       "title": "Nvidia CEO Huang spy scandal",
-      "summary": "Nvidia's board is investigating CEO Jensen Huang over his affair with an alleged Chinese spy. At a Dec. 3 Senate Banking hearing, senators of both parties pressed him, and he said chip diversion to China was possible. Lutnick testifies Dec. 17.",
+      "summary": "Nvidia's board is investigating CEO Jensen Huang over his affair with an alleged Chinese spy. After the Dec. 3 Senate Banking hearing, Warren said Huang lied and will discuss a DOJ referral; Trump wants the 'total truth'. Lutnick testifies Dec. 17.",
       "status": "active",
       "first_seen": "2026-11-08",
       "last_updated": "2026-12-03",
       "events": [
+        {
+          "date": "2026-12-03",
+          "text": "Warren says Huang lied to Congress and will discuss a DOJ referral; Trump tells the NYT he wants the 'total truth' to come out.",
+          "url": "https://thehill.com/homenews/senate/6258348-elizabeth-warren-jensen-huang-doj-referral/"
+        },
         {
           "date": "2026-12-03",
           "text": "Huang tells Senate Banking diversion of chips to China was possible and he continued the affair for months; senators of both parties criticize him, NPR and Axios report.",
@@ -835,11 +840,16 @@
     {
       "id": "sl-anthropic-pacing",
       "title": "Anthropic delays model, urges AI limits",
-      "summary": "Anthropic delayed pretraining its next model to at least January and Amodei urged laws to pace AI. The NSA and eight tech firms urged immediate post-quantum encryption upgrades; the UK confirmed a real threat, and bitcoin and crypto stocks fell.",
+      "summary": "Anthropic delayed pretraining its next model to at least January and Amodei urged laws to pace AI. The NSA and eight tech firms urged post-quantum encryption upgrades; the FT says OpenAI and Anthropic disclosures prompted the warning. Bitcoin and crypto stocks fell.",
       "status": "active",
       "first_seen": "2026-11-30",
       "last_updated": "2026-12-03",
       "events": [
+        {
+          "date": "2026-12-03",
+          "text": "FT reports OpenAI and Anthropic disclosures showed AI could threaten encryption sooner than expected, triggering the NSA's warning.",
+          "url": "https://www.ft.com/content/319cf763-44ce-4597-bfd6-518d73038f39?syn-25a6b1a6=1"
+        },
         {
           "date": "2026-12-03",
           "text": "UK's National Cyber Security Centre confirms a genuine new threat to encryption with details classified; the FT says banks brace for a costly overhaul.",

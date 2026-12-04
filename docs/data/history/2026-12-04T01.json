@@ -1,0 +1,1371 @@
+{
+  "version": 2,
+  "drop": {
+    "id": "2026-12-04T01",
+    "at": "2026-12-04T01:47:22Z",
+    "model": "claude-sonnet-5-5",
+    "count": 46
+  },
+  "cards": [
+    {
+      "id": "2026-12-04T01-c01",
+      "drop": "2026-12-04T01",
+      "headline": "Huang faces possible DOJ referral after Senate hearing",
+      "summary": "After Thursday's Senate Banking hearing, Sen. Elizabeth Warren said Nvidia CEO Jensen Huang lied to Congress and she would discuss a Justice Department referral with colleagues. Trump told the New York Times he wants the 'total truth' to come out.",
+      "why_it_matters": "A criminal referral of the head of the world's most valuable chip company would raise stakes for US chip export policy and AI markets.",
+      "region": "US",
+      "topics": [
+        "policy-regulation",
+        "chips",
+        "us-politics"
+      ],
+      "entities": [
+        "Jensen Huang",
+        "Elizabeth Warren",
+        "Nvidia",
+        "Donald Trump"
+      ],
+      "importance": 4,
+      "follows": "2026-12-03T20-c01",
+      "storyline_id": "sl-nvidia-huang",
+      "published_at": "2026-12-03T22:56:30.000Z",
+      "sources": [
+        {
+          "outlet": "The Hill",
+          "title": "Warren will 'start the process' of referring Huang to DOJ: He 'demonstrably lied to Congress'",
+          "url": "https://thehill.com/homenews/senate/6258348-elizabeth-warren-jensen-huang-doj-referral/"
+        },
+        {
+          "outlet": "Washington Examiner",
+          "title": "Trump wants the ‘truth’ on Jensen Huang after bruising Senate hearing",
+          "url": "https://www.washingtonexaminer.com/news/white-house/4822514/trump-wants-truth-jensen-huang-senate-banking-hearing/"
+        },
+        {
+          "outlet": "TechCrunch",
+          "title": "Jensen Huang lied to Congress and should be prosecuted, Warren says",
+          "url": "https://techcrunch.com/2026/12/03/jensen-huang-lied-to-congress-and-should-be-prosecuted-warren-says/"
+        }
+      ],
+      "has_article": true
+    },
+    {
+      "id": "2026-12-04T01-c02",
+      "drop": "2026-12-04T01",
+      "headline": "Congress eyes Rubio, Bessent and Nvidia board after Huang hearing",
+      "summary": "Senators want to hear next from Secretary of State Rubio, Treasury Secretary Bessent and Nvidia's board, the Washington Examiner reports. Top Democrats said Thursday's hearing was just the start as they prepare to take control of Congress.",
+      "why_it_matters": "The inquiry is widening from one executive to Cabinet officials and corporate governance, with bipartisan interest in chip export enforcement.",
+      "region": "US",
+      "topics": [
+        "us-politics",
+        "chips"
+      ],
+      "entities": [
+        "Marco Rubio",
+        "Scott Bessent",
+        "Nvidia"
+      ],
+      "importance": 3,
+      "follows": null,
+      "storyline_id": "sl-nvidia-huang",
+      "published_at": "2026-12-03T21:44:42.000Z",
+      "sources": [
+        {
+          "outlet": "Washington Examiner",
+          "title": "Congress puts Rubio, Bessent, and Nvidia board in crosshairs after Huang testimony",
+          "url": "https://www.washingtonexaminer.com/news/senate/4822413/congress-rubio-bessent-nvidia-board-in-crosshairs-after-huang-testimony/"
+        },
+        {
+          "outlet": "The Guardian",
+          "title": "Top Democrats promise tense hearing with Jensen Huang is ‘just the start’",
+          "url": "https://www.theguardian.com/technology/2026/dec/03/jensen-huang-hearing-senate-democrats"
+        }
+      ],
+      "has_article": false
+    },
+    {
+      "id": "2026-12-04T01-c03",
+      "drop": "2026-12-04T01",
+      "headline": "Tesla chair says no SpaceX merger deal yet",
+      "summary": "At Tesla's annual meeting, chair Robyn Denholm said the company has not reached an agreement with SpaceX, pointing to progress but saying there is no guarantee. CNBC sources earlier said talks aim for a deal by Christmas.",
+      "why_it_matters": "A combined Tesla and SpaceX would be a giant tie-up of two Musk companies, affecting shareholders and index funds.",
+      "region": "US",
+      "topics": [
+        "big-tech",
+        "markets"
+      ],
+      "entities": [
+        "Tesla",
+        "SpaceX",
+        "Robyn Denholm",
+        "Elon Musk"
+      ],
+      "importance": 3,
+      "follows": "2026-12-03T20-c03",
+      "storyline_id": null,
+      "published_at": "2026-12-03T21:37:14.000Z",
+      "sources": [
+        {
+          "outlet": "CNBC",
+          "title": "Tesla Chair Robyn Denholm says company hasn't reached merger agreement with SpaceX",
+          "url": "https://www.cnbc.com/2026/12/03/tesla-sa.html"
+        },
+        {
+          "outlet": "TechCrunch",
+          "title": "Tesla and SpaceX aren’t merging yet. ‘We cannot guarantee that we will.’",
+          "url": "https://techcrunch.com/2026/12/03/tesla-and-spacex-arent-merging-yet-we-cannot-guarantee-that-we-will/"
+        },
+        {
+          "outlet": "Financial Times",
+          "title": "Tesla chair points to ‘progress’ on SpaceX merger",
+          "url": "https://www.ft.com/content/0ea9bfb3-5b57-4492-b95c-4c2abddfeb0d?syn-25a6b1a6=1"
+        }
+      ],
+      "has_article": true
+    },
+    {
+      "id": "2026-12-04T01-c04",
+      "drop": "2026-12-04T01",
+      "headline": "Trump signs energy and infrastructure permitting bill",
+      "summary": "President Trump signed the Bipartisan American Affordability and Jobs Act, which aims to speed approvals for roads, pipelines, power plants and transmission lines. Environmental groups warned about its loosening of some review rules.",
+      "why_it_matters": "Faster permitting could speed new energy and infrastructure projects, with trade-offs for environmental review that groups on each side weigh differently.",
+      "region": "US",
+      "topics": [
+        "energy",
+        "policy-regulation"
+      ],
+      "entities": [
+        "Donald Trump",
+        "Congress"
+      ],
+      "importance": 3,
+      "follows": "2026-12-03T15-c18",
+      "storyline_id": null,
+      "published_at": "2026-12-03T23:54:34.000Z",
+      "sources": [
+        {
+          "outlet": "Al Jazeera",
+          "title": "Trump signs permitting bill for development despite environment concerns",
+          "url": "https://www.aljazeera.com/news/2026/12/3/trump-signs-permitting-bill-for-development-despite-environment-concerns?traffic_source=rss"
+        },
+        {
+          "outlet": "The Hill",
+          "title": "BAAJA becomes law",
+          "url": "https://thehill.com/newsletters/energy-environment/6258520-baaja-becomes-law/"
+        }
+      ],
+      "has_article": true
+    },
+    {
+      "id": "2026-12-04T01-c05",
+      "drop": "2026-12-04T01",
+      "headline": "Minnesota recount gives Democrats a 260th House seat",
+      "summary": "A recount confirmed Democrat Jake Johnson's win over Republican Rep. Brad Finstad in Minnesota's 1st District, Politico reports, the final undecided race from Nov. 3. Democrats now hold 260 House seats.",
+      "why_it_matters": "The margin sets Democrats' working majority when they take control of the House and shapes how much they can pass or block.",
+      "region": "US",
+      "topics": [
+        "elections",
+        "us-politics"
+      ],
+      "entities": [
+        "Jake Johnson",
+        "Brad Finstad",
+        "Democratic Party"
+      ],
+      "importance": 3,
+      "follows": null,
+      "storyline_id": "sl-midterms-2026",
+      "published_at": "2026-12-04T00:26:14.000Z",
+      "sources": [
+        {
+          "outlet": "Politico",
+          "title": "Minnesota’s Jake Johnson becomes the 260th House Democrat after recount confirms his victory",
+          "url": "https://www.politico.com/news/2026/12/03/minnesotas-jake-johnson-becomes-the-260th-house-democrat-after-recount-confirms-his-victory-01192813"
+        },
+        {
+          "outlet": "The Hill",
+          "title": "Democrat flips Finstad's Minnesota House seat",
+          "url": "https://thehill.com/homenews/campaign/6175487-johnson-defeats-incumbent-finstad-minnesota/"
+        }
+      ],
+      "has_article": false
+    },
+    {
+      "id": "2026-12-04T01-c06",
+      "drop": "2026-12-04T01",
+      "headline": "Panetta urges Trump to replace Hegseth after failed impeachment",
+      "summary": "Former Defense Secretary Leon Panetta called Pete Hegseth a 'liability' and urged Trump to replace him following a failed House vote to impeach him. Trump has previously denied seeking a replacement and defended Hegseth.",
+      "why_it_matters": "Questions over the Pentagon's leadership come during an active war with Iran and as Ukraine seeks US weapons deliveries.",
+      "region": "US",
+      "topics": [
+        "defense",
+        "us-politics"
+      ],
+      "entities": [
+        "Pete Hegseth",
+        "Leon Panetta",
+        "Donald Trump"
+      ],
+      "importance": 2,
+      "follows": null,
+      "storyline_id": null,
+      "published_at": "2026-12-04T00:19:29.000Z",
+      "sources": [
+        {
+          "outlet": "The Hill",
+          "title": "Panetta calls Hegseth a 'liability,' urges Trump to 'take action to replace him'",
+          "url": "https://thehill.com/policy/defense/6258514-leon-panetta-pete-hegseth-liability/"
+        }
+      ],
+      "has_article": false
+    },
+    {
+      "id": "2026-12-04T01-c07",
+      "drop": "2026-12-04T01",
+      "headline": "Congress weighs broad or narrow funding bill before Dec. 11",
+      "summary": "Lawmakers face a Dec. 11 deadline to fund the government. Negotiators say both parties want to avoid a shutdown, and the open question is whether to pass a broad package or the simplest stopgap, The Hill reports.",
+      "why_it_matters": "A lapse would affect federal workers, services and contractors, and Iran war funding limits are among the competing priorities.",
+      "region": "US",
+      "topics": [
+        "us-politics",
+        "policy-regulation"
+      ],
+      "entities": [
+        "Congress"
+      ],
+      "importance": 3,
+      "follows": null,
+      "storyline_id": null,
+      "published_at": "2026-12-03T22:50:35.000Z",
+      "sources": [
+        {
+          "outlet": "The Hill",
+          "title": "Lawmakers weigh broad vs. narrow funding options ahead of Dec. 11",
+          "url": "https://thehill.com/homenews/senate/6258380-congress-december-11-funding-deadline/"
+        }
+      ],
+      "has_article": false
+    },
+    {
+      "id": "2026-12-04T01-c08",
+      "drop": "2026-12-04T01",
+      "headline": "Supreme Court rejects Maine parent's vaccine exemption request",
+      "summary": "The Supreme Court denied a Maine parent's request to exempt his son from state-mandated vaccines on religious grounds, NPR reports. The order leaves the state's vaccine requirements in place for the child.",
+      "why_it_matters": "It comes as measles has returned in the US and the country lost its elimination status, keeping school vaccine rules in focus.",
+      "region": "US",
+      "topics": [
+        "courts",
+        "health"
+      ],
+      "entities": [
+        "Supreme Court",
+        "Maine"
+      ],
+      "importance": 3,
+      "follows": null,
+      "storyline_id": null,
+      "published_at": "2026-12-03T21:55:01.000Z",
+      "sources": [
+        {
+          "outlet": "NPR",
+          "title": "Supreme Court rules against parent challenging state vaccine laws on religious grounds",
+          "url": "https://www.npr.org/2026/12/03/nx-s1-6051056/supreme-court-vaccines-maine-childs"
+        }
+      ],
+      "has_article": true
+    },
+    {
+      "id": "2026-12-04T01-c09",
+      "drop": "2026-12-04T01",
+      "headline": "Oregon Supreme Court upholds 10-round magazine limit",
+      "summary": "In a 6-1 ruling, Oregon's high court found a state limit of 10 rounds per magazine permissible. The decision comes while the US Supreme Court weighs challenges to two assault weapons bans.",
+      "why_it_matters": "State courts are deciding gun limits while the US Supreme Court considers the scope of the Second Amendment.",
+      "region": "US",
+      "topics": [
+        "courts",
+        "crime-justice"
+      ],
+      "entities": [
+        "Oregon Supreme Court"
+      ],
+      "importance": 2,
+      "follows": null,
+      "storyline_id": null,
+      "published_at": "2026-12-04T00:46:33.000Z",
+      "sources": [
+        {
+          "outlet": "Washington Examiner",
+          "title": "Oregon Supreme Court approves gun magazine capacity limit",
+          "url": "https://www.washingtonexaminer.com/news/justice/4822633/oregon-supreme-court-approves-gun-magazine-capacity-limit/"
+        }
+      ],
+      "has_article": false
+    },
+    {
+      "id": "2026-12-04T01-c10",
+      "drop": "2026-12-04T01",
+      "headline": "CDC director lays out five-point measles plan",
+      "summary": "CDC Director Erica Schwartz outlined a five-point plan for measles, The Hill reports, after the US lost its measles elimination status last month.",
+      "why_it_matters": "Measles outbreaks have caused deaths, and the plan shows how federal health officials intend to respond.",
+      "region": "US",
+      "topics": [
+        "health"
+      ],
+      "entities": [
+        "Erica Schwartz",
+        "Centers for Disease Control and Prevention"
+      ],
+      "importance": 3,
+      "follows": "2026-12-03T20-c30",
+      "storyline_id": null,
+      "published_at": "2026-12-04T00:52:51.000Z",
+      "sources": [
+        {
+          "outlet": "The Hill",
+          "title": "CDC Director Schwartz lays out 5-point plan for measles",
+          "url": "https://thehill.com/newsletters/healthcare/6258628-cdc-director-measles-plan/"
+        }
+      ],
+      "has_article": false
+    },
+    {
+      "id": "2026-12-04T01-c11",
+      "drop": "2026-12-04T01",
+      "headline": "Trump says Warsh called him before Fed meeting",
+      "summary": "Trump said he received a phone call from Fed Chair Kevin Warsh ahead of the Dec. 9 meeting, and that they discussed the economy and the labor market. Markets expect a quarter-point hike.",
+      "why_it_matters": "Contact between the president and the Fed chair draws attention to the central bank's independence as it weighs another rate hike.",
+      "region": "US",
+      "topics": [
+        "fed-rates",
+        "economy"
+      ],
+      "entities": [
+        "Donald Trump",
+        "Kevin Warsh",
+        "Federal Reserve"
+      ],
+      "importance": 3,
+      "follows": null,
+      "storyline_id": "sl-fed-warsh",
+      "published_at": "2026-12-03T22:50:01.000Z",
+      "sources": [
+        {
+          "outlet": "CNBC",
+          "title": "Trump says he received phone call from Warsh ahead of Fed meeting",
+          "url": "https://www.cnbc.com/2026/12/03/trump-says-he-received-phone-call-from-warsh-ahead-of-fed-meeting.html"
+        }
+      ],
+      "has_article": true
+    },
+    {
+      "id": "2026-12-04T01-c12",
+      "drop": "2026-12-04T01",
+      "headline": "November jobs report due Friday; economists expect 86,000",
+      "summary": "Nonfarm payrolls likely rose by 86,000 in November, following October's 165,000, CNBC reports. Bloomberg says a softer-than-forecast report could trigger rate volatility and make traders reassess the Fed's 2027 path.",
+      "why_it_matters": "The jobs data, days before the Dec. 9 Fed meeting, influences mortgage rates, borrowing costs and the pace of hiring.",
+      "region": "US",
+      "topics": [
+        "jobs-labor",
+        "fed-rates"
+      ],
+      "entities": [
+        "Federal Reserve"
+      ],
+      "importance": 4,
+      "follows": null,
+      "storyline_id": "sl-fed-warsh",
+      "published_at": "2026-12-03T21:28:10.000Z",
+      "sources": [
+        {
+          "outlet": "CNBC",
+          "title": "The big November jobs report will be released Friday. Here's what to expect",
+          "url": "https://www.cnbc.com/2026/12/03/jobs-report-november-2026-expectation.html"
+        },
+        {
+          "outlet": "Bloomberg",
+          "title": "Traders Eye Jobs Data as Test for Rate Volatility And Fed Path",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-04/traders-eye-jobs-data-as-test-for-rate-volatility-and-fed-path"
+        }
+      ],
+      "has_article": true
+    },
+    {
+      "id": "2026-12-04T01-c13",
+      "drop": "2026-12-04T01",
+      "headline": "Anthropic closes above its $111.50 debut price",
+      "summary": "Anthropic shares rose 8% on Thursday to close above the $111.50 debut price, CNBC reports. MarketWatch says shares hit a new high as cybersecurity fears rose; the company calls security a key near-term opportunity.",
+      "why_it_matters": "The record IPO's early volatility is a gauge of investor appetite for AI companies amid worries about the AI buildout.",
+      "region": "US",
+      "topics": [
+        "markets",
+        "ai"
+      ],
+      "entities": [
+        "Anthropic"
+      ],
+      "importance": 3,
+      "follows": null,
+      "storyline_id": "sl-ai-debt-selloff",
+      "published_at": "2026-12-03T21:39:00.000Z",
+      "sources": [
+        {
+          "outlet": "CNBC",
+          "title": "Anthropic rises 8%, closing above $111.50 debut price",
+          "url": "https://www.cnbc.com/2026/12/03/anthropic-rises-8percent-closing-above-111point50-debut-price-.html"
+        },
+        {
+          "outlet": "MarketWatch",
+          "title": "Anthropic shares reach a new high as cybersecurity fears spike",
+          "url": "https://www.marketwatch.com/story/anthropic-shares-reach-a-new-high-as-cybersecurity-fears-spike-6f632de1?mod=mw_rss_topstories"
+        }
+      ],
+      "has_article": true
+    },
+    {
+      "id": "2026-12-04T01-c14",
+      "drop": "2026-12-04T01",
+      "headline": "OpenAI and Anthropic disclosures prompted US encryption warning",
+      "summary": "The FT reports discoveries disclosed by OpenAI and Anthropic signaled that AI could threaten today's encryption sooner than expected, prompting the NSA warning. CNBC quotes experts calling the cryptography finding a 'major earthquake'.",
+      "why_it_matters": "Encryption protects bank accounts, messages and government data, so a faster timeline means costly upgrades across industry.",
+      "region": "US",
+      "topics": [
+        "cybersecurity",
+        "ai"
+      ],
+      "entities": [
+        "OpenAI",
+        "Anthropic",
+        "National Security Agency"
+      ],
+      "importance": 3,
+      "follows": null,
+      "storyline_id": "sl-anthropic-pacing",
+      "published_at": "2026-12-03T23:47:56.000Z",
+      "sources": [
+        {
+          "outlet": "Financial Times",
+          "title": "OpenAI and Anthropic disclosures triggered US encryption warning",
+          "url": "https://www.ft.com/content/319cf763-44ce-4597-bfd6-518d73038f39?syn-25a6b1a6=1"
+        },
+        {
+          "outlet": "CNBC",
+          "title": "AI is fueling a cyberattack explosion. The cryptography finding is a 'major earthquake'",
+          "url": "https://www.cnbc.com/2026/12/03/ai-cybersecurity-post-quantum-encryption.html"
+        }
+      ],
+      "has_article": true
+    },
+    {
+      "id": "2026-12-04T01-c15",
+      "drop": "2026-12-04T01",
+      "headline": "Baseten and Cognition raise at $30 billion and $78 billion values",
+      "summary": "Inference startup Baseten raised $3 billion at a $30 billion valuation, more than double its value six months ago. Cognition reached $78 billion three months after a $48 billion round, with annualized revenue near $1.4 billion.",
+      "why_it_matters": "Private AI valuations keep climbing even as public markets question AI spending, raising the stakes if the boom reverses.",
+      "region": "US",
+      "topics": [
+        "startups-vc",
+        "ai"
+      ],
+      "entities": [
+        "Baseten",
+        "Cognition"
+      ],
+      "importance": 2,
+      "follows": null,
+      "storyline_id": null,
+      "published_at": "2026-12-03T21:43:28.000Z",
+      "sources": [
+        {
+          "outlet": "TechCrunch",
+          "title": "Inference startup Baseten raises $3B at $30B valuation",
+          "url": "https://techcrunch.com/2026/12/03/inference-startup-baseten-raises-3b-at-30b-valuation/"
+        },
+        {
+          "outlet": "TechCrunch",
+          "title": "Cognition reaches $78B valuation just 3 months after hitting $48B",
+          "url": "https://techcrunch.com/2026/12/03/cognition-reaches-78b-valuation-just-3-months-after-hitting-48b/"
+        }
+      ],
+      "has_article": true
+    },
+    {
+      "id": "2026-12-04T01-c16",
+      "drop": "2026-12-04T01",
+      "headline": "Korean stocks rise 20% in seven sessions on chipmakers",
+      "summary": "South Korea's benchmark index is up more than 20% from its November low and on course for a technical bull market as chipmakers climb, Bloomberg reports. Asian stocks rose broadly as the AI trade recovered.",
+      "why_it_matters": "Korean chipmakers supply memory chips for AI, so the rally shows how global tech sentiment is recovering after November's turmoil.",
+      "region": "Asia",
+      "topics": [
+        "markets",
+        "chips"
+      ],
+      "entities": [
+        "South Korea"
+      ],
+      "importance": 2,
+      "follows": null,
+      "storyline_id": null,
+      "published_at": "2026-12-04T00:41:02.000Z",
+      "sources": [
+        {
+          "outlet": "Bloomberg",
+          "title": "Korean Stocks Rise 20% in Seven Sessions as Chipmakers Climb",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-04/korean-stocks-rise-20-in-seven-sessions-as-chipmakers-climb"
+        }
+      ],
+      "has_article": false
+    },
+    {
+      "id": "2026-12-04T01-c17",
+      "drop": "2026-12-04T01",
+      "headline": "Global investor interest in TSMC falls to a two-decade low",
+      "summary": "Bloomberg reports global investor interest in Taiwan Semiconductor Manufacturing has hit its lowest in two decades, as US chip restrictions and an unwinding of the AI trade reduce the stock's appeal.",
+      "why_it_matters": "TSMC makes chips for Apple and Nvidia, so investor retreat signals how export controls and AI doubts affect the supply chain.",
+      "region": "Asia",
+      "topics": [
+        "chips",
+        "markets"
+      ],
+      "entities": [
+        "TSMC",
+        "Nvidia"
+      ],
+      "importance": 2,
+      "follows": null,
+      "storyline_id": null,
+      "published_at": "2026-12-03T23:30:36.000Z",
+      "sources": [
+        {
+          "outlet": "Bloomberg",
+          "title": "Nvidia Fallout Hastens Global Investor Exodus From TSMC Shares",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-03/nvidia-fallout-hastens-global-investor-exodus-from-tsmc-shares"
+        }
+      ],
+      "has_article": false
+    },
+    {
+      "id": "2026-12-04T01-c18",
+      "drop": "2026-12-04T01",
+      "headline": "Philippine inflation eases to 7.4% in November",
+      "summary": "Inflation in the Philippines slowed to 7.4% as fuel, rice and vegetable prices fell and the central bank's rate hikes took effect, Bloomberg reports.",
+      "why_it_matters": "Oil-driven inflation is hitting economies worldwide; the Philippines shows early signs of relief as fuel prices retreat.",
+      "region": "Asia",
+      "topics": [
+        "economy",
+        "energy"
+      ],
+      "entities": [
+        "Philippines"
+      ],
+      "importance": 2,
+      "follows": null,
+      "storyline_id": null,
+      "published_at": "2026-12-04T00:49:40.000Z",
+      "sources": [
+        {
+          "outlet": "Bloomberg",
+          "title": "Philippine Inflation Eases to 7.4% on Rate Hikes, Oil Retreat",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-04/philippine-inflation-eases-to-7-4-on-rate-hikes-oil-retreat"
+        }
+      ],
+      "has_article": false
+    },
+    {
+      "id": "2026-12-04T01-c19",
+      "drop": "2026-12-04T01",
+      "headline": "Oil steadies as US-Iran clashes compete with ample supply",
+      "summary": "Oil steadied after falling Thursday as escalating US-Iran clashes competed with expectations of ample global supply, Bloomberg reports. Iran's Revolutionary Guards say tankers hit sea mines in the Strait of Hormuz; those claims are unverified.",
+      "why_it_matters": "Shipping disruption in Hormuz can push up gasoline and heating costs, which feed inflation and the Fed's rate decisions.",
+      "region": "Middle East",
+      "topics": [
+        "energy",
+        "war-conflict"
+      ],
+      "entities": [
+        "Iran",
+        "Strait of Hormuz",
+        "Islamic Revolutionary Guard Corps"
+      ],
+      "importance": 3,
+      "follows": null,
+      "storyline_id": "sl-us-iran-war",
+      "published_at": "2026-12-03T23:02:34.000Z",
+      "sources": [
+        {
+          "outlet": "Bloomberg",
+          "title": "Latest Oil Market News and Analysis for Dec. 4",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-03/latest-oil-market-news-and-analysis-for-dec-4"
+        }
+      ],
+      "has_article": false
+    },
+    {
+      "id": "2026-12-04T01-c20",
+      "drop": "2026-12-04T01",
+      "headline": "Zelenskyy presses for interceptors as Rubio seeks European help",
+      "summary": "Ukraine's president pushed for more air-defense interceptors as Russian attacks intensified. Secretary of State Rubio said the US is asking Europe to help supply Ukraine amid a shortage of interceptors.",
+      "why_it_matters": "A US push for Europe to carry more of Ukraine's supply burden shifts costs among allies as the war continues.",
+      "region": "Europe",
+      "topics": [
+        "war-conflict",
+        "defense"
+      ],
+      "entities": [
+        "Volodymyr Zelenskyy",
+        "Marco Rubio",
+        "Ukraine"
+      ],
+      "importance": 3,
+      "follows": null,
+      "storyline_id": "sl-ukraine-us-rift",
+      "published_at": "2026-12-03T21:51:00.000Z",
+      "sources": [
+        {
+          "outlet": "Al Jazeera",
+          "title": "Zelenskyy pushes for interceptors as Russian attacks intensify",
+          "url": "https://www.aljazeera.com/news/2026/12/3/zelenskyy-pushes-for-interceptors-as-russian-attacks-intensify?traffic_source=rss"
+        },
+        {
+          "outlet": "Bloomberg",
+          "title": "Why Ukraine Is Bracing For Its Toughest Winter",
+          "url": "https://www.bloomberg.com/news/videos/2026-12-03/why-ukraine-is-bracing-for-its-toughest-winter-video"
+        }
+      ],
+      "has_article": true
+    },
+    {
+      "id": "2026-12-04T01-c21",
+      "drop": "2026-12-04T01",
+      "headline": "Beirut clashes between Hezbollah supporters and police enter third day",
+      "summary": "Clashes between Hezbollah supporters and Lebanese security forces continued for a third day in Beirut, following the government's seizure of an arms shipment, which The Guardian calls the sharpest civil confrontation in almost 20 years.",
+      "why_it_matters": "Lebanon's attempt to assert control over Hezbollah's weapons could destabilize the country on Israel's border.",
+      "region": "Middle East",
+      "topics": [
+        "middle-east",
+        "geopolitics"
+      ],
+      "entities": [
+        "Hezbollah",
+        "Lebanon"
+      ],
+      "importance": 3,
+      "follows": "2026-12-03T20-c08",
+      "storyline_id": null,
+      "published_at": "2026-12-03T19:22:03.000Z",
+      "sources": [
+        {
+          "outlet": "Al Jazeera",
+          "title": "Clashes in Beirut as Hezbollah protests enter third day",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/4/clashes-in-beirut-as-hezbollah-protests-enter-third-day?traffic_source=rss"
+        },
+        {
+          "outlet": "The Guardian",
+          "title": "Lebanon’s government faces test of will in clashes with Hezbollah over arms shipment",
+          "url": "https://www.theguardian.com/world/2026/dec/03/lebanon-government-hezbollah-clashes-arms-shipment-israel"
+        }
+      ],
+      "has_article": true
+    },
+    {
+      "id": "2026-12-04T01-c22",
+      "drop": "2026-12-04T01",
+      "headline": "Carney drops Canada's 2030 climate target as projects bill advances",
+      "summary": "Canadian Prime Minister Mark Carney said earlier climate goals do not meet current challenges. Separately, Bill C-39, which speeds approvals of major projects, cleared a key House of Commons vote, the BBC reports.",
+      "why_it_matters": "Canada is the largest US trading partner and energy supplier, and its shift affects cross-border pipelines and climate commitments.",
+      "region": "Americas",
+      "topics": [
+        "climate",
+        "policy-regulation",
+        "energy"
+      ],
+      "entities": [
+        "Mark Carney",
+        "Canada"
+      ],
+      "importance": 3,
+      "follows": null,
+      "storyline_id": null,
+      "published_at": "2026-12-04T01:41:18.000Z",
+      "sources": [
+        {
+          "outlet": "BBC",
+          "title": "Carney abandons 2030 climate target as his major projects bill advances",
+          "url": "https://www.bbc.co.uk/news/articles/cmdx1jkl51wlo?at_medium=RSS&at_campaign=rss"
+        }
+      ],
+      "has_article": true
+    },
+    {
+      "id": "2026-12-04T01-c23",
+      "drop": "2026-12-04T01",
+      "headline": "Venezuela's Edmundo González returns from exile",
+      "summary": "Opposition figure Edmundo González, who ran against Nicolas Maduro in 2024 and was widely believed to be the legitimate winner, returned to Venezuela from exile, Al Jazeera reports.",
+      "why_it_matters": "His return is a test of Venezuela's political openness in a country where Washington has major interests and many migrants originate.",
+      "region": "Americas",
+      "topics": [
+        "latin-america",
+        "elections"
+      ],
+      "entities": [
+        "Edmundo González",
+        "Venezuela",
+        "Nicolas Maduro"
+      ],
+      "importance": 2,
+      "follows": null,
+      "storyline_id": null,
+      "published_at": "2026-12-03T22:45:20.000Z",
+      "sources": [
+        {
+          "outlet": "Al Jazeera",
+          "title": "Venezuelan opposition figure Edmundo Gonzalez returns from exile",
+          "url": "https://www.aljazeera.com/news/2026/12/3/venezuelan-opposition-figure-edmundo-gonzalez-returns-from-exile?traffic_source=rss"
+        }
+      ],
+      "has_article": true
+    },
+    {
+      "id": "2026-12-04T01-c24",
+      "drop": "2026-12-04T01",
+      "headline": "Australian court finds Woolworths misled shoppers with fake discounts",
+      "summary": "Australia's federal court found Woolworths breached consumer law by promoting illusory 'Prices Dropped' discounts on common grocery items. The supermarket duopoly has faced scrutiny over alleged price gouging.",
+      "why_it_matters": "The ruling is a notable case on deceptive discount pricing, a tactic many retailers use as grocery costs stay high worldwide.",
+      "region": "Asia",
+      "topics": [
+        "policy-regulation",
+        "economy"
+      ],
+      "entities": [
+        "Woolworths",
+        "Australia"
+      ],
+      "importance": 2,
+      "follows": null,
+      "storyline_id": null,
+      "published_at": "2026-12-04T00:22:08.000Z",
+      "sources": [
+        {
+          "outlet": "The Guardian",
+          "title": "Woolworths misled Australian shoppers by promoting illusory discounts, federal court finds",
+          "url": "https://www.theguardian.com/business/2026/dec/04/woolworths-australian-shoppers-prices-dropped-grocery-discounts-federal-court-finding"
+        },
+        {
+          "outlet": "BBC",
+          "title": "Australian grocery giant Woolworths misled customers with fake discounts, court rules",
+          "url": "https://www.bbc.co.uk/news/articles/ckgj3wdp62glo?at_medium=RSS&at_campaign=rss"
+        }
+      ],
+      "has_article": true
+    },
+    {
+      "id": "2026-12-04T01-c25",
+      "drop": "2026-12-04T01",
+      "headline": "UN chief condemns drone strike on humanitarian site in Sudan",
+      "summary": "UN Secretary-General Antonio Guterres condemned a drone strike on a humanitarian site in Sudan and urged accountability for attacks on aid workers, as UN staff in the country face fatal attacks.",
+      "why_it_matters": "Sudan's war has created one of the world's worst humanitarian crises, and attacks on aid workers limit relief.",
+      "region": "Africa",
+      "topics": [
+        "africa",
+        "war-conflict"
+      ],
+      "entities": [
+        "António Guterres",
+        "Sudan",
+        "United Nations"
+      ],
+      "importance": 2,
+      "follows": null,
+      "storyline_id": null,
+      "published_at": "2026-12-03T23:38:42.000Z",
+      "sources": [
+        {
+          "outlet": "Al Jazeera",
+          "title": "UN chief condemns drone strike on humanitarian site in Sudan",
+          "url": "https://www.aljazeera.com/news/2026/12/3/un-chief-condemns-drone-strike-on-humanitarian-site-in-sudan?traffic_source=rss"
+        }
+      ],
+      "has_article": true
+    },
+    {
+      "id": "2026-12-04T01-c26",
+      "drop": "2026-12-04T01",
+      "headline": "UK PM Burnham revives household levy idea for BBC funding",
+      "summary": "The Guardian reports a levy on all households is back on the table for BBC funding after backlash against a plan to charge streaming users. Prime Minister Andy Burnham said the licence fee decision will consider cost of living.",
+      "why_it_matters": "The choice affects how the BBC, a major global news source, is funded and what UK households pay.",
+      "region": "Europe",
+      "topics": [
+        "europe",
+        "policy-regulation"
+      ],
+      "entities": [
+        "Andy Burnham",
+        "BBC"
+      ],
+      "importance": 2,
+      "follows": null,
+      "storyline_id": null,
+      "published_at": "2026-12-03T21:29:18.000Z",
+      "sources": [
+        {
+          "outlet": "The Guardian",
+          "title": "Burnham revives idea of levy on all households to replace BBC licence fee",
+          "url": "https://www.theguardian.com/media/2026/dec/03/household-levy-back-on-table-in-bbc-funding-talks"
+        },
+        {
+          "outlet": "BBC",
+          "title": "Licence fee decision will be made with cost of living in mind, PM says",
+          "url": "https://www.bbc.co.uk/news/articles/c61wrz3njvlgo?at_medium=RSS&at_campaign=rss"
+        }
+      ],
+      "has_article": true
+    },
+    {
+      "id": "2026-12-04T01-c27",
+      "drop": "2026-12-04T01",
+      "headline": "Record flu hospitalisations for this time of year in England",
+      "summary": "Flu has put a record number of people in English hospitals for early December, the Guardian reports. Experts cite low vaccine uptake and fear Christmas socialising could add pressure on the NHS.",
+      "why_it_matters": "Early flu surges abroad can foreshadow US seasons, and low vaccine uptake is a concern on both sides of the Atlantic.",
+      "region": "Europe",
+      "topics": [
+        "health",
+        "europe"
+      ],
+      "entities": [
+        "NHS",
+        "England"
+      ],
+      "importance": 2,
+      "follows": null,
+      "storyline_id": null,
+      "published_at": "2026-12-04T00:00:03.000Z",
+      "sources": [
+        {
+          "outlet": "The Guardian",
+          "title": "Christmas fears grow amid record flu hospitalisations in England for time of year",
+          "url": "https://www.theguardian.com/society/2026/dec/03/flu-hospital-england-record-number-nhs-vaccine"
+        }
+      ],
+      "has_article": true
+    },
+    {
+      "id": "2026-12-04T01-c28",
+      "drop": "2026-12-04T01",
+      "headline": "Vatican report finds abuse of nuns and friars by superiors",
+      "summary": "A Vatican commission report found many nuns and friars were abused by church superiors and faulted the church for 'gaslighting' victims. It says 24,000 cases were reported last year alone.",
+      "why_it_matters": "The report widens the church's abuse reckoning beyond clergy abuse of minors to abuse within religious orders worldwide.",
+      "region": "Global",
+      "topics": [
+        "culture-sports",
+        "crime-justice"
+      ],
+      "entities": [
+        "Vatican",
+        "Catholic Church"
+      ],
+      "importance": 2,
+      "follows": null,
+      "storyline_id": null,
+      "published_at": "2026-12-03T20:09:38.000Z",
+      "sources": [
+        {
+          "outlet": "Al Jazeera",
+          "title": "Vatican finds ‘many’ nuns, friars abused by Catholic Church superiors",
+          "url": "https://www.aljazeera.com/news/2026/12/3/vatican-finds-many-nuns-friars-abused-by-superiors-in-new-report?traffic_source=rss"
+        }
+      ],
+      "has_article": true
+    },
+    {
+      "id": "2026-12-04T01-c29",
+      "drop": "2026-12-04T01",
+      "headline": "John Bolton faces sentencing under plea agreement",
+      "summary": "Trump's former national security adviser faces up to five years in prison under a plea agreement, Al Jazeera reports, ahead of sentencing.",
+      "why_it_matters": "The case involves a former senior US national security official and the handling of classified information.",
+      "region": "US",
+      "topics": [
+        "courts",
+        "crime-justice"
+      ],
+      "entities": [
+        "John Bolton"
+      ],
+      "importance": 2,
+      "follows": null,
+      "storyline_id": null,
+      "published_at": "2026-12-03T22:19:21.000Z",
+      "sources": [
+        {
+          "outlet": "Al Jazeera",
+          "title": "John Bolton sentencing: Could Trump’s former adviser go to prison?",
+          "url": "https://www.aljazeera.com/news/2026/12/3/john-bolton-sentencing-could-trumps-former-adviser-go-to-prison?traffic_source=rss"
+        }
+      ],
+      "has_article": true
+    },
+    {
+      "id": "2026-12-04T01-c30",
+      "drop": "2026-12-04T01",
+      "headline": "White House says Trump has issued 63 pardons and commutations",
+      "summary": "The White House says President Trump has issued 63 pardons and commutations in his second term, Al Jazeera reports, the highest number in a second term since Bill Clinton.",
+      "why_it_matters": "The pardon power is unchecked, and the pace shapes debates over equal justice and presidential discretion.",
+      "region": "US",
+      "topics": [
+        "us-politics",
+        "crime-justice"
+      ],
+      "entities": [
+        "Donald Trump",
+        "White House"
+      ],
+      "importance": 2,
+      "follows": null,
+      "storyline_id": null,
+      "published_at": "2026-12-04T01:22:39.000Z",
+      "sources": [
+        {
+          "outlet": "Al Jazeera",
+          "title": "White House says Trump has issued 63 pardons and commutations",
+          "url": "https://www.aljazeera.com/news/2026/12/4/white-house-says-trump-has-issued-63-pardons-and-commutations?traffic_source=rss"
+        }
+      ],
+      "has_article": true
+    },
+    {
+      "id": "2026-12-04T01-c31",
+      "drop": "2026-12-04T01",
+      "headline": "DOJ warns schools over hiding gender transitions from parents",
+      "summary": "The Justice Department said public schools cannot hide a student's gender transition from parents, citing FERPA, the PPRA and constitutional concerns, and warned schools could lose federal funding. Critics of such policies have argued they protect student privacy and safety.",
+      "why_it_matters": "The warning affects school policies nationwide and the federal funding schools depend on, amid a fight over parental rights and student privacy.",
+      "region": "US",
+      "topics": [
+        "policy-regulation",
+        "courts"
+      ],
+      "entities": [
+        "Department of Justice"
+      ],
+      "importance": 3,
+      "follows": null,
+      "storyline_id": null,
+      "published_at": "2026-12-04T01:42:02.000Z",
+      "sources": [
+        {
+          "outlet": "Fox News",
+          "title": "DOJ warns public schools could lose federal funding for hiding student gender transitions from parents",
+          "url": "https://www.foxnews.com/politics/doj-warns-public-schools-could-lose-federal-funding-hiding-student-gender-transitions-parents"
+        }
+      ],
+      "has_article": false
+    },
+    {
+      "id": "2026-12-04T01-c32",
+      "drop": "2026-12-04T01",
+      "headline": "Seattle judge pauses Washington's girls' sports sex-verification law",
+      "summary": "A King County judge ordered a pause on enforcing Initiative 638, a statewide ban on transgender girls in girls' school sports. Critics say it may be unconstitutional and unclear on how doctors examine athletes; the measure was approved by voters.",
+      "why_it_matters": "The ruling is part of a national legal fight over transgender athletes and state authority.",
+      "region": "US",
+      "topics": [
+        "courts",
+        "culture-sports"
+      ],
+      "entities": [
+        "Washington State"
+      ],
+      "importance": 2,
+      "follows": null,
+      "storyline_id": null,
+      "published_at": "2026-12-03T23:43:50.000Z",
+      "sources": [
+        {
+          "outlet": "The Guardian",
+          "title": "Washington judge orders pause on enforcement of sex-verification law for girls’ sports",
+          "url": "https://www.theguardian.com/us-news/2026/dec/03/washington-sex-verification-girls-sports"
+        }
+      ],
+      "has_article": true
+    },
+    {
+      "id": "2026-12-04T01-c33",
+      "drop": "2026-12-04T01",
+      "headline": "DOJ sues Illinois again over in-state tuition for immigrants",
+      "summary": "The Justice Department filed a second suit against Illinois over an amended law that offers in-state tuition to people not lawfully present while, it argues, denying the rate to some US citizens. Illinois defends such laws as access to education.",
+      "why_it_matters": "The case tests whether states can offer in-state tuition regardless of immigration status, affecting thousands of students.",
+      "region": "US",
+      "topics": [
+        "courts",
+        "policy-regulation"
+      ],
+      "entities": [
+        "Department of Justice",
+        "Illinois"
+      ],
+      "importance": 2,
+      "follows": null,
+      "storyline_id": null,
+      "published_at": "2026-12-03T23:15:49.000Z",
+      "sources": [
+        {
+          "outlet": "Washington Examiner",
+          "title": "DOJ sues Illinois for second time over in-state tuition for illegal immigrants",
+          "url": "https://www.washingtonexaminer.com/news/justice/4822386/doj-illinois-in-state-tuition-illegal-immigrants-preferential-treatment/"
+        }
+      ],
+      "has_article": false
+    },
+    {
+      "id": "2026-12-04T01-c34",
+      "drop": "2026-12-04T01",
+      "headline": "Rove says Vance 'not a conservative' after populist speech",
+      "summary": "Republican strategist Karl Rove criticized Vice President Vance over a populist speech in Alabama where Vance reviewed the party's midterm losses. Rove said Vance is not a conservative; Vance has urged the party to adapt.",
+      "why_it_matters": "The exchange shows a Republican debate over direction after midterm losses and ahead of the 2028 race.",
+      "region": "US",
+      "topics": [
+        "us-politics",
+        "elections"
+      ],
+      "entities": [
+        "Karl Rove",
+        "JD Vance",
+        "Republican Party"
+      ],
+      "importance": 2,
+      "follows": null,
+      "storyline_id": null,
+      "published_at": "2026-12-03T23:53:42.000Z",
+      "sources": [
+        {
+          "outlet": "The Hill",
+          "title": "Rove shreds Vance over populist speech: 'He's not a conservative'",
+          "url": "https://thehill.com/homenews/administration/6258400-rove-vance-populist-criticism/"
+        }
+      ],
+      "has_article": false
+    },
+    {
+      "id": "2026-12-04T01-c35",
+      "drop": "2026-12-04T01",
+      "headline": "Mississippi sends new state Supreme Court map to governor",
+      "summary": "The Mississippi Legislature approved a plan to redraw state Supreme Court districts in a way described as more Republican-friendly, after Gov. Tate Reeves called a special session. Reeves says it updates the districts.",
+      "why_it_matters": "District lines determine who sits on a state's highest court, which decides election and voting disputes.",
+      "region": "US",
+      "topics": [
+        "courts",
+        "elections"
+      ],
+      "entities": [
+        "Tate Reeves",
+        "Mississippi"
+      ],
+      "importance": 2,
+      "follows": null,
+      "storyline_id": null,
+      "published_at": "2026-12-03T22:31:21.000Z",
+      "sources": [
+        {
+          "outlet": "The Hill",
+          "title": "GOP-friendly state Supreme Court map in Mississippi heads to governor's desk for signature",
+          "url": "https://thehill.com/homenews/state-watch/6258292-mississippi-legislature-approves-new-map/"
+        }
+      ],
+      "has_article": false
+    },
+    {
+      "id": "2026-12-04T01-c36",
+      "drop": "2026-12-04T01",
+      "headline": "Bank groups drop lawsuit against Fed over stress tests",
+      "summary": "Bank groups are moving to dismiss their lawsuit against the Federal Reserve after it overhauled the annual stress test, ending a years-long dispute in a win for large lenders, Bloomberg reports.",
+      "why_it_matters": "Stress tests set how much capital big banks must hold, which affects lending and financial stability.",
+      "region": "US",
+      "topics": [
+        "policy-regulation",
+        "economy"
+      ],
+      "entities": [
+        "Federal Reserve"
+      ],
+      "importance": 2,
+      "follows": null,
+      "storyline_id": null,
+      "published_at": "2026-12-03T22:32:00.000Z",
+      "sources": [
+        {
+          "outlet": "Bloomberg",
+          "title": "Bank Groups to Drop Lawsuit Against Fed Over Stress Tests",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-03/bank-groups-to-drop-suit-against-fed-after-stress-test-changes"
+        }
+      ],
+      "has_article": false
+    },
+    {
+      "id": "2026-12-04T01-c37",
+      "drop": "2026-12-04T01",
+      "headline": "New York City votes to ban the fastest e-bikes",
+      "summary": "New York City voted to ban the fastest e-bikes on the market after 19 people died this year in crashes involving electric bicycles, the BBC reports.",
+      "why_it_matters": "The ban shapes how the largest US city regulates micromobility and delivery workers who rely on e-bikes.",
+      "region": "US",
+      "topics": [
+        "autos-transport",
+        "policy-regulation"
+      ],
+      "entities": [
+        "New York City"
+      ],
+      "importance": 2,
+      "follows": null,
+      "storyline_id": null,
+      "published_at": "2026-12-04T00:19:25.000Z",
+      "sources": [
+        {
+          "outlet": "BBC",
+          "title": "New York City to ban fast e-bikes after fatal crashes",
+          "url": "https://www.bbc.co.uk/news/articles/c3rrgnj48p05o?at_medium=RSS&at_campaign=rss"
+        }
+      ],
+      "has_article": true
+    },
+    {
+      "id": "2026-12-04T01-c38",
+      "drop": "2026-12-04T01",
+      "headline": "NASA's human spaceflight chief Lori Glaze to retire",
+      "summary": "Lori Glaze, who leads NASA's Human Spaceflight Mission Directorate, will retire effective Dec. 31 after more than 19 years at the agency.",
+      "why_it_matters": "She leads NASA's human spaceflight programs, so her exit changes leadership as the agency pursues crewed missions.",
+      "region": "US",
+      "topics": [
+        "space"
+      ],
+      "entities": [
+        "Lori Glaze",
+        "NASA"
+      ],
+      "importance": 2,
+      "follows": null,
+      "storyline_id": null,
+      "published_at": "2026-12-03T21:14:28.000Z",
+      "sources": [
+        {
+          "outlet": "NASA",
+          "title": "NASA Head of Human Spaceflight Lori Glaze to Retire After 19 Years",
+          "url": "https://www.nasa.gov/news-release/nasa-head-of-human-spaceflight-lori-glaze-to-retire-after-19-years/"
+        }
+      ],
+      "has_article": true
+    },
+    {
+      "id": "2026-12-04T01-c39",
+      "drop": "2026-12-04T01",
+      "headline": "US Air Force to test Agility's Digit humanoid on aircraft inspections",
+      "summary": "The Air Force will test Agility Robotics' Digit humanoid in hands-on aircraft inspection work, complementing Asylon Robotics' existing platforms, The Robot Report says.",
+      "why_it_matters": "It is an early military trial of humanoid robots in routine maintenance work.",
+      "region": "US",
+      "topics": [
+        "robotics",
+        "defense"
+      ],
+      "entities": [
+        "Agility Robotics",
+        "US Air Force",
+        "Asylon Robotics"
+      ],
+      "importance": 2,
+      "follows": null,
+      "storyline_id": null,
+      "published_at": "2026-12-03T22:58:50.000Z",
+      "sources": [
+        {
+          "outlet": "The Robot Report",
+          "title": "U.S. Air Force to test Agility’s Digit humanoid in aircraft inspections",
+          "url": "https://www.therobotreport.com/u-s-air-force-to-test-agilitys-digit-humanoid-in-aircraft-inspections/"
+        }
+      ],
+      "has_article": true
+    },
+    {
+      "id": "2026-12-04T01-c40",
+      "drop": "2026-12-04T01",
+      "headline": "AI shopping agents are a 'sliver' of Black Friday sales",
+      "summary": "Data from Black Friday shows purchases made by AI shopping agents accounted for just a sliver of total sales even as their popularity surged, CNBC reports.",
+      "why_it_matters": "It shows AI shopping tools are still marginal in how Americans buy, despite heavy industry promotion.",
+      "region": "US",
+      "topics": [
+        "ai",
+        "economy"
+      ],
+      "entities": [],
+      "importance": 2,
+      "follows": null,
+      "storyline_id": null,
+      "published_at": "2026-12-03T20:11:59.000Z",
+      "sources": [
+        {
+          "outlet": "CNBC",
+          "title": "AI shopping agents surge in popularity, but Black Friday sales were largely a dud",
+          "url": "https://www.cnbc.com/2026/12/03/black-friday-ai-agent-sales.html"
+        }
+      ],
+      "has_article": true
+    },
+    {
+      "id": "2026-12-04T01-c41",
+      "drop": "2026-12-04T01",
+      "headline": "Complaint to UN says OpenAI fails to curb climate harms",
+      "summary": "A complaint filed with the UN Human Rights Council alleges OpenAI is not taking adequate action to prevent human-rights harms from climate change caused by energy-hungry data centers.",
+      "why_it_matters": "Data center power use is a growing issue for electricity prices and climate goals.",
+      "region": "Global",
+      "topics": [
+        "ai",
+        "climate"
+      ],
+      "entities": [
+        "OpenAI",
+        "United Nations Human Rights Council"
+      ],
+      "importance": 2,
+      "follows": null,
+      "storyline_id": null,
+      "published_at": "2026-12-03T20:22:46.000Z",
+      "sources": [
+        {
+          "outlet": "The Verge",
+          "title": "OpenAI slapped with a human rights complaint over its climate pollution",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1049817/openai-chatgpt-human-rights-complaint-climate"
+        }
+      ],
+      "has_article": true
+    },
+    {
+      "id": "2026-12-04T01-c42",
+      "drop": "2026-12-04T01",
+      "headline": "US banks share applicants' Social Security numbers with ad firms",
+      "summary": "Researchers found bank websites with tracking code that sent account applicants' Social Security numbers and personal data to advertising and tech companies including Reddit and X. One bank removed the code.",
+      "why_it_matters": "Sensitive identity data sent to ad platforms raises identity theft and privacy risks for people opening accounts.",
+      "region": "US",
+      "topics": [
+        "cybersecurity",
+        "policy-regulation"
+      ],
+      "entities": [
+        "Reddit",
+        "X"
+      ],
+      "importance": 3,
+      "follows": null,
+      "storyline_id": null,
+      "published_at": "2026-12-03T22:10:01.000Z",
+      "sources": [
+        {
+          "outlet": "TechCrunch",
+          "title": "US banks are sharing Social Security numbers with advertising giants Reddit and X",
+          "url": "https://techcrunch.com/2026/12/03/us-banks-are-sharing-social-security-numbers-with-advertising-giants-reddit-and-x/"
+        }
+      ],
+      "has_article": true
+    },
+    {
+      "id": "2026-12-04T01-c43",
+      "drop": "2026-12-04T01",
+      "headline": "Two intact royal Maya tombs found in Guatemalan jungle",
+      "summary": "Archaeologists discovered two intact royal tombs in the Guatemalan jungle, a find that could help resolve a long-running debate about a crucial period in Maya history, Ars Technica reports.",
+      "why_it_matters": "Intact tombs are rare and can reveal how Maya dynasties rose and fell.",
+      "region": "Americas",
+      "topics": [
+        "science",
+        "latin-america"
+      ],
+      "entities": [
+        "Guatemala"
+      ],
+      "importance": 2,
+      "follows": null,
+      "storyline_id": null,
+      "published_at": "2026-12-03T20:35:00.000Z",
+      "sources": [
+        {
+          "outlet": "Ars Technica",
+          "title": "Two intact royal tombs discovered in Guatemalan jungle",
+          "url": "https://arstechnica.com/science/2026/12/two-intact-royal-tombs-discovered-in-guatemalan-jungle/"
+        }
+      ],
+      "has_article": true
+    },
+    {
+      "id": "2026-12-04T01-c44",
+      "drop": "2026-12-04T01",
+      "headline": "Tick-linked meat allergy blamed in a death after a cheesesteak",
+      "summary": "A man died after eating a cheesesteak, deepening the mystery of a tick-linked allergy. Researchers still do not know why tick bites sometimes trigger deadly allergic reactions, Ars Technica reports.",
+      "why_it_matters": "Alpha-gal allergy spreads with tick range and can cause severe reactions to red meat.",
+      "region": "US",
+      "topics": [
+        "health",
+        "science"
+      ],
+      "entities": [],
+      "importance": 2,
+      "follows": null,
+      "storyline_id": null,
+      "published_at": "2026-12-03T22:27:30.000Z",
+      "sources": [
+        {
+          "outlet": "Ars Technica",
+          "title": "Man dies after eating cheesesteak, deepening mystery of tick-linked allergy",
+          "url": "https://arstechnica.com/health/2026/12/killed-by-a-cheesesteak-man-dies-from-mysterious-tick-linked-allergy/"
+        }
+      ],
+      "has_article": true
+    },
+    {
+      "id": "2026-12-04T01-c45",
+      "drop": "2026-12-04T01",
+      "headline": "DOJ withdraws subpoenas to Los Angeles election officials",
+      "summary": "The Justice Department withdrew subpoenas to two Los Angeles election officials in its election fraud investigation. The subpoenas had been served in October seeking testimony and records from the county registrar's office.",
+      "why_it_matters": "The reversal affects a federal probe into how a major county runs elections.",
+      "region": "US",
+      "topics": [
+        "elections",
+        "crime-justice"
+      ],
+      "entities": [
+        "Department of Justice",
+        "Los Angeles County"
+      ],
+      "importance": 2,
+      "follows": null,
+      "storyline_id": null,
+      "published_at": "2026-12-03T23:37:02.000Z",
+      "sources": [
+        {
+          "outlet": "Washington Examiner",
+          "title": "DOJ withdraws subpoenas on Los Angeles election officials in election fraud case",
+          "url": "https://www.washingtonexaminer.com/news/justice/4822341/doj-withdraws-subpoenas-los-angeles-election-fraud-case/"
+        }
+      ],
+      "has_article": false
+    },
+    {
+      "id": "2026-12-04T01-c46",
+      "drop": "2026-12-04T01",
+      "headline": "Burgum says public land sales could fund Western housing",
+      "summary": "Interior Secretary Doug Burgum said possible Interior Department sales of public lands could go toward affordable housing outside big Western cities, citing a Nevada law passed under Harry Reid.",
+      "why_it_matters": "Selling public land is contested, and housing costs are a top concern for many Western residents.",
+      "region": "US",
+      "topics": [
+        "policy-regulation",
+        "energy"
+      ],
+      "entities": [
+        "Doug Burgum",
+        "Department of the Interior"
+      ],
+      "importance": 2,
+      "follows": null,
+      "storyline_id": null,
+      "published_at": "2026-12-03T22:46:04.000Z",
+      "sources": [
+        {
+          "outlet": "The Hill",
+          "title": "Burgum says public land sales could go toward building new housing",
+          "url": "https://thehill.com/policy/energy-environment/6258388-burgum-public-land-sales-new-housing/"
+        }
+      ],
+      "has_article": false
+    }
+  ]
+}
