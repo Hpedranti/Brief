@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-04T01:47:22Z",
+  "updated_at": "2026-12-04T21:23:40Z",
   "storylines": [
     {
       "id": "sl-france-unrest",
@@ -75,11 +75,16 @@
     {
       "id": "sl-ukraine-us-rift",
       "title": "US-Ukraine rift over Starlink and strikes",
-      "summary": "Russian attacks hit Kyiv a third straight day, including a shopping centre, after a strike damaged Germany's Kyiv embassy. Zelenskyy is pressing for interceptors; Rubio says the US wants Europe to help supply Ukraine.",
+      "summary": "Russian attacks hit Kyiv a third straight day, including a shopping centre, after a strike damaged Germany's Kyiv embassy. Zelenskyy is pressing for interceptors; Western allies vowed a tougher shadow fleet clampdown after a Paris meeting.",
       "status": "active",
       "first_seen": "2026-10-16",
-      "last_updated": "2026-12-03",
+      "last_updated": "2026-12-04",
       "events": [
+        {
+          "date": "2026-12-04",
+          "text": "Ukraine's Western allies vow stricter inspections, sanctions and interdictions of Russia's shadow fleet tankers after a Paris meeting, Al Jazeera reports.",
+          "url": "https://www.aljazeera.com/news/2026/12/4/ukraines-western-allies-vow-tougher-clampdown-on-russias-shadow-fleet?traffic_source=rss"
+        },
         {
           "date": "2026-12-03",
           "text": "Zelenskyy pushes for interceptors as attacks intensify; Rubio says the US is seeking European help to supply Ukraine amid an interceptor shortage, Al Jazeera reports.",
@@ -169,22 +174,27 @@
           "date": "2026-11-07",
           "text": "Britain and France will lead 2,800 troops from 11 nations in a Poland exercise for a postwar Ukraine deployment, Defense News reports.",
           "url": "https://www.defensenews.com/news/2026/11/07/european-troops-set-to-train-in-poland-for-postwar-ukraine-deployment/"
-        },
-        {
-          "date": "2026-11-06",
-          "text": "Russia fires missiles at Kyiv, damaging buildings and injuring two civilians after Zelenskyy warned of new attacks, Al Jazeera reports.",
-          "url": "https://www.aljazeera.com/news/2026/11/7/russia-launches-missile-attack-on-kyiv-injuring-residents?traffic_source=rss"
         }
       ]
     },
     {
       "id": "sl-ai-debt-selloff",
       "title": "AI debt worries and market selloff",
-      "summary": "AI stocks plunged after Democrats won Congress, then rebounded. SoftBank posted a roughly $7 billion loss; OpenAI struggles to close funding. Amazon's $13 billion convertible joins a $486 billion tech raising spree; Anthropic closed Dec. 3 above its $111.50 debut price.",
+      "summary": "AI stocks fell again Dec. 4: Nvidia, chips and neoclouds dropped after the WSJ reported OpenAI is behind Q4 revenue targets. Oracle is heading for its worst year since 2001. Anthropic closed Dec. 3 above its $111.50 debut price.",
       "status": "active",
       "first_seen": "2026-10-16",
-      "last_updated": "2026-12-03",
+      "last_updated": "2026-12-04",
       "events": [
+        {
+          "date": "2026-12-04",
+          "text": "Oracle sinks toward its worst year since 2001 as OpenAI growth doubts weigh on stock and credit markets, MarketWatch reports.",
+          "url": "https://www.marketwatch.com/story/oracle-shares-sink-toward-their-worst-year-since-2001-as-debt-fears-mount-caa58e20?mod=mw_rss_topstories"
+        },
+        {
+          "date": "2026-12-04",
+          "text": "Nvidia and neocloud stocks slide after the WSJ reports OpenAI is behind internal Q4 revenue targets, CNBC reports.",
+          "url": "https://www.cnbc.com/2026/12/04/openai-revenue-target-wsj.html"
+        },
         {
           "date": "2026-12-03",
           "text": "Anthropic rises 8% to close above its $111.50 debut price after the record November IPO, CNBC reports.",
@@ -269,32 +279,27 @@
           "date": "2026-11-07",
           "text": "Bloomberg says Meta's roughly $25 billion bond sale, launched on Election Day, highlights a shifting landscape for tech debt.",
           "url": "https://www.bloomberg.com/news/articles/2026-11-07/meta-s-bond-sale-shows-new-reality-for-tech-debt-credit-weekly"
-        },
-        {
-          "date": "2026-11-07",
-          "text": "Bloomberg says Wall Street strategists call the post-election rout a fresh reason to buy; the FT says hedge funds and retail investors fled the AI trade.",
-          "url": "https://www.bloomberg.com/news/articles/2026-11-07/wall-street-strategists-call-stock-rout-a-fresh-reason-to-buy"
-        },
-        {
-          "date": "2026-11-06",
-          "text": "Al Jazeera reports voters rejected data center development in all but one of 41 ballot measures in Tuesday's midterms.",
-          "url": "https://www.aljazeera.com/economy/2026/11/7/how-the-us-midterm-elections-reflected-resistance-to-data-centres?traffic_source=rss"
-        },
-        {
-          "date": "2026-11-06",
-          "text": "Crusoe sells a troubled Wyoming data center project to Google, TechCrunch reports.",
-          "url": "https://techcrunch.com/2026/11/06/crusoe-sells-troubled-wyoming-data-center-project-to-google/"
         }
       ]
     },
     {
       "id": "sl-fed-warsh",
       "title": "Fed under Warsh weighs further hikes",
-      "summary": "After a September hike, the Fed held in October. October CPI rose 0.4%, payrolls rose 165,000, and ADP showed 76,000 private jobs in November. November payrolls are due Friday, expected near 86,000. Markets price a 25bp hike Dec. 9 at 95%.",
+      "summary": "November payrolls fell 6,000 versus expectations of gains, though unemployment slipped to 4.0%. Treasuries rallied as traders trimmed hike bets, but Kalshi still prices a 25bp hike Dec. 9 at 96%.",
       "status": "active",
       "first_seen": "2026-10-16",
-      "last_updated": "2026-12-03",
+      "last_updated": "2026-12-04",
       "events": [
+        {
+          "date": "2026-12-04",
+          "text": "Treasuries rally as traders pare Fed hike bets after the surprise 6,000 payroll drop, Bloomberg reports.",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-04/treasuries-rise-after-weak-jobs-report-pares-fed-rate-hike-bets"
+        },
+        {
+          "date": "2026-12-04",
+          "text": "US economy unexpectedly loses 6,000 jobs in November; the unemployment rate edges lower, CNBC reports.",
+          "url": "https://www.cnbc.com/2026/12/04/jobs-report-november-2026-.html"
+        },
         {
           "date": "2026-12-03",
           "text": "Trump says Warsh phoned him before the Fed meeting to discuss the economy and labor market; CNBC previews Friday's jobs report, expected at 86,000.",
@@ -384,22 +389,27 @@
           "date": "2026-10-17",
           "text": "MarketWatch says the October decision is a closer call than markets think, weighing arguments against a hike.",
           "url": "https://www.marketwatch.com/story/fed-interest-rate-decision-this-month-is-a-closer-call-than-markets-think-f96ccf95?mod=mw_rss_topstories"
-        },
-        {
-          "date": "2026-10-16",
-          "text": "Warsh says the economy has performed largely as expected since the September hike; markets expect a hold.",
-          "url": "https://www.axios.com/2026/10/16/warsh-federal-reserve-interest-rates"
         }
       ]
     },
     {
       "id": "sl-midterms-2026",
       "title": "2026 midterm elections",
-      "summary": "Democrats won the House, Senate and most governorships; a Minnesota recount made Jake Johnson the 260th House Democrat. Schumer was re-elected leader; Republicans chose Jim Jordan as House minority leader. Trump spoke with Jeffries and Schumer. A Louisiana runoff is Dec. 12.",
+      "summary": "Democrats won the House, Senate and most governorships; a Minnesota recount made Jake Johnson the 260th House Democrat, the most in over 30 years. Schumer was re-elected leader; Jordan leads House Republicans. Musk gave about $515 million. A Louisiana runoff is Dec. 12.",
       "status": "active",
       "first_seen": "2026-10-16",
-      "last_updated": "2026-12-03",
+      "last_updated": "2026-12-04",
       "events": [
+        {
+          "date": "2026-12-04",
+          "text": "FEC filings show Elon Musk donated roughly $515 million to keep Republicans in power in 2026, CNBC reports.",
+          "url": "https://www.cnbc.com/2026/12/04/elon-musk-election-spending-republicans-texas-talarico.html"
+        },
+        {
+          "date": "2026-12-04",
+          "text": "Democrats' 260 House seats are the most in more than 30 years after the Minnesota result, Al Jazeera reports.",
+          "url": "https://www.aljazeera.com/news/2026/12/4/democrats-secure-260-seats-in-us-house-the-most-in-more-than-30-years?traffic_source=rss"
+        },
         {
           "date": "2026-12-03",
           "text": "A Minnesota recount confirms Democrat Jake Johnson's win over Rep. Brad Finstad, making him the 260th House Democrat, Politico reports.",
@@ -489,27 +499,22 @@
           "date": "2026-11-09",
           "text": "Trump questions midterm integrity on Truth Social without evidence, the BBC reports; Schumer criticizes the claims.",
           "url": "https://www.bbc.co.uk/news/articles/ck79p9350zp9o?at_medium=RSS&at_campaign=rss"
-        },
-        {
-          "date": "2026-11-09",
-          "text": "Trump tells DHS chief Mullin to engage Democrats on immigration but rules out amnesty, Fox reports; Jeffries says Democrats won't fund deportations.",
-          "url": "https://www.foxnews.com/politics/trump-tells-dhs-chief-work-democrats-immigration-reform-no-amnesty"
-        },
-        {
-          "date": "2026-11-09",
-          "text": "Sullivan campaign moves to intervene against Peltola's ballot-records lawsuit in Alaska, The Hill reports.",
-          "url": "https://thehill.com/regulation/court-battles/6209007-sullivan-campaign-intervenes-peltola-lawsuit/"
         }
       ]
     },
     {
       "id": "sl-us-iran-war",
       "title": "US-Iran war and oil prices",
-      "summary": "Trump called the war effectively over in early November, but Iran dismissed that. Iran vows to break the US Hormuz blockade and claims tankers hit mines there; oil steadied. Houthi attacks hit Saudi Arabia; the US curbed UAE branches of a Pakistani bank over Iran links.",
+      "summary": "Iran vows to break the US Hormuz blockade and claims tankers hit mines there. Houthi attacks hit Saudi Arabia. Vance met Qatari and Emirati officials to coordinate Iran outreach; Iran's president says Tehran welcomes talks, though no significant negotiations are under way.",
       "status": "active",
       "first_seen": "2026-10-16",
-      "last_updated": "2026-12-03",
+      "last_updated": "2026-12-04",
       "events": [
+        {
+          "date": "2026-12-04",
+          "text": "Vance meets Qatari and Emirati officials to coordinate Iran channels; Iran's president says Tehran is ready for dialogue as the US blockade continues.",
+          "url": "https://www.axios.com/2026/12/04/vance-qatar-uae-mediate-iran-war"
+        },
         {
           "date": "2026-12-03",
           "text": "Oil steadies as US-Iran clashes compete with ample supply expectations, Bloomberg reports; Iran's Guards claim tankers hit sea mines in Hormuz.",
@@ -599,11 +604,6 @@
           "date": "2026-11-08",
           "text": "Oil extends its biggest weekly drop since April 2020 as traders weigh diplomacy against fresh attacks, Bloomberg reports.",
           "url": "https://www.bloomberg.com/news/articles/2026-11-08/latest-oil-market-news-and-analysis-for-nov-9"
-        },
-        {
-          "date": "2026-11-08",
-          "text": "Rubio calls the Iran war unpopular but necessary and Tehran's negotiating demands 'outrageous and ridiculous,' Al Jazeera reports.",
-          "url": "https://www.aljazeera.com/news/2026/11/9/rubio-says-war-on-iran-unpopular-but-necessary-to-stop-nuclear-threat?traffic_source=rss"
         }
       ]
     },
@@ -660,11 +660,16 @@
     {
       "id": "sl-israel-election",
       "title": "Israel election deadlock",
-      "summary": "Herzog tasked Gadi Eisenkot with forming a government. He sealed deals with Bennett and Lapid and has until Dec. 6 per Al Jazeera, but Bennett now says he will not join a government relying on an Arab party. Netanyahu claims the vote was stolen.",
+      "summary": "Herzog tasked Gadi Eisenkot with forming a government. He sealed deals with Bennett and Lapid and has until Dec. 6 per Al Jazeera, but Bennett says he will not join a government relying on an Arab party. Negotiations continue; Netanyahu claims the vote was stolen.",
       "status": "active",
       "first_seen": "2026-11-01",
-      "last_updated": "2026-12-03",
+      "last_updated": "2026-12-04",
       "events": [
+        {
+          "date": "2026-12-04",
+          "text": "Intense coalition negotiations continue as Al Jazeera asks whether Eisenkot can replace Netanyahu; Axios says US Democrats' fights over Israel will persist either way.",
+          "url": "https://www.aljazeera.com/video/inside-story/2026/12/4/can-gadi-eisenkot-replace-netanyahu-as-israels-leader?traffic_source=rss"
+        },
         {
           "date": "2026-12-03",
           "text": "Axios says Eisenkot is closer than ever to a government after overnight talks; the BBC reports Bennett rules out relying on Arab party support.",
@@ -750,11 +755,21 @@
     {
       "id": "sl-nvidia-huang",
       "title": "Nvidia CEO Huang spy scandal",
-      "summary": "Nvidia's board is investigating CEO Jensen Huang over his affair with an alleged Chinese spy. After the Dec. 3 Senate Banking hearing, Warren said Huang lied and will discuss a DOJ referral; Trump wants the 'total truth'. Lutnick testifies Dec. 17.",
+      "summary": "Nvidia's board is investigating CEO Jensen Huang over his affair with an alleged Chinese spy. Warren says Huang lied and will discuss a DOJ referral. Trump defended Huang Dec. 4, saying he saw nothing criminal. Lutnick, subpoenaed by Senate Banking, testifies Dec. 17.",
       "status": "active",
       "first_seen": "2026-11-08",
-      "last_updated": "2026-12-03",
+      "last_updated": "2026-12-04",
       "events": [
+        {
+          "date": "2026-12-04",
+          "text": "Trump defends Huang, saying he saw 'nothing criminal' in the hearings; Axios reports GOP allies privately fear impeachment fights over the issue.",
+          "url": "https://www.bbc.co.uk/news/articles/cm4gn0k3yl1do?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "date": "2026-12-04",
+          "text": "Senate Commerce members push to join the Dec. 17 Lutnick hearing; Senate Banking subpoenaed him Thursday, The Hill reports.",
+          "url": "https://thehill.com/homenews/senate/6260059-senate-commerce-banking-lutnick-nvidia-hearing/"
+        },
         {
           "date": "2026-12-03",
           "text": "Warren says Huang lied to Congress and will discuss a DOJ referral; Trump tells the NYT he wants the 'total truth' to come out.",
@@ -840,11 +855,16 @@
     {
       "id": "sl-anthropic-pacing",
       "title": "Anthropic delays model, urges AI limits",
-      "summary": "Anthropic delayed pretraining its next model to at least January and Amodei urged laws to pace AI. The NSA and eight tech firms urged post-quantum encryption upgrades; the FT says OpenAI and Anthropic disclosures prompted the warning. Bitcoin and crypto stocks fell.",
+      "summary": "Anthropic delayed pretraining its next model to at least January and Amodei urged laws to pace AI. The NSA and eight tech firms urged post-quantum encryption upgrades. Bitcoin fell below $50,000 on Dec. 4 on fears AI could crack its encryption.",
       "status": "active",
       "first_seen": "2026-11-30",
-      "last_updated": "2026-12-03",
+      "last_updated": "2026-12-04",
       "events": [
+        {
+          "date": "2026-12-04",
+          "text": "Bitcoin falls below $48,000, a two-year low, on fears AI could crack its encryption, Bloomberg reports; Chrome will drop popular HTTPS certificates in March.",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-04/bitcoin-slides-below-50-000-on-ai-driven-encryption-fears"
+        },
         {
           "date": "2026-12-03",
           "text": "FT reports OpenAI and Anthropic disclosures showed AI could threaten encryption sooner than expected, triggering the NSA's warning.",
