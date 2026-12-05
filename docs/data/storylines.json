@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-04T21:23:40Z",
+  "updated_at": "2026-12-05T01:35:42Z",
   "storylines": [
     {
       "id": "sl-france-unrest",
@@ -75,11 +75,16 @@
     {
       "id": "sl-ukraine-us-rift",
       "title": "US-Ukraine rift over Starlink and strikes",
-      "summary": "Russian attacks hit Kyiv a third straight day, including a shopping centre, after a strike damaged Germany's Kyiv embassy. Zelenskyy is pressing for interceptors; Western allies vowed a tougher shadow fleet clampdown after a Paris meeting.",
+      "summary": "Experts doubt a Burnham-Macron call that Russia cited to bar Europeans from peace talks. Russian attacks hit Kyiv a third straight day after a strike damaged Germany's embassy; allies vowed a tougher shadow fleet clampdown. Zelenskyy presses for interceptors.",
       "status": "active",
       "first_seen": "2026-10-16",
       "last_updated": "2026-12-04",
       "events": [
+        {
+          "date": "2026-12-04",
+          "text": "Foreign Policy reports experts believe the Burnham-Macron call Russia cited to bar Europe from peace talks was likely fabricated.",
+          "url": "https://foreignpolicy.com/2026/12/04/burnham-macron-fake-phone-call-ukraine-russia-peace-talks/"
+        },
         {
           "date": "2026-12-04",
           "text": "Ukraine's Western allies vow stricter inspections, sanctions and interdictions of Russia's shadow fleet tankers after a Paris meeting, Al Jazeera reports.",
@@ -169,22 +174,22 @@
           "date": "2026-11-07",
           "text": "Russia strikes Kyiv's energy grid with 172 drones and 36 ballistic missiles, causing blackouts and water shortages, The Guardian reports.",
           "url": "https://www.theguardian.com/world/2026/nov/07/blackout-water-shortage-kyiv-russia-strike-ukraine-energy-grid"
-        },
-        {
-          "date": "2026-11-07",
-          "text": "Britain and France will lead 2,800 troops from 11 nations in a Poland exercise for a postwar Ukraine deployment, Defense News reports.",
-          "url": "https://www.defensenews.com/news/2026/11/07/european-troops-set-to-train-in-poland-for-postwar-ukraine-deployment/"
         }
       ]
     },
     {
       "id": "sl-ai-debt-selloff",
       "title": "AI debt worries and market selloff",
-      "summary": "AI stocks fell again Dec. 4: Nvidia, chips and neoclouds dropped after the WSJ reported OpenAI is behind Q4 revenue targets. Oracle is heading for its worst year since 2001. Anthropic closed Dec. 3 above its $111.50 debut price.",
+      "summary": "AI stocks fell again Dec. 4 after the WSJ reported OpenAI is behind Q4 revenue targets; TechCrunch says its annualized revenue is stuck near $50 billion. Nvidia fell about 8% on a delayed filing. Oracle is heading for its worst year since 2001.",
       "status": "active",
       "first_seen": "2026-10-16",
       "last_updated": "2026-12-04",
       "events": [
+        {
+          "date": "2026-12-04",
+          "text": "TechCrunch reports OpenAI's annualized revenue is reportedly stagnant near $50 billion for the quarter, citing a billing issue with two new models.",
+          "url": "https://techcrunch.com/2026/12/04/openais-annualized-revenue-reportedly-hovers-at-50b/"
+        },
         {
           "date": "2026-12-04",
           "text": "Oracle sinks toward its worst year since 2001 as OpenAI growth doubts weigh on stock and credit markets, MarketWatch reports.",
@@ -274,11 +279,6 @@
           "date": "2026-11-08",
           "text": "Asian stocks rebound after last week's AI-driven rout pushed many indices into bear market territory, the FT reports.",
           "url": "https://www.ft.com/content/b8644327-86e7-4d1c-a71f-3fb1d552723b?syn-25a6b1a6=1"
-        },
-        {
-          "date": "2026-11-07",
-          "text": "Bloomberg says Meta's roughly $25 billion bond sale, launched on Election Day, highlights a shifting landscape for tech debt.",
-          "url": "https://www.bloomberg.com/news/articles/2026-11-07/meta-s-bond-sale-shows-new-reality-for-tech-debt-credit-weekly"
         }
       ]
     },
@@ -384,22 +384,27 @@
           "date": "2026-10-20",
           "text": "CNBC reports housing data worsened in September as the Fed weighs more rate hikes; Axios says homebuilder sentiment is at a 14-year low.",
           "url": "https://www.cnbc.com/2026/10/20/housing-mortgage-rates-real-estate-federal-reserve.html"
-        },
-        {
-          "date": "2026-10-17",
-          "text": "MarketWatch says the October decision is a closer call than markets think, weighing arguments against a hike.",
-          "url": "https://www.marketwatch.com/story/fed-interest-rate-decision-this-month-is-a-closer-call-than-markets-think-f96ccf95?mod=mw_rss_topstories"
         }
       ]
     },
     {
       "id": "sl-midterms-2026",
       "title": "2026 midterm elections",
-      "summary": "Democrats won the House, Senate and most governorships; a Minnesota recount made Jake Johnson the 260th House Democrat, the most in over 30 years. Schumer was re-elected leader; Jordan leads House Republicans. Musk gave about $515 million. A Louisiana runoff is Dec. 12.",
+      "summary": "Democrats won the House, Senate and most governorships; a Minnesota recount made Jake Johnson the 260th House Democrat. Jeffries is building his leadership team and Democrats are preparing oversight of the administration. A Louisiana runoff is Dec. 12.",
       "status": "active",
       "first_seen": "2026-10-16",
       "last_updated": "2026-12-04",
       "events": [
+        {
+          "date": "2026-12-04",
+          "text": "Top Democrats ask Trump to rescind an order threatening contractors who cooperate with congressional inquiries without White House approval, the Washington Examiner reports.",
+          "url": "https://www.washingtonexaminer.com/news/white-house/4823714/democrat-trump-urged-to-rescind-order-cut-contractor-talk-congress-jamie-raskin/"
+        },
+        {
+          "date": "2026-12-04",
+          "text": "Axios reports Jeffries is stacking his leadership team with close allies ahead of an expected speakership.",
+          "url": "https://www.axios.com/2026/12/04/jeffries-house-democrats-delbene-horsford-dccc"
+        },
         {
           "date": "2026-12-04",
           "text": "FEC filings show Elon Musk donated roughly $515 million to keep Republicans in power in 2026, CNBC reports.",
@@ -489,27 +494,32 @@
           "date": "2026-11-09",
           "text": "Trump says he will stand by Hegseth as Massie forces a House impeachment vote later this week.",
           "url": "https://www.washingtonexaminer.com/news/white-house/4798081/trump-stand-by-hegseth-massie-impeachment/"
-        },
-        {
-          "date": "2026-11-09",
-          "text": "Rep. Thomas Massie files articles of impeachment against Defense Secretary Hegseth; a House vote could come this week, NPR reports.",
-          "url": "https://www.npr.org/2026/11/09/nx-s1-6034483/thomas-massie-impeachment-pete-hegseth"
-        },
-        {
-          "date": "2026-11-09",
-          "text": "Trump questions midterm integrity on Truth Social without evidence, the BBC reports; Schumer criticizes the claims.",
-          "url": "https://www.bbc.co.uk/news/articles/ck79p9350zp9o?at_medium=RSS&at_campaign=rss"
         }
       ]
     },
     {
       "id": "sl-us-iran-war",
       "title": "US-Iran war and oil prices",
-      "summary": "Iran vows to break the US Hormuz blockade and claims tankers hit mines there. Houthi attacks hit Saudi Arabia. Vance met Qatari and Emirati officials to coordinate Iran outreach; Iran's president says Tehran welcomes talks, though no significant negotiations are under way.",
+      "summary": "A US F-16 went down near Hormuz and its pilot was rescued; the cause is unknown. Trump says the US could finish Iran off anytime. The US destroyed another Iranian mine-laying drone. Hedge funds are adding bullish oil bets. Vance is coordinating Iran outreach with Qatar and the UAE.",
       "status": "active",
       "first_seen": "2026-10-16",
       "last_updated": "2026-12-04",
       "events": [
+        {
+          "date": "2026-12-04",
+          "text": "A US F-16 goes down near the Strait of Hormuz and the pilot is rescued by a drone boat; the cause is unknown, Axios and the Guardian report.",
+          "url": "https://www.axios.com/2026/12/05/f-16-downed-iran-hormuz-usv"
+        },
+        {
+          "date": "2026-12-04",
+          "text": "At the Reagan forum, Trump says the US could finish Iran off anytime but is waiting, Breaking Defense reports.",
+          "url": "https://breakingdefense.com/2026/12/trump-uses-reagan-forum-speech-to-defend-foreign-policy-record/"
+        },
+        {
+          "date": "2026-12-04",
+          "text": "Hedge funds add bullish Brent bets at the fastest pace since August as Middle East violence escalates, Bloomberg reports.",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-04/hedge-funds-add-bullish-oil-bets-at-fastest-pace-in-four-months"
+        },
         {
           "date": "2026-12-04",
           "text": "Vance meets Qatari and Emirati officials to coordinate Iran channels; Iran's president says Tehran is ready for dialogue as the US blockade continues.",
@@ -589,21 +599,6 @@
           "date": "2026-11-09",
           "text": "Trump calls the Iran war 'effectively over' and new attacks 'quite unlikely' after meeting Qatar's prime minister, Al Jazeera and Axios report.",
           "url": "https://www.axios.com/2026/11/09/trump-iran-war-qatar-negotiations-attacks-unlikely"
-        },
-        {
-          "date": "2026-11-09",
-          "text": "Saudi Arabia reports a new attack on its East-West pipeline, which bypasses the Strait of Hormuz, Al Jazeera reports.",
-          "url": "https://www.aljazeera.com/news/2026/11/9/saudi-arabia-reports-new-attack-on-key-east-west-pipeline?traffic_source=rss"
-        },
-        {
-          "date": "2026-11-09",
-          "text": "France blames Iran's Revolutionary Guards for cyberattacks on supermarket refrigeration, the Guardian reports.",
-          "url": "https://www.theguardian.com/world/2026/nov/09/france-blames-irans-revolutionary-guards-for-cyber-attacks-on-supermarket-fridges"
-        },
-        {
-          "date": "2026-11-08",
-          "text": "Oil extends its biggest weekly drop since April 2020 as traders weigh diplomacy against fresh attacks, Bloomberg reports.",
-          "url": "https://www.bloomberg.com/news/articles/2026-11-08/latest-oil-market-news-and-analysis-for-nov-9"
         }
       ]
     },
@@ -748,18 +743,38 @@
         {
           "date": "2026-11-01",
           "text": "Arab coalition leader Yousef Jabareen says he is ready to join the opposition bloc to oust Netanyahu after record seat gains, the Guardian reports.",
-          "url": "https://www.theguardian.com/world/2026/nov/02/israel-opposition-bloc-arab-coalition-knesset-yousef-jabareen"
+          "url": "https://www.aljazeera.com/news/2026/11/2/israeli-officials-say-results-stand-as-netanyahu-claims-election-stolen?traffic_source=rss"
         }
       ]
     },
     {
       "id": "sl-nvidia-huang",
       "title": "Nvidia CEO Huang spy scandal",
-      "summary": "Nvidia's board is investigating CEO Jensen Huang over his affair with an alleged Chinese spy. Warren says Huang lied and will discuss a DOJ referral. Trump defended Huang Dec. 4, saying he saw nothing criminal. Lutnick, subpoenaed by Senate Banking, testifies Dec. 17.",
+      "summary": "Nvidia delayed its quarterly filing, citing material weaknesses in controls, and its board's probe of Huang widens. House transcripts show Huang said 'I do not recall' over 100 times. Trump defends Huang and praises Lutnick, who testifies Dec. 17.",
       "status": "active",
       "first_seen": "2026-11-08",
       "last_updated": "2026-12-04",
       "events": [
+        {
+          "date": "2026-12-04",
+          "text": "Nvidia delays its 10-Q, citing material weaknesses in internal controls and a failure of leaders to set the right tone, Bloomberg reports.",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-04/nvidia-to-delay-sec-report-in-wake-of-jensen-huang-scandal"
+        },
+        {
+          "date": "2026-12-04",
+          "text": "House committees release Huang's closed-door transcript; MarketWatch counts more than 100 'I do not recall' answers.",
+          "url": "https://www.marketwatch.com/story/jensen-huang-said-i-do-not-recall-more-than-100-times-in-house-testimony-and-other-new-takeaways-3fbb2560?mod=mw_rss_topstories"
+        },
+        {
+          "date": "2026-12-04",
+          "text": "Energy Secretary Wright says Huang lost his security clearance on leaving and there are no plans to restore it, The Hill reports.",
+          "url": "https://thehill.com/policy/technology/6260847-nvidia-ceo-security-clearance-revoked/"
+        },
+        {
+          "date": "2026-12-04",
+          "text": "Trump praises Lutnick at the TSMC groundbreaking amid bipartisan scrutiny of his handling of Nvidia chips, The Hill reports.",
+          "url": "https://thehill.com/homenews/administration/6260419-trump-praises-lutnick-nvidia-export-controls/"
+        },
         {
           "date": "2026-12-04",
           "text": "Trump defends Huang, saying he saw 'nothing criminal' in the hearings; Axios reports GOP allies privately fear impeachment fights over the issue.",
@@ -834,32 +849,22 @@
           "date": "2026-11-10",
           "text": "Nvidia hires law firm Wachtell Lipton, including a former acting SDNY US attorney, to lead the probe of Huang's affair, CNBC and the FT report.",
           "url": "https://www.cnbc.com/2026/11/10/nvidia-wachtell-lipton-huang-affair.html"
-        },
-        {
-          "date": "2026-11-10",
-          "text": "Shareholders sue Nvidia and Huang, accusing them of defrauding investors over the affair with an alleged Chinese spy, the Guardian reports.",
-          "url": "https://www.theguardian.com/technology/2026/nov/10/nvidia-jensen-huang-sued-donald-trump-fbi"
-        },
-        {
-          "date": "2026-11-09",
-          "text": "Trump says the FBI is looking into Huang's affair with an alleged Chinese spy and that he believes Huang did not know of her work, the BBC reports.",
-          "url": "https://www.bbc.co.uk/news/articles/cqg7x7dpvym8o?at_medium=RSS&at_campaign=rss"
-        },
-        {
-          "date": "2026-11-09",
-          "text": "CNBC profiles Megaspeed, the Singapore-based Nvidia chip buyer previously probed over alleged chip supplies to China.",
-          "url": "https://www.cnbc.com/2026/11/09/megaspeed-nvidia-jensen-huang-alice-huang.html"
         }
       ]
     },
     {
       "id": "sl-anthropic-pacing",
       "title": "Anthropic delays model, urges AI limits",
-      "summary": "Anthropic delayed pretraining its next model to at least January and Amodei urged laws to pace AI. The NSA and eight tech firms urged post-quantum encryption upgrades. Bitcoin fell below $50,000 on Dec. 4 on fears AI could crack its encryption.",
+      "summary": "Anthropic delayed pretraining its next model to at least January and Amodei urged laws to pace AI. The NSA and eight tech firms urged post-quantum encryption upgrades. Bitcoin fell below $50,000 on Dec. 4 on fears AI could crack its encryption; Trump Media's bitcoin-backed loan is in focus.",
       "status": "active",
       "first_seen": "2026-11-30",
       "last_updated": "2026-12-04",
       "events": [
+        {
+          "date": "2026-12-04",
+          "text": "Bloomberg says bitcoin's plunge may have pushed Trump Media's $200 million bitcoin-backed loan past a liquidation threshold.",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-04/bitcoin-plunge-puts-trump-media-s-200-million-loan-in-focus"
+        },
         {
           "date": "2026-12-04",
           "text": "Bitcoin falls below $48,000, a two-year low, on fears AI could crack its encryption, Bloomberg reports; Chrome will drop popular HTTPS certificates in March.",

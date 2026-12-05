@@ -1,7 +1,7 @@
 {
   "version": 2,
-  "updated_at": "2026-12-04T21:23:40Z",
-  "read": "The labor market has turned: November payrolls fell 6,000 against expectations of gains, though unemployment slipped to 4.0%. Long yields remain above 5% and mortgages are above 7%. Fed hike odds stay high for Dec. 9, but weak jobs and AI-linked market stress add uncertainty.",
+  "updated_at": "2026-12-05T01:35:42Z",
+  "read": "The labor market has stalled: employers cut 6,000 jobs in November, though unemployment slipped to 4.0%. Treasury yields remain above 5% on the 10-year, and mortgages sit above 7%. Traders still price a Fed hike on Dec. 9, while an AI-stock selloff adds market strain.",
   "indicators": [
     {
       "key": "fedfunds",
@@ -10,7 +10,7 @@
       "unit": "%",
       "as_of": "2026-12-04",
       "change": "up 0.25",
-      "note": "Range raised from 3.50–3.75 in September"
+      "note": "Raised from 3.50–3.75 range"
     },
     {
       "key": "fedfunds_effective",
@@ -19,7 +19,7 @@
       "unit": "%",
       "as_of": "2026-11-01",
       "change": "unch",
-      "note": "Unchanged from prior month"
+      "note": "Monthly average, unchanged"
     },
     {
       "key": "unrate",
@@ -28,7 +28,7 @@
       "unit": "%",
       "as_of": "2026-11-01",
       "change": "down 0.1",
-      "note": "Edged lower despite job losses"
+      "note": "Slipped despite job losses"
     },
     {
       "key": "dgs10",
@@ -37,7 +37,7 @@
       "unit": "%",
       "as_of": "2026-12-03",
       "change": "up 0.01",
-      "note": "Yields fell Friday after jobs data"
+      "note": "Above 5% this week"
     },
     {
       "key": "dgs2",
@@ -55,7 +55,7 @@
       "unit": "%",
       "as_of": "2026-12-03",
       "change": "unch",
-      "note": "Unchanged from prior reading"
+      "note": "Unchanged from Nov. 25"
     }
   ],
   "fed": {
@@ -82,18 +82,23 @@
         "prob": 0.01
       }
     ],
-    "note": "A hike is still heavily priced, but the November jobs drop adds doubt."
+    "note": "Kalshi still prices a 25bp hike despite the weak November payrolls report."
   },
   "week_ahead": [
     {
       "date": "2026-12-09",
       "event": "FOMC rate decision",
-      "why_it_matters": "Markets expect another quarter-point hike."
+      "why_it_matters": "Markets expect another 25bp hike."
+    },
+    {
+      "date": "2026-12-10",
+      "event": "Huang closed-door House Intelligence hearing",
+      "why_it_matters": "Could move Nvidia and chip-policy debate."
     },
     {
       "date": "2026-12-11",
       "event": "Government funding deadline",
-      "why_it_matters": "Congress must act to avoid a shutdown."
+      "why_it_matters": "A lapse could disrupt federal services."
     }
   ]
 }
