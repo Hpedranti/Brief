@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updated_at": "2026-12-06T08:35:34Z",
+  "updated_at": "2026-12-06T21:07:33Z",
   "drops": [
     {
       "id": "2026-12-04T01",
@@ -31,6 +31,12 @@
       "at": "2026-12-06T08:35:34Z",
       "model": "claude-sonnet-5-5",
       "count": 29
+    },
+    {
+      "id": "2026-12-06T21",
+      "at": "2026-12-06T21:07:33Z",
+      "model": "claude-sonnet-5-5",
+      "count": 35
     }
   ],
   "cards": [
@@ -6471,6 +6477,1103 @@
           "outlet": "Al Jazeera",
           "title": "David Benavidez stops Michal Cieslak to win WBC cruiserweight belt",
           "url": "https://www.aljazeera.com/sports/2026/12/6/david-benavidez-stops-michal-cieslak-to-win-wbc-cruiserweight-belt?traffic_source=rss"
+        }
+      ],
+      "has_article": true
+    },
+    {
+      "id": "2026-12-06T21-c01",
+      "drop": "2026-12-06T21",
+      "headline": "Eisenkot says he has formed an Israeli government to replace Netanyahu",
+      "summary": "Gadi Eisenkot announced Sunday he has formed a new government and will seek a Knesset confidence vote within days. If approved, it would end Benjamin Netanyahu's tenure. Reports describe ultra-Orthodox talks as unresolved just before the announcement.",
+      "why_it_matters": "A new Israeli prime minister would reshape US-Israel ties, the Iran war posture and Gaza policy, with Washington already skeptical of the transition.",
+      "region": "Middle East",
+      "topics": [
+        "middle-east",
+        "geopolitics"
+      ],
+      "entities": [
+        "Gadi Eisenkot",
+        "Benjamin Netanyahu",
+        "Knesset"
+      ],
+      "importance": 4,
+      "follows": "2026-12-06T08-c08",
+      "storyline_id": "sl-israel-election",
+      "published_at": "2026-12-06T19:28:45.000Z",
+      "sources": [
+        {
+          "outlet": "Axios",
+          "title": "Israel's Eisenkot says he's formed a government, vote expected this week",
+          "url": "https://www.axios.com/2026/12/06/israel-eisenkot-new-government-netanyahu"
+        },
+        {
+          "outlet": "Al Jazeera",
+          "title": "Eisenkot says Israel emergency government clinched, ousting Netanyahu",
+          "url": "https://www.aljazeera.com/news/2026/12/6/eisenkot-secures-agreement-to-form-government-in-israel?traffic_source=rss"
+        },
+        {
+          "outlet": "The Guardian",
+          "title": "Gadi Eisenkot faces uphill battle to reset Israel’s damaged relationship with US",
+          "url": "https://www.theguardian.com/world/2026/dec/06/gadi-eisenkot-uphill-battle-reset-israel-relationship-us"
+        }
+      ],
+      "has_article": true
+    },
+    {
+      "id": "2026-12-06T21-c02",
+      "drop": "2026-12-06T21",
+      "headline": "Schumer will not seek reelection in 2028",
+      "summary": "Senate Democratic leader Chuck Schumer, 76, said he will retire when his term ends in 2028, days after being re-elected leader over Sen. Chris Van Hollen. Schumer said the leadership challenge did not influence his decision; Van Hollen called it the right one.",
+      "why_it_matters": "It sets up the next generation of Democratic leadership and opens a major New York Senate seat, with Rep. Alexandria Ocasio-Cortez widely discussed as a possible candidate.",
+      "region": "US",
+      "topics": [
+        "us-politics",
+        "elections"
+      ],
+      "entities": [
+        "Chuck Schumer",
+        "Chris Van Hollen",
+        "Alexandria Ocasio-Cortez"
+      ],
+      "importance": 4,
+      "follows": null,
+      "storyline_id": "sl-midterms-2026",
+      "published_at": "2026-12-06T11:18:08.000Z",
+      "sources": [
+        {
+          "outlet": "Fox News",
+          "title": "Chuck Schumer to retire in 2028 after nearly 50 years in Congress",
+          "url": "https://www.foxnews.com/politics/chuck-schumer-retire-2028-nearly-50-years-congress"
+        },
+        {
+          "outlet": "Axios",
+          "title": "Chuck Schumer won't seek reelection in 2028",
+          "url": "https://www.axios.com/2026/12/06/chuck-schumer-retire-2028"
+        },
+        {
+          "outlet": "The Hill",
+          "title": "Schumer says leadership challenge did not influence retirement decision",
+          "url": "https://thehill.com/homenews/senate/6262091-schumer-senate-leader-retirement/"
+        }
+      ],
+      "has_article": true
+    },
+    {
+      "id": "2026-12-06T21-c03",
+      "drop": "2026-12-06T21",
+      "headline": "Blanche says DOJ has no evidence Nvidia or Huang broke the law",
+      "summary": "Attorney General Todd Blanche said on Sunday shows the Justice Department has no evidence Nvidia or CEO Jensen Huang broke export law, though an investigation continues. He blamed middlemen for chip smuggling. Lawmakers have called for a criminal referral of Huang.",
+      "why_it_matters": "The DOJ position affects whether the chip-smuggling scandal becomes a prosecution, and shapes how tightly the US controls advanced AI chip exports to China.",
+      "region": "US",
+      "topics": [
+        "crime-justice",
+        "chips",
+        "policy-regulation"
+      ],
+      "entities": [
+        "Todd Blanche",
+        "Nvidia",
+        "Jensen Huang"
+      ],
+      "importance": 3,
+      "follows": "2026-12-05T21-c05",
+      "storyline_id": "sl-nvidia-huang",
+      "published_at": "2026-12-06T16:52:16.000Z",
+      "sources": [
+        {
+          "outlet": "CNBC",
+          "title": "No evidence Huang, Nvidia committed a crime but investigation continues, Attorney General Todd Blanche says",
+          "url": "https://www.cnbc.com/2026/12/06/no-evidence-huang-nvidia-committed-crime-but-probe-continues-blanche.html"
+        },
+        {
+          "outlet": "The Hill",
+          "title": "Blanche blames second- or third-party companies for chip smuggling",
+          "url": "https://thehill.com/homenews/administration/6262051-ag-blames-middlemen-ai-chips/"
+        },
+        {
+          "outlet": "Washington Examiner",
+          "title": "Blanche says no evidence ‘good corporate citizen’ Nvidia or Huang broke the law",
+          "url": "https://www.washingtonexaminer.com/news/justice/4824485/todd-blanche-nvidia-jensen-huang-crime/"
+        }
+      ],
+      "has_article": true
+    },
+    {
+      "id": "2026-12-06T21-c04",
+      "drop": "2026-12-06T21",
+      "headline": "Sen. Kennedy threatens to strip Lutnick of export control authority",
+      "summary": "Republican Sen. John Kennedy, a Senate Banking member, said Sunday Congress could take export-control authority from Commerce Secretary Howard Lutnick as lawmakers examine how advanced Nvidia chips reached China. Lutnick is due to testify Dec. 17.",
+      "why_it_matters": "Bipartisan pressure on who controls chip export rules could change how the US limits China's access to advanced AI hardware.",
+      "region": "US",
+      "topics": [
+        "chips",
+        "policy-regulation",
+        "us-politics"
+      ],
+      "entities": [
+        "John Kennedy",
+        "Howard Lutnick",
+        "Nvidia"
+      ],
+      "importance": 3,
+      "follows": "2026-12-04T21-c08",
+      "storyline_id": "sl-nvidia-huang",
+      "published_at": "2026-12-06T19:21:49.000Z",
+      "sources": [
+        {
+          "outlet": "Washington Examiner",
+          "title": "Kennedy threatens to strip Lutnick of export controls over China chip scrutiny",
+          "url": "https://www.washingtonexaminer.com/news/senate/4824493/kennedy-lutnick-export-controls-nvidia-china-chips/"
+        }
+      ],
+      "has_article": false
+    },
+    {
+      "id": "2026-12-06T21-c05",
+      "drop": "2026-12-06T21",
+      "headline": "Houthi drone strikes skyscraper in Riyadh",
+      "summary": "A skyscraper in the Saudi capital was hit Sunday in an attack claimed by Iran-backed Houthis, the latest strike in what NPR calls a new front of the Iran war. Al Jazeera says it followed a coalition strike on Sanaa.",
+      "why_it_matters": "Attacks on Saudi cities widen the Iran war and raise risks for Gulf oil infrastructure and Americans living there.",
+      "region": "Middle East",
+      "topics": [
+        "war-conflict",
+        "middle-east"
+      ],
+      "entities": [
+        "Houthis",
+        "Saudi Arabia",
+        "Riyadh"
+      ],
+      "importance": 3,
+      "follows": null,
+      "storyline_id": "sl-us-iran-war",
+      "published_at": "2026-12-06T17:13:38.000Z",
+      "sources": [
+        {
+          "outlet": "NPR",
+          "title": "A skyscraper in Saudi Arabia's capital is hit in attack claimed by Iran-backed Houthis",
+          "url": "https://www.npr.org/2026/12/06/g-s1-157736/skyscraper-saudi-arabia-capital-iran-backed-houthis"
+        },
+        {
+          "outlet": "Al Jazeera",
+          "title": "Houthi drone strikes iconic Riyadh tower",
+          "url": "https://www.aljazeera.com/news/2026/12/6/houthi-drone-strikes-iconic-riyadh-tower?traffic_source=rss"
+        }
+      ],
+      "has_article": true
+    },
+    {
+      "id": "2026-12-06T21-c06",
+      "drop": "2026-12-06T21",
+      "headline": "Gulf mediators urge Democrats not to ease pressure on Iran",
+      "summary": "The Guardian reports Gulf mediators fear US Democrats' opposition to the Iran war could lead Tehran to think pressure is easing. The FT says lawmakers in the new Congress could force a withdrawal by blocking funds; Democrats have proposed war funding limits.",
+      "why_it_matters": "Congress's power over war funding may decide how long US forces stay in the Iran conflict and what leverage Washington has in talks.",
+      "region": "US",
+      "topics": [
+        "war-conflict",
+        "us-politics",
+        "geopolitics"
+      ],
+      "entities": [
+        "Iran",
+        "Democratic Party",
+        "Qatar"
+      ],
+      "importance": 3,
+      "follows": null,
+      "storyline_id": "sl-us-iran-war",
+      "published_at": "2026-12-06T11:12:24.000Z",
+      "sources": [
+        {
+          "outlet": "The Guardian",
+          "title": "Gulf mediators urge US Democrats not to let Iran think pressure is lifting",
+          "url": "https://www.theguardian.com/world/2026/dec/06/gulf-mediators-us-democrats-iran-pressure"
+        },
+        {
+          "outlet": "Financial Times",
+          "title": "Trump is running out of time in Iran as Democrats vow to defund his war",
+          "url": "https://www.ft.com/content/8fae43a8-84d9-4ec0-a460-ed6953e1e6c6?syn-25a6b1a6=1"
+        }
+      ],
+      "has_article": true
+    },
+    {
+      "id": "2026-12-06T21-c07",
+      "drop": "2026-12-06T21",
+      "headline": "Car bomb used in Pakistan mine attack; Barrick suspends operations",
+      "summary": "Officials say a vehicle packed with tonnes of explosives was used in the attack on the Reko Diq copper-gold site. Eight hostages died, including an Australian former soldier and two South Africans. Barrick has suspended operations.",
+      "why_it_matters": "The attack threatens a major Western-backed mining investment and highlights deteriorating security in Pakistan, with foreign nationals among the dead.",
+      "region": "Asia",
+      "topics": [
+        "asia",
+        "war-conflict"
+      ],
+      "entities": [
+        "Barrick",
+        "Pakistan",
+        "Reko Diq"
+      ],
+      "importance": 3,
+      "follows": "2026-12-06T08-c10",
+      "storyline_id": null,
+      "published_at": "2026-12-06T08:53:14.000Z",
+      "sources": [
+        {
+          "outlet": "Al Jazeera",
+          "title": "Massive car bomb used in Pakistani mining camp attack, officials say",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/6/massive-car-bomb-used-in-pakistani-mining-camp-attack-officials-say?traffic_source=rss"
+        },
+        {
+          "outlet": "NPR",
+          "title": "Canada's Barrick suspends Pakistan mining operations after militants kill 8",
+          "url": "https://www.npr.org/2026/12/06/g-s1-157719/canadas-barrick-suspends-pakistan-mining-operations-after-militants-kill-8"
+        },
+        {
+          "outlet": "The Guardian",
+          "title": "Former soldier named as Australian hostage killed by militants in Pakistan mine",
+          "url": "https://www.theguardian.com/australia-news/2026/dec/06/one-australian-hostage-killed-by-militants-in-pakistan-barrick-reko-diq-mine-attack"
+        }
+      ],
+      "has_article": true
+    },
+    {
+      "id": "2026-12-06T21-c08",
+      "drop": "2026-12-06T21",
+      "headline": "Gambia's Barrow wins third term in tight election",
+      "summary": "Results show President Adama Barrow narrowly beat his main rival, former vice-president Ousainu Darboe, to win a third term.",
+      "why_it_matters": "A close result in one of West Africa's smaller democracies tests its stability; the outcome may draw scrutiny over the vote's credibility.",
+      "region": "Africa",
+      "topics": [
+        "africa",
+        "elections"
+      ],
+      "entities": [
+        "Adama Barrow",
+        "Ousainu Darboe",
+        "Gambia"
+      ],
+      "importance": 2,
+      "follows": "2026-12-05T21-c34",
+      "storyline_id": null,
+      "published_at": "2026-12-06T18:53:33.000Z",
+      "sources": [
+        {
+          "outlet": "BBC",
+          "title": "Gambian president wins third term in tight election",
+          "url": "https://www.bbc.co.uk/news/articles/cxq6ejrddn1vo?at_medium=RSS&at_campaign=rss"
+        }
+      ],
+      "has_article": true
+    },
+    {
+      "id": "2026-12-06T21-c09",
+      "drop": "2026-12-06T21",
+      "headline": "Arkansas declares emergency after tornado; 5 million under watch",
+      "summary": "Gov. Sarah Huckabee Sanders declared a state of emergency after a tornado hit northwest Arkansas, destroying homes and businesses. A large tornado devastated Siloam Springs, and nearly 5 million people in the South are under a tornado watch.",
+      "why_it_matters": "A severe-weather outbreak in December threatens lives and property across the South, with power outages and recovery needs ahead.",
+      "region": "US",
+      "topics": [
+        "climate",
+        "policy-regulation"
+      ],
+      "entities": [
+        "Sarah Huckabee Sanders",
+        "Arkansas",
+        "Siloam Springs"
+      ],
+      "importance": 3,
+      "follows": null,
+      "storyline_id": null,
+      "published_at": "2026-12-06T16:42:22.000Z",
+      "sources": [
+        {
+          "outlet": "The Hill",
+          "title": "Huckabee Sanders declares state of emergency in Arkansas after tornado",
+          "url": "https://thehill.com/policy/energy-environment/6262295-sarah-huckabee-sanders-state-of-emergency-arkansas-tornado/"
+        },
+        {
+          "outlet": "The Guardian",
+          "title": "Nearly 5 million under tornado watch in US amid severe weather in south",
+          "url": "https://www.theguardian.com/us-news/2026/dec/06/tornado-arkansas-storms-south"
+        }
+      ],
+      "has_article": true
+    },
+    {
+      "id": "2026-12-06T21-c10",
+      "drop": "2026-12-06T21",
+      "headline": "Hassett blames weak November jobs on fewer immigrant and federal workers",
+      "summary": "White House economic adviser Kevin Hassett said the 6,000 job loss in November reflects fewer jobs held by undocumented immigrants and federal employees. A market strategist told Bloomberg weak data is unlikely to stop a Fed rate hike.",
+      "why_it_matters": "How the jobs miss is explained affects expectations for Fed rate decisions this week, which shape mortgage and borrowing costs.",
+      "region": "US",
+      "topics": [
+        "jobs-labor",
+        "economy",
+        "fed-rates"
+      ],
+      "entities": [
+        "Kevin Hassett",
+        "Federal Reserve",
+        "Bureau of Labor Statistics"
+      ],
+      "importance": 3,
+      "follows": "2026-12-04T21-c01",
+      "storyline_id": "sl-fed-warsh",
+      "published_at": "2026-12-06T14:23:08.000Z",
+      "sources": [
+        {
+          "outlet": "The Hill",
+          "title": "Hassett says low jobs numbers attributed to reductions in jobs of 'illegal immigrants,' federal employees",
+          "url": "https://thehill.com/business/6262199-kevin-hassett-employment-reduction-undocumented-immigrants/"
+        },
+        {
+          "outlet": "Bloomberg",
+          "title": "Weak Jobs Data Unlikely to Deter Fed Rate Hike",
+          "url": "https://www.bloomberg.com/news/videos/2026-12-06/weak-jobs-data-unlikely-to-deter-fed-rate-hike-video"
+        }
+      ],
+      "has_article": false
+    },
+    {
+      "id": "2026-12-06T21-c11",
+      "drop": "2026-12-06T21",
+      "headline": "Nasdaq and NYSE Arca begin 23-hour, five-day trading",
+      "summary": "The exchanges started 23/5 trading Sunday at 9 p.m. ET, adding overnight sessions as competition for liquidity grows. MarketWatch looked at what overnight trading already looks like for individual investors.",
+      "why_it_matters": "US stocks can now be traded nearly around the clock, widening access for retail and overseas investors and potentially adding overnight volatility.",
+      "region": "US",
+      "topics": [
+        "markets"
+      ],
+      "entities": [
+        "Nasdaq",
+        "NYSE Arca"
+      ],
+      "importance": 3,
+      "follows": "2026-12-05T01-c09",
+      "storyline_id": null,
+      "published_at": "2026-12-06T14:19:33.000Z",
+      "sources": [
+        {
+          "outlet": "CNBC",
+          "title": "U.S. stock exchanges begin 23/5 trading, moving ever closer to continuous equity market",
+          "url": "https://www.cnbc.com/2026/12/06/nasdaq-nyse-arca-23-5-trading.html"
+        },
+        {
+          "outlet": "MarketWatch",
+          "title": "Don’t sleep on the stock market today. Trading will go on for 23 hours.",
+          "url": "https://www.marketwatch.com/story/dont-sleep-on-the-stock-market-today-trading-will-go-on-for-23-hours-635fd7a9?mod=mw_rss_topstories"
+        }
+      ],
+      "has_article": true
+    },
+    {
+      "id": "2026-12-06T21-c12",
+      "drop": "2026-12-06T21",
+      "headline": "Violence is worsening Congo's Ebola outbreak, WHO chief says",
+      "summary": "WHO Director-General Tedros said armed conflict is derailing the Ebola response at the outbreak's epicentre. Two men transporting response supplies were killed in an armed attack in Congo.",
+      "why_it_matters": "Conflict that blocks health workers can let Ebola spread further, raising the risk of wider regional transmission.",
+      "region": "Africa",
+      "topics": [
+        "health",
+        "africa"
+      ],
+      "entities": [
+        "World Health Organization",
+        "Congo"
+      ],
+      "importance": 3,
+      "follows": null,
+      "storyline_id": null,
+      "published_at": "2026-12-06T14:08:35.000Z",
+      "sources": [
+        {
+          "outlet": "BBC",
+          "title": "Violence in DR Congo is worsening Ebola outbreak, warns WHO chief",
+          "url": "https://www.bbc.co.uk/news/articles/c69vw0vj8v13o?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "outlet": "STAT",
+          "title": "Ebola relief supply workers killed in Congo armed attack, WHO chief says",
+          "url": "https://www.statnews.com/2026/12/06/ebola-congo-relief-supply-workers-killed-armed-attack/?utm_campaign=rss"
+        }
+      ],
+      "has_article": true
+    },
+    {
+      "id": "2026-12-06T21-c13",
+      "drop": "2026-12-06T21",
+      "headline": "Commission says Man City leaders misled inquiry on finances",
+      "summary": "The Premier League published the commission's full ruling, which found Manchester City's chair sanctioned and approved a scheme to disguise owner funding as sponsorship revenue. The club was earlier found guilty of 114 breaches of financial rules.",
+      "why_it_matters": "The ruling could bring major sanctions for one of the world's richest clubs and tests financial rules across European soccer.",
+      "region": "Europe",
+      "topics": [
+        "culture-sports"
+      ],
+      "entities": [
+        "Manchester City",
+        "Premier League"
+      ],
+      "importance": 2,
+      "follows": null,
+      "storyline_id": null,
+      "published_at": "2026-12-06T16:43:23.000Z",
+      "sources": [
+        {
+          "outlet": "Financial Times",
+          "title": "Man City leaders rebuked in full misconduct ruling",
+          "url": "https://www.ft.com/content/a1a48746-3b9a-464f-bf2f-28797d861b00?syn-25a6b1a6=1"
+        },
+        {
+          "outlet": "Al Jazeera",
+          "title": "Commission says Manchester City officials misled inquiry into club finances",
+          "url": "https://www.aljazeera.com/sports/2026/12/6/commission-says-manchester-city-officials-misled-inquiry-into-club-finances?traffic_source=rss"
+        }
+      ],
+      "has_article": true
+    },
+    {
+      "id": "2026-12-06T21-c14",
+      "drop": "2026-12-06T21",
+      "headline": "UK PM Burnham to decide BBC funding within days, sources say",
+      "summary": "Government sources told the Guardian Andy Burnham will decide the BBC's funding within days, likely cutting the TV licence fee, offering discounts to poorer viewers and making streaming users pay. A minister said streamers are not comparable to a poll tax.",
+      "why_it_matters": "The decision will reshape one of the world's largest public broadcasters, a major source of news for many US readers.",
+      "region": "Europe",
+      "topics": [
+        "europe",
+        "policy-regulation"
+      ],
+      "entities": [
+        "Andy Burnham",
+        "BBC"
+      ],
+      "importance": 2,
+      "follows": null,
+      "storyline_id": null,
+      "published_at": "2026-12-06T18:10:24.000Z",
+      "sources": [
+        {
+          "outlet": "The Guardian",
+          "title": "Burnham to make decision on BBC funding within days, sources say",
+          "url": "https://www.theguardian.com/media/2026/dec/06/bbc-licence-fee-streamers-not-comparable-poll-tax-minister"
+        }
+      ],
+      "has_article": true
+    },
+    {
+      "id": "2026-12-06T21-c15",
+      "drop": "2026-12-06T21",
+      "headline": "Slovenians reject plan to cut taxes on the richest",
+      "summary": "Slovenian voters rejected a plan that would have let more affluent citizens pay less in tax and social contributions, a blow to Prime Minister Janez Jansa's key agenda.",
+      "why_it_matters": "The vote shows limits to tax-cut agendas in Europe and signals political weakness for a government leader.",
+      "region": "Europe",
+      "topics": [
+        "europe",
+        "elections",
+        "economy"
+      ],
+      "entities": [
+        "Janez Jansa",
+        "Slovenia"
+      ],
+      "importance": 2,
+      "follows": null,
+      "storyline_id": null,
+      "published_at": "2026-12-06T19:26:14.000Z",
+      "sources": [
+        {
+          "outlet": "Bloomberg",
+          "title": "Slovenians Vote Against Plan to Ease Tax Burden on Richest",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-06/slovenians-reject-plan-to-ease-tax-burden-on-richest-citizens"
+        }
+      ],
+      "has_article": false
+    },
+    {
+      "id": "2026-12-06T21-c16",
+      "drop": "2026-12-06T21",
+      "headline": "Australia's central bank expected to pause rate hikes",
+      "summary": "Bloomberg says the Reserve Bank of Australia is poised to pause the developed world's most aggressive tightening campaign, while staying alert to inflation and a weakening economy. Sydney auction clearance rates sit at a six-year low.",
+      "why_it_matters": "A pause by a leading hiker hints at where global rate cycles may head, though the Fed is still expected to hike Wednesday.",
+      "region": "Asia",
+      "topics": [
+        "economy",
+        "fed-rates"
+      ],
+      "entities": [
+        "Reserve Bank of Australia"
+      ],
+      "importance": 2,
+      "follows": null,
+      "storyline_id": null,
+      "published_at": "2026-12-06T14:00:59.000Z",
+      "sources": [
+        {
+          "outlet": "Bloomberg",
+          "title": "Australia Set to Pause World’s Most Aggressive Rate-Hiking Cycle",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-06/australia-set-to-pause-world-s-most-aggressive-rate-hiking-cycle"
+        },
+        {
+          "outlet": "The Guardian",
+          "title": "Sydney auction clearance rate remains at six-year low before Reserve Bank meeting",
+          "url": "https://www.theguardian.com/australia-news/2026/dec/07/sydney-auction-clearance-rate-remains-on-six-year-low-ahead-of-reserve-bank-meeting"
+        }
+      ],
+      "has_article": true
+    },
+    {
+      "id": "2026-12-06T21-c17",
+      "drop": "2026-12-06T21",
+      "headline": "Axios: NSA and AI labs weighed slowing models over encryption flaws",
+      "summary": "Axios reports the encryption warning stems from months of private talks between the Trump administration and frontier AI labs. A separate Axios piece argues repeated AI scare rumors fed a $200 billion crypto rout. Labs say the flaws are not an immediate threat.",
+      "why_it_matters": "The episode shows how AI findings can move markets and national security policy, and why crypto holders and banks face upgrade costs.",
+      "region": "US",
+      "topics": [
+        "ai",
+        "cybersecurity",
+        "policy-regulation"
+      ],
+      "entities": [
+        "NSA",
+        "OpenAI",
+        "Anthropic"
+      ],
+      "importance": 3,
+      "follows": null,
+      "storyline_id": "sl-anthropic-pacing",
+      "published_at": "2026-12-06T14:00:07.000Z",
+      "sources": [
+        {
+          "outlet": "Axios",
+          "title": "Exclusive: The NSA's secret scramble to slow down AI",
+          "url": "https://www.axios.com/2026/12/06/ai-encryption-nsa-slow-down-models"
+        },
+        {
+          "outlet": "Axios",
+          "title": "AI's growing \"cry wolf\" problem strikes again as encryption fears spark $200B crypto rout",
+          "url": "https://www.axios.com/2026/12/06/ai-encryption-scare-crypto-market-panic"
+        }
+      ],
+      "has_article": false
+    },
+    {
+      "id": "2026-12-06T21-c18",
+      "drop": "2026-12-06T21",
+      "headline": "UK business secretary warns against laws to slow AI",
+      "summary": "Business Secretary Jonathan Reynolds said blocking progress in AI would cost the UK access to new models. The comments follow a London march demanding AI regulation.",
+      "why_it_matters": "It shows a split between governments favoring AI access and those pressing for curbs, which shapes global rules US firms face.",
+      "region": "Europe",
+      "topics": [
+        "ai",
+        "policy-regulation"
+      ],
+      "entities": [
+        "Jonathan Reynolds",
+        "United Kingdom"
+      ],
+      "importance": 2,
+      "follows": null,
+      "storyline_id": null,
+      "published_at": "2026-12-06T14:43:37.000Z",
+      "sources": [
+        {
+          "outlet": "BBC",
+          "title": "Business secretary warns against laws to slow AI development",
+          "url": "https://www.bbc.co.uk/news/articles/cwm2j1j8j2g1o?at_medium=RSS&at_campaign=rss"
+        }
+      ],
+      "has_article": true
+    },
+    {
+      "id": "2026-12-06T21-c19",
+      "drop": "2026-12-06T21",
+      "headline": "Iran lets women get motorcycle licences if they wear hijab",
+      "summary": "Tehran launched a programme under which women can receive motorcycle licences, with police conditions including hijab. Female officers and instructors will train and test applicants.",
+      "why_it_matters": "It is a small change in Iran's rules on women amid the war, with limits that show the state's continuing restrictions.",
+      "region": "Middle East",
+      "topics": [
+        "middle-east",
+        "culture-sports"
+      ],
+      "entities": [
+        "Iran"
+      ],
+      "importance": 1,
+      "follows": null,
+      "storyline_id": null,
+      "published_at": "2026-12-06T16:45:42.000Z",
+      "sources": [
+        {
+          "outlet": "BBC",
+          "title": "Iran says women can ride motorcycles - but only if they wear a hijab",
+          "url": "https://www.bbc.co.uk/news/articles/cm9d74128nzpo?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "outlet": "Al Jazeera",
+          "title": "Iran grants women motorcycle licences, requires hijab",
+          "url": "https://www.aljazeera.com/news/2026/12/6/iran-grants-women-motorcycle-licences-requires-hijab?traffic_source=rss"
+        }
+      ],
+      "has_article": true
+    },
+    {
+      "id": "2026-12-06T21-c20",
+      "drop": "2026-12-06T21",
+      "headline": "Admiral Paparo says China's space weapon test showed its hand",
+      "summary": "Adm. Samuel Paparo said he was surprised by China's brazenness in its first use of a space-based weapon for air and missile defense, which he said took the veil off on-orbit weapons.",
+      "why_it_matters": "Space-based weapons add pressure on US missile defense plans, including Golden Dome, and on arms control.",
+      "region": "Asia",
+      "topics": [
+        "defense",
+        "china",
+        "space"
+      ],
+      "entities": [
+        "Samuel Paparo",
+        "China"
+      ],
+      "importance": 3,
+      "follows": "2026-12-05T01-c44",
+      "storyline_id": null,
+      "published_at": "2026-12-06T18:58:25.000Z",
+      "sources": [
+        {
+          "outlet": "Fox News",
+          "title": "Top US military official surprised at China's 'brazenness' in testing space-based weapons",
+          "url": "https://www.foxnews.com/politics/top-us-military-official-surprised-chinas-brazen-testing-space-based-weapons"
+        }
+      ],
+      "has_article": false
+    },
+    {
+      "id": "2026-12-06T21-c21",
+      "drop": "2026-12-06T21",
+      "headline": "White House warns Venezuela's Machado not to disturb oil deals",
+      "summary": "Axios reports the White House issued a blunt warning to opposition leader Maria Corina Machado after an adviser told Reuters she might change petroleum contracts if she wins office. US officials told Axios the deals negotiated by Washington should stand.",
+      "why_it_matters": "US energy interests and Venezuelan politics are now tied together, shaping oil supply and US backing for the opposition.",
+      "region": "Americas",
+      "topics": [
+        "latin-america",
+        "energy",
+        "geopolitics"
+      ],
+      "entities": [
+        "Maria Corina Machado",
+        "White House",
+        "Venezuela"
+      ],
+      "importance": 2,
+      "follows": null,
+      "storyline_id": null,
+      "published_at": "2026-12-06T14:42:11.000Z",
+      "sources": [
+        {
+          "outlet": "Axios",
+          "title": "Scoop: White House warns Venezuela's Machado not to interfere with oil deals",
+          "url": "https://www.axios.com/2026/12/06/white-house-venezuela-machado-oil"
+        }
+      ],
+      "has_article": false
+    },
+    {
+      "id": "2026-12-06T21-c22",
+      "drop": "2026-12-06T21",
+      "headline": "Ernst and Crow question Trump's defense spending request",
+      "summary": "Republican Sen. Joni Ernst and Democratic Rep. Jason Crow, both veterans, expressed concern about the administration's defense spending request. Ernst said the president has not made the case to the public, and that spending should go to the right priorities.",
+      "why_it_matters": "Bipartisan doubts about a very large defense request could shape year-end budget talks and military priorities.",
+      "region": "US",
+      "topics": [
+        "defense",
+        "policy-regulation",
+        "us-politics"
+      ],
+      "entities": [
+        "Joni Ernst",
+        "Jason Crow"
+      ],
+      "importance": 2,
+      "follows": "2026-12-05T21-c15",
+      "storyline_id": null,
+      "published_at": "2026-12-06T18:20:36.000Z",
+      "sources": [
+        {
+          "outlet": "The Hill",
+          "title": "Pair of bipartisan veteran lawmakers expresses concern over Trump defense spending ask",
+          "url": "https://thehill.com/policy/defense/6262124-ernst-crow-defense-spending/"
+        }
+      ],
+      "has_article": false
+    },
+    {
+      "id": "2026-12-06T21-c23",
+      "drop": "2026-12-06T21",
+      "headline": "Hedge funds buy long-dated options on wider AI turmoil",
+      "summary": "Bloomberg reports volatility has eased since the November upset, but some investors are positioning for a bumpier 2027. MarketWatch says stocks face fresh AI doubts and the Fed's decision this week.",
+      "why_it_matters": "Investor hedging suggests worries over AI valuations persist, which matters for retirement accounts holding big tech stocks.",
+      "region": "US",
+      "topics": [
+        "markets",
+        "ai"
+      ],
+      "entities": [
+        "Federal Reserve"
+      ],
+      "importance": 2,
+      "follows": null,
+      "storyline_id": "sl-ai-debt-selloff",
+      "published_at": "2026-12-06T14:00:00.000Z",
+      "sources": [
+        {
+          "outlet": "Bloomberg",
+          "title": "Hedge Funds Build Longer-Term Option Bets on Wider AI Turmoil",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-06/hedge-funds-build-longer-term-option-bets-on-wider-ai-turmoil"
+        },
+        {
+          "outlet": "MarketWatch",
+          "title": "Stocks face two big headaches: fresh AI doubts and the Fed’s next decision on interest rates",
+          "url": "https://www.marketwatch.com/story/stocks-face-two-big-headaches-fresh-ai-doubts-and-the-feds-next-decision-on-interest-rates-2a3b6a5c?mod=mw_rss_topstories"
+        }
+      ],
+      "has_article": false
+    },
+    {
+      "id": "2026-12-06T21-c24",
+      "drop": "2026-12-06T21",
+      "headline": "Emerging-market investors are less fearful of a stronger dollar",
+      "summary": "Bloomberg says a rising dollar and expected further Fed hikes would normally send investors out of emerging markets, but this time they are staying put.",
+      "why_it_matters": "Resilient emerging-market flows reduce one risk of global financial stress as the Fed prepares another hike.",
+      "region": "Global",
+      "topics": [
+        "markets",
+        "economy"
+      ],
+      "entities": [
+        "Federal Reserve"
+      ],
+      "importance": 2,
+      "follows": null,
+      "storyline_id": null,
+      "published_at": "2026-12-06T13:30:00.000Z",
+      "sources": [
+        {
+          "outlet": "Bloomberg",
+          "title": "Emerging-Market Investors Are Getting Less Afraid of the Dollar",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-06/emerging-market-investors-are-getting-less-afraid-of-the-dollar"
+        }
+      ],
+      "has_article": false
+    },
+    {
+      "id": "2026-12-06T21-c25",
+      "drop": "2026-12-06T21",
+      "headline": "US proposes first definition of ultraprocessed foods",
+      "summary": "The US proposed its first definition of ultraprocessed foods. MarketWatch reports it would place most whole-grain breads in the same category as soda, and says the policy falls short of helping consumers.",
+      "why_it_matters": "A federal definition could shape food labels, school meals and future regulation of what Americans buy.",
+      "region": "US",
+      "topics": [
+        "health",
+        "policy-regulation"
+      ],
+      "entities": [],
+      "importance": 2,
+      "follows": null,
+      "storyline_id": null,
+      "published_at": "2026-12-06T18:39:00.000Z",
+      "sources": [
+        {
+          "outlet": "MarketWatch",
+          "title": "The U.S. proposed the first definition of ultraprocessed foods. And it puts most whole-grain breads in the same category as soda.",
+          "url": "https://www.marketwatch.com/story/the-u-s-proposed-a-definition-of-ultraprocessed-foods-and-it-puts-most-whole-grain-breads-in-the-same-category-as-soda-473873de?mod=mw_rss_topstories"
+        }
+      ],
+      "has_article": false
+    },
+    {
+      "id": "2026-12-06T21-c26",
+      "drop": "2026-12-06T21",
+      "headline": "Southern California beaches close after storm sewage spill",
+      "summary": "Several beaches in Los Angeles and Ventura are closed until Monday after millions of gallons of sewage and storm runoff were discharged, posing a health risk to swimmers and surfers.",
+      "why_it_matters": "Closures affect residents and visitors and show how heavy storms can overwhelm aging wastewater systems.",
+      "region": "US",
+      "topics": [
+        "health",
+        "climate"
+      ],
+      "entities": [
+        "Los Angeles",
+        "Ventura"
+      ],
+      "importance": 2,
+      "follows": null,
+      "storyline_id": null,
+      "published_at": "2026-12-06T20:00:04.000Z",
+      "sources": [
+        {
+          "outlet": "The Guardian",
+          "title": "Southern California beaches close after storm-related sewage spills into ocean",
+          "url": "https://www.theguardian.com/us-news/2026/dec/06/southern-california-beaches-close-sewage-storm-runoff"
+        }
+      ],
+      "has_article": false
+    },
+    {
+      "id": "2026-12-06T21-c27",
+      "drop": "2026-12-06T21",
+      "headline": "Fighting flares in Somalia as forces clash over Baidoa",
+      "summary": "One person was killed and 28 wounded in Somalia clashes between government-backed forces and fighters loyal to former state president Abdiaziz Laftagareen. Al Jazeera reports fighting in Baidoa left at least eight wounded.",
+      "why_it_matters": "Internal fighting in Somalia undermines the fight against al-Shabab and the stability of a US security partner.",
+      "region": "Africa",
+      "topics": [
+        "africa",
+        "war-conflict"
+      ],
+      "entities": [
+        "Somalia",
+        "Abdiaziz Laftagareen"
+      ],
+      "importance": 2,
+      "follows": null,
+      "storyline_id": null,
+      "published_at": "2026-12-06T14:35:05.000Z",
+      "sources": [
+        {
+          "outlet": "Al Jazeera",
+          "title": "One killed, 28 wounded in Somalia clashes",
+          "url": "https://www.aljazeera.com/news/2026/12/6/one-killed-28-wounded-in-somalia-clashes?traffic_source=rss"
+        },
+        {
+          "outlet": "Al Jazeera",
+          "title": "Fighting flares in battle for control of Somalia’s southern city of Baidoa",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/6/fighting-flares-in-battle-for-control-of-somalias-southern-city-of-baidoa?traffic_source=rss"
+        }
+      ],
+      "has_article": true
+    },
+    {
+      "id": "2026-12-06T21-c28",
+      "drop": "2026-12-06T21",
+      "headline": "Flash floods hit Indonesia's Aceh a year after Sumatra disaster",
+      "summary": "Flash floods and landslides have struck Indonesia's Aceh province again, a year after devastating floods swept Sumatra. Villages were hit.",
+      "why_it_matters": "Repeat flooding in Southeast Asia shows climate-linked weather risk for vulnerable communities, amid a strong El Niño.",
+      "region": "Asia",
+      "topics": [
+        "climate",
+        "asia"
+      ],
+      "entities": [
+        "Aceh",
+        "Indonesia"
+      ],
+      "importance": 2,
+      "follows": null,
+      "storyline_id": null,
+      "published_at": "2026-12-06T18:48:24.000Z",
+      "sources": [
+        {
+          "outlet": "Al Jazeera",
+          "title": "Flash floods tear through villages in Indonesia’s Aceh",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/6/flash-floods-tear-through-villages-in-indonesias-aceh?traffic_source=rss"
+        }
+      ],
+      "has_article": false
+    },
+    {
+      "id": "2026-12-06T21-c29",
+      "drop": "2026-12-06T21",
+      "headline": "Tidal to remove 29 million AI-generated songs and ban new ones",
+      "summary": "Wired reports Tidal will scrub 29 million AI-generated songs from its platform and ban future uploads, aiming to appease artists and listeners. YouTube is also demonetizing AI music.",
+      "why_it_matters": "Streaming services are splitting over AI music, affecting what listeners hear and how artists are paid.",
+      "region": "Global",
+      "topics": [
+        "ai",
+        "culture-sports",
+        "big-tech"
+      ],
+      "entities": [
+        "Tidal",
+        "YouTube"
+      ],
+      "importance": 2,
+      "follows": null,
+      "storyline_id": null,
+      "published_at": "2026-12-06T12:00:00.000Z",
+      "sources": [
+        {
+          "outlet": "Wired",
+          "title": "Tidal Is Building a Safe Haven From AI Music Slop",
+          "url": "https://www.wired.com/story/tidal-is-building-a-safe-haven-from-ai-music-slop/"
+        },
+        {
+          "outlet": "The Verge",
+          "title": "YouTube is demonetizing AI music",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1051064/youtube-demonetizing-ai-music"
+        }
+      ],
+      "has_article": true
+    },
+    {
+      "id": "2026-12-06T21-c30",
+      "drop": "2026-12-06T21",
+      "headline": "Apple may build an App Store for AI agents",
+      "summary": "Bloomberg's Mark Gurman reports, via The Verge, that Apple could create an App Store for AI agents as it works to turn Siri into a fully agentic chatbot connected to third-party services.",
+      "why_it_matters": "It would shape how iPhone users access AI services and how developers earn money from them.",
+      "region": "US",
+      "topics": [
+        "big-tech",
+        "ai"
+      ],
+      "entities": [
+        "Apple",
+        "Siri"
+      ],
+      "importance": 2,
+      "follows": null,
+      "storyline_id": null,
+      "published_at": "2026-12-06T19:11:59.000Z",
+      "sources": [
+        {
+          "outlet": "The Verge",
+          "title": "Apple could build an App Store for AI agents",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1051081/apple-ai-agent-app-store"
+        }
+      ],
+      "has_article": false
+    },
+    {
+      "id": "2026-12-06T21-c31",
+      "drop": "2026-12-06T21",
+      "headline": "StanChart suffers digital outage during security upgrade",
+      "summary": "Standard Chartered suspended internet and mobile banking in countries across Asia and Africa while upgrading security systems, the FT reports.",
+      "why_it_matters": "The outage is a small example of the costs banks face as they harden systems amid encryption and cyber worries.",
+      "region": "Global",
+      "topics": [
+        "cybersecurity",
+        "economy"
+      ],
+      "entities": [
+        "Standard Chartered"
+      ],
+      "importance": 2,
+      "follows": null,
+      "storyline_id": null,
+      "published_at": "2026-12-06T15:39:40.000Z",
+      "sources": [
+        {
+          "outlet": "Financial Times",
+          "title": "StanChart suffers digital outage while upgrading security systems",
+          "url": "https://www.ft.com/content/2b2fa36c-8213-40f1-bda6-bd3b86f4af33?syn-25a6b1a6=1"
+        }
+      ],
+      "has_article": false
+    },
+    {
+      "id": "2026-12-06T21-c32",
+      "drop": "2026-12-06T21",
+      "headline": "Vance plans 2028 identity built on working-class themes",
+      "summary": "People close to Vice President Vance told Axios he aims to define himself by leaning into his working-class roots, faith and economic frustrations, while avoiding stressing policy differences with Trump.",
+      "why_it_matters": "Early positioning for 2028 shows where the Republican Party may head after its midterm losses.",
+      "region": "US",
+      "topics": [
+        "us-politics",
+        "elections"
+      ],
+      "entities": [
+        "JD Vance",
+        "Donald Trump"
+      ],
+      "importance": 2,
+      "follows": null,
+      "storyline_id": null,
+      "published_at": "2026-12-06T14:02:17.000Z",
+      "sources": [
+        {
+          "outlet": "Axios",
+          "title": "How Vance will play his cards in the run-up to 2028",
+          "url": "https://www.axios.com/2026/12/06/vance-strategy-2028-trump"
+        }
+      ],
+      "has_article": false
+    },
+    {
+      "id": "2026-12-06T21-c33",
+      "drop": "2026-12-06T21",
+      "headline": "China's regulator pushes return of 19.6 billion yuan in firm funds",
+      "summary": "China's securities regulator said it pushed major shareholders of 37 listed companies to return more than 19.6 billion yuan, about $2.9 billion, in improperly used corporate funds this year.",
+      "why_it_matters": "Tighter governance enforcement affects the reliability of Chinese companies that US investors hold.",
+      "region": "Asia",
+      "topics": [
+        "china",
+        "markets",
+        "policy-regulation"
+      ],
+      "entities": [
+        "China Securities Regulatory Commission"
+      ],
+      "importance": 1,
+      "follows": null,
+      "storyline_id": null,
+      "published_at": "2026-12-06T10:47:17.000Z",
+      "sources": [
+        {
+          "outlet": "Bloomberg",
+          "title": "China Regulator Pushes Return of 19.6 Billion Yuan in Firm Funds",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-06/china-regulator-pushes-return-of-19-6-billion-yuan-in-firm-funds"
+        }
+      ],
+      "has_article": false
+    },
+    {
+      "id": "2026-12-06T21-c34",
+      "drop": "2026-12-06T21",
+      "headline": "Boebert says she will not run for office again",
+      "summary": "Outgoing Rep. Lauren Boebert said she has no intention to run for political office again, while promising to stay loud and keep fighting for Americans.",
+      "why_it_matters": "A prominent House Republican leaving politics adds to turnover as the new Democratic-led Congress begins.",
+      "region": "US",
+      "topics": [
+        "us-politics"
+      ],
+      "entities": [
+        "Lauren Boebert"
+      ],
+      "importance": 1,
+      "follows": null,
+      "storyline_id": null,
+      "published_at": "2026-12-06T09:00:01.000Z",
+      "sources": [
+        {
+          "outlet": "Fox News",
+          "title": "Lauren Boebert announces retirement from politics as she recaps her time, promises to ‘stay loud’",
+          "url": "https://www.foxnews.com/politics/honor-lauren-boebert-announces-retirement-politics-recaps-time-promises-stay-loud"
+        }
+      ],
+      "has_article": true
+    },
+    {
+      "id": "2026-12-06T21-c35",
+      "drop": "2026-12-06T21",
+      "headline": "UK prosecution of Myanmar's ousted ambassador draws criticism",
+      "summary": "The Guardian reports the UK's prosecution of Myanmar's ousted ambassador, who refused to leave his London residence after backing Aung San Suu Kyi, is said to undermine sanctions and a recent ICJ genocide ruling. Ed Miliband is urged to drop the case.",
+      "why_it_matters": "It tests how Western governments reconcile diplomatic rules with accountability for Myanmar's military after the ICJ ruling.",
+      "region": "Asia",
+      "topics": [
+        "asia",
+        "geopolitics",
+        "courts"
+      ],
+      "entities": [
+        "Kyaw Zwar Minn",
+        "Myanmar",
+        "Ed Miliband"
+      ],
+      "importance": 1,
+      "follows": null,
+      "storyline_id": null,
+      "published_at": "2026-12-06T07:00:49.000Z",
+      "sources": [
+        {
+          "outlet": "The Guardian",
+          "title": "UK prosecution of ousted Myanmar ambassador ‘undermines’ ICJ genocide ruling",
+          "url": "https://www.theguardian.com/world/2026/dec/06/uk-prosecution-ousted-myanmar-ambassador-kyaw-zwar-minn-icj-genocide-ruling"
         }
       ],
       "has_article": true

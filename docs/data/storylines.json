@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-06T08:35:34Z",
+  "updated_at": "2026-12-06T21:07:33Z",
   "storylines": [
     {
       "id": "sl-france-unrest",
@@ -180,11 +180,16 @@
     {
       "id": "sl-ai-debt-selloff",
       "title": "AI debt worries and market selloff",
-      "summary": "AI stocks fell again Dec. 4 after the WSJ reported OpenAI is behind Q4 revenue targets; its annualized revenue is stuck near $50 billion. Nvidia fell on a delayed filing and Oracle heads for its worst year since 2001. Bloomberg says Big Tech bond borrowing may slow.",
+      "summary": "AI stocks fell again Dec. 4 after the WSJ reported OpenAI is behind Q4 revenue targets; its annualized revenue is stuck near $50 billion. Nvidia fell on a delayed filing and Oracle heads for its worst year since 2001. Hedge funds are buying long-dated hedges.",
       "status": "active",
       "first_seen": "2026-10-16",
-      "last_updated": "2026-12-05",
+      "last_updated": "2026-12-06",
       "events": [
+        {
+          "date": "2026-12-06",
+          "text": "Bloomberg reports hedge funds are building longer-term option bets on wider AI turmoil, gearing up for a bumpier 2027 even as volatility eases.",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-06/hedge-funds-build-longer-term-option-bets-on-wider-ai-turmoil"
+        },
         {
           "date": "2026-12-05",
           "text": "Bloomberg reports Big Tech may ease off the biggest corporate bond market after a rush of AI-related borrowing, offering relief to US bond investors.",
@@ -274,22 +279,22 @@
           "date": "2026-11-09",
           "text": "Goldman CEO Solomon says AI financing remains strong despite market jitters; CoreWeave and Nebius have lost about half their value in a month.",
           "url": "https://www.cnbc.com/2026/11/09/goldman-ceo-ai-financing-market.html"
-        },
-        {
-          "date": "2026-11-08",
-          "text": "Alphabet has discussed its first Hong Kong and Singapore dollar bonds, Bloomberg reports, a test of Asian appetite after the AI selloff.",
-          "url": "https://www.bloomberg.com/news/articles/2026-11-09/alphabet-mulls-asia-bond-sale-as-ai-fears-fuel-global-volatility"
         }
       ]
     },
     {
       "id": "sl-fed-warsh",
       "title": "Fed under Warsh weighs further hikes",
-      "summary": "November payrolls fell 6,000 versus expectations of gains, though unemployment slipped to 4.0%. Treasuries rallied as traders trimmed hike bets, but Kalshi still prices a 25bp hike Dec. 9 at 97%.",
+      "summary": "November payrolls fell 6,000 versus expectations of gains, though unemployment slipped to 4.0%. Hassett blames fewer immigrant and federal jobs. Kalshi still prices a 25bp hike at the Dec. 9 meeting at 97%.",
       "status": "active",
       "first_seen": "2026-10-16",
-      "last_updated": "2026-12-04",
+      "last_updated": "2026-12-06",
       "events": [
+        {
+          "date": "2026-12-06",
+          "text": "Hassett attributes the November job loss to fewer jobs held by undocumented immigrants and federal employees; a strategist expects the Fed to hike anyway, The Hill and Bloomberg report.",
+          "url": "https://thehill.com/business/6262199-kevin-hassett-employment-reduction-undocumented-immigrants/"
+        },
         {
           "date": "2026-12-04",
           "text": "Treasuries rally as traders pare Fed hike bets after the surprise 6,000 payroll drop, Bloomberg reports.",
@@ -379,22 +384,22 @@
           "date": "2026-10-21",
           "text": "Axios: traders bet oil prices stay elevated longer, threatening to prolong inflation pressure.",
           "url": "https://www.axios.com/2026/10/21/oil-prices-inflation-central-banking"
-        },
-        {
-          "date": "2026-10-20",
-          "text": "CNBC reports housing data worsened in September as the Fed weighs more rate hikes; Axios says homebuilder sentiment is at a 14-year low.",
-          "url": "https://www.cnbc.com/2026/10/20/housing-mortgage-rates-real-estate-federal-reserve.html"
         }
       ]
     },
     {
       "id": "sl-midterms-2026",
       "title": "2026 midterm elections",
-      "summary": "Democrats won the House, Senate and most governorships; a Minnesota recount made Jake Johnson the 260th House Democrat. Jeffries is building his leadership team and Katie Hobbs will chair the DGA. Democrats lack a clear party leader, per a poll. Louisiana runoff is Dec. 12.",
+      "summary": "Democrats won the House, Senate and most governorships; Jake Johnson became the 260th House Democrat. Schumer, just re-elected leader, will retire in 2028. Jeffries is building his team and Katie Hobbs will chair the DGA. Louisiana runoff is Dec. 12.",
       "status": "active",
       "first_seen": "2026-10-16",
       "last_updated": "2026-12-06",
       "events": [
+        {
+          "date": "2026-12-06",
+          "text": "Chuck Schumer says he will not seek reelection in 2028, days after winning re-election as Democratic leader, Axios and The Hill report.",
+          "url": "https://www.axios.com/2026/12/06/chuck-schumer-retire-2028"
+        },
         {
           "date": "2026-12-06",
           "text": "Democratic governors choose Arizona's Katie Hobbs to chair the DGA, with Maura Healey as vice chair, The Hill reports.",
@@ -489,22 +494,27 @@
           "date": "2026-11-10",
           "text": "Massie says there is a 'high probability' Hegseth won't last the year; Trump says Hegseth should be praised, not impeached.",
           "url": "https://thehill.com/policy/defense/6209701-massie-impeaches-hegseth/"
-        },
-        {
-          "date": "2026-11-09",
-          "text": "Speaker Mike Johnson declines to commit to serving in the next Congress, the Washington Examiner reports.",
-          "url": "https://www.washingtonexaminer.com/news/house/4798162/mike-johnson-120th-congress-blue-wave/"
         }
       ]
     },
     {
       "id": "sl-us-iran-war",
       "title": "US-Iran war and oil prices",
-      "summary": "A US F-16 went down near Hormuz; officials are probing whether friendly fire was responsible. Iran's Guards say five tankers caught fire in Hormuz. CIA chief says Iran will lose all oil revenue by year-end. Guterres says Iran could reopen Hormuz if the US accepts its enrichment rights.",
+      "summary": "A US F-16 went down near Hormuz; officials probe whether friendly fire was responsible. Houthis hit a Riyadh skyscraper. Gulf mediators urge Democrats not to ease pressure. CIA chief says Iran will lose all oil revenue by year-end.",
       "status": "active",
       "first_seen": "2026-10-16",
       "last_updated": "2026-12-06",
       "events": [
+        {
+          "date": "2026-12-06",
+          "text": "A Houthi drone hits a skyscraper in Riyadh in an attack claimed by the Iran-backed group, NPR and Al Jazeera report.",
+          "url": "https://www.npr.org/2026/12/06/g-s1-157736/skyscraper-saudi-arabia-capital-iran-backed-houthis"
+        },
+        {
+          "date": "2026-12-06",
+          "text": "Gulf mediators urge US Democrats not to let Iran think pressure is lifting, the Guardian reports; the FT says Democrats could force withdrawal by blocking funds.",
+          "url": "https://www.theguardian.com/world/2026/dec/06/gulf-mediators-us-democrats-iran-pressure"
+        },
         {
           "date": "2026-12-06",
           "text": "US military investigates whether friendly fire downed the F-16 near Hormuz, a source tells The Hill; the Pentagon did not disclose the cause.",
@@ -594,16 +604,6 @@
           "date": "2026-11-30",
           "text": "A US warplane destroys an Iranian sea drone in the Strait of Hormuz amid mine-clearing efforts; Iran signals it will try to break the US blockade.",
           "url": "https://www.defensenews.com/news/2026/11/30/us-blows-up-iranian-drone-in-struggle-against-magnetic-mines/"
-        },
-        {
-          "date": "2026-11-10",
-          "text": "Oil falls below $90 as Trump pulls back from threat to strike Iran; Rubio says there is no need for major combat operations.",
-          "url": "https://www.ft.com/content/07bdb58c-4557-4def-b8cb-db9be304fd72?syn-25a6b1a6=1"
-        },
-        {
-          "date": "2026-11-10",
-          "text": "Reuters/Ipsos poll finds 71% of Americans want Congress to pass legislation ending the conflict with Iran.",
-          "url": "https://www.defensenews.com/global/mideast-africa/2026/11/10/most-americans-want-new-democratic-congress-to-end-trumps-iran-war-poll-finds/"
         }
       ]
     },
@@ -660,11 +660,16 @@
     {
       "id": "sl-israel-election",
       "title": "Israel election deadlock",
-      "summary": "Herzog tasked Gadi Eisenkot with forming a government. He sealed deals with Bennett and Lapid; ultra-Orthodox leaders are now weighing his proposal amid talks on military service exemptions as the Dec. 6 deadline arrives.",
+      "summary": "Gadi Eisenkot announced Dec. 6 he has formed a government to replace Netanyahu and will seek a Knesset confidence vote within days. Ultra-Orthodox talks had been unresolved hours earlier.",
       "status": "active",
       "first_seen": "2026-11-01",
       "last_updated": "2026-12-06",
       "events": [
+        {
+          "date": "2026-12-06",
+          "text": "Eisenkot announces he has formed a new government and will seek a Knesset confidence vote within days, Axios and Al Jazeera report.",
+          "url": "https://www.axios.com/2026/12/06/israel-eisenkot-new-government-netanyahu"
+        },
         {
           "date": "2026-12-06",
           "text": "Ultra-Orthodox leaders discuss Eisenkot's coalition proposal as talks on military service exemptions continue and the deadline looms, Al Jazeera reports.",
@@ -754,22 +759,22 @@
           "date": "2026-11-01",
           "text": "Israel's election body says the deadlocked result will stand even if foreign-interference claims are proven, as Netanyahu alleges the election was 'stolen'.",
           "url": "https://www.aljazeera.com/news/2026/11/2/israeli-officials-say-results-stand-as-netanyahu-claims-election-stolen?traffic_source=rss"
-        },
-        {
-          "date": "2026-11-01",
-          "text": "Arab coalition leader Yousef Jabareen says he is ready to join the opposition bloc to oust Netanyahu after record seat gains, the Guardian reports.",
-          "url": "https://www.aljazeera.com/news/2026/11/2/israeli-officials-say-results-stand-as-netanyahu-claims-election-stolen?traffic_source=rss"
         }
       ]
     },
     {
       "id": "sl-nvidia-huang",
       "title": "Nvidia CEO Huang spy scandal",
-      "summary": "Nvidia delayed its quarterly filing, citing material weaknesses in controls. Transcripts show Huang said 'I do not recall' about 138 times. He will testify to the House Intelligence Committee next week. Trump defends Huang; Lutnick testifies Dec. 17.",
+      "summary": "Attorney General Blanche says DOJ has no evidence Nvidia or Huang broke the law, though an investigation continues. Nvidia delayed its filing citing control weaknesses. Huang testifies to House Intelligence next week; Lutnick testifies Dec. 17 and Sen. Kennedy floats curbing his authority.",
       "status": "active",
       "first_seen": "2026-11-08",
-      "last_updated": "2026-12-05",
+      "last_updated": "2026-12-06",
       "events": [
+        {
+          "date": "2026-12-06",
+          "text": "Blanche says DOJ has no evidence Nvidia or Huang broke export law but the probe continues; Sen. Kennedy threatens to strip Lutnick of export-control authority.",
+          "url": "https://www.cnbc.com/2026/12/06/no-evidence-huang-nvidia-committed-crime-but-probe-continues-blanche.html"
+        },
         {
           "date": "2026-12-05",
           "text": "Huang is set to testify before the House Intelligence Committee next week, Chair Rick Crawford says, The Hill reports.",
@@ -859,22 +864,22 @@
           "date": "2026-12-01",
           "text": "Nvidia says its new chief compliance officer will report directly to Huang as the company strengthens export-control oversight, CNBC reports.",
           "url": "https://www.cnbc.com/2026/12/01/nvidia-jensen-huang-new-compliance-chief.html"
-        },
-        {
-          "date": "2026-11-30",
-          "text": "Huang and Nvidia's general counsel are due for House interviews this week; Nvidia adds chip-tracking requirements and a compliance chief.",
-          "url": "https://www.cnbc.com/2026/11/30/jensen-huang-congress-hearings-nvidia-china.html"
         }
       ]
     },
     {
       "id": "sl-anthropic-pacing",
       "title": "Anthropic delays model, urges AI limits",
-      "summary": "OpenAI and Anthropic said Dec. 5 the cryptography weaknesses they found are not an immediate threat and they are speeding safeguards. Bitcoin fell below $41,000 on encryption fears. Bankers complain about upgrade costs. Anthropic delayed its next model's pretraining to at least January.",
+      "summary": "OpenAI and Anthropic say the cryptography weaknesses they found are not an immediate threat and they are speeding safeguards. Axios reports months of private talks with the administration and NSA. Bitcoin fell below $41,000. Anthropic delayed its next model's pretraining to at least January.",
       "status": "active",
       "first_seen": "2026-11-30",
       "last_updated": "2026-12-06",
       "events": [
+        {
+          "date": "2026-12-06",
+          "text": "Axios reports the encryption warning grew from months of private talks between the administration and frontier labs; CNBC says OpenAI and Anthropic are speeding safeguards.",
+          "url": "https://www.axios.com/2026/12/06/ai-encryption-nsa-slow-down-models"
+        },
         {
           "date": "2026-12-06",
           "text": "FT reports bankers are frustrated over the cost of defending financial systems against AI-driven cyber risk created by Big Tech.",
