@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-05T21:10:40Z",
+  "updated_at": "2026-12-06T08:35:34Z",
   "storylines": [
     {
       "id": "sl-france-unrest",
@@ -75,11 +75,16 @@
     {
       "id": "sl-ukraine-us-rift",
       "title": "US-Ukraine rift over Starlink and strikes",
-      "summary": "Russian drones hit a Zaporizhzhia Christmas tree crowd, injuring five. Experts doubt a Burnham-Macron call Russia cited to bar Europeans from peace talks. Allies vowed a tougher shadow fleet clampdown and Zelenskyy presses for interceptors.",
+      "summary": "CIA chief Ratcliffe says Putin is unlikely to consider peace before spring and plans to try to break Kyiv this winter. Russian drones hit a Zaporizhzhia Christmas tree crowd. Allies vowed a tougher shadow fleet clampdown; Zelenskyy presses for interceptors.",
       "status": "active",
       "first_seen": "2026-10-16",
-      "last_updated": "2026-12-05",
+      "last_updated": "2026-12-06",
       "events": [
+        {
+          "date": "2026-12-06",
+          "text": "CIA Director Ratcliffe says Putin is unlikely to consider a diplomatic end to the war until at least spring and plans to break Kyiv this winter, the Guardian reports.",
+          "url": "https://www.theguardian.com/world/2026/dec/06/putin-unlikely-to-consider-ukraine-peace-deal-until-at-least-end-of-winter-says-cia-chief"
+        },
         {
           "date": "2026-12-05",
           "text": "Russian drones target people photographing the Christmas tree in Zaporizhzhia's main square, injuring five including two children, the Guardian reports.",
@@ -169,11 +174,6 @@
           "date": "2026-11-08",
           "text": "Trump tells '60 Minutes' that 'hatred' between Zelensky and Putin is a main obstacle to ending the war, The Hill reports.",
           "url": "https://thehill.com/homenews/6207193-trump-blames-zelensky-putin-hatred/"
-        },
-        {
-          "date": "2026-11-08",
-          "text": "France says European officials will attend the Abu Dhabi talks, the first three-way round since February, defying Kremlin objections, NPR reports.",
-          "url": "https://www.npr.org/2026/11/08/nx-s1-6034014/europe-join-us-brokered-ukraine-talks-abu-dhabi-russia"
         }
       ]
     },
@@ -390,11 +390,16 @@
     {
       "id": "sl-midterms-2026",
       "title": "2026 midterm elections",
-      "summary": "Democrats won the House, Senate and most governorships; a Minnesota recount made Jake Johnson the 260th House Democrat. Jeffries is building his leadership team. Politico reports Democrats lack a clear party leader and state GOP chairs face removal calls. Louisiana runoff is Dec. 12.",
+      "summary": "Democrats won the House, Senate and most governorships; a Minnesota recount made Jake Johnson the 260th House Democrat. Jeffries is building his leadership team and Katie Hobbs will chair the DGA. Democrats lack a clear party leader, per a poll. Louisiana runoff is Dec. 12.",
       "status": "active",
       "first_seen": "2026-10-16",
-      "last_updated": "2026-12-05",
+      "last_updated": "2026-12-06",
       "events": [
+        {
+          "date": "2026-12-06",
+          "text": "Democratic governors choose Arizona's Katie Hobbs to chair the DGA, with Maura Healey as vice chair, The Hill reports.",
+          "url": "https://thehill.com/homenews/campaign/6261791-katie-hobbs-dga-chair/"
+        },
         {
           "date": "2026-12-05",
           "text": "Politico reports state Republican chairs face removal calls after the midterms and a poll shows Democrats still lack a clear party leader.",
@@ -489,22 +494,32 @@
           "date": "2026-11-09",
           "text": "Speaker Mike Johnson declines to commit to serving in the next Congress, the Washington Examiner reports.",
           "url": "https://www.washingtonexaminer.com/news/house/4798162/mike-johnson-120th-congress-blue-wave/"
-        },
-        {
-          "date": "2026-11-09",
-          "text": "Seven GOP senators now seek a delay of leadership elections; Thune is still expected to be reelected, Axios reports.",
-          "url": "https://www.axios.com/2026/11/09/thune-senate-republican-leadership-elections"
         }
       ]
     },
     {
       "id": "sl-us-iran-war",
       "title": "US-Iran war and oil prices",
-      "summary": "Guterres says Iran could reopen Hormuz if the US accepts its enrichment rights; Iran's Araghchi says US war goals have failed and Iran targets US bases. A US F-16 went down near Hormuz and its pilot was rescued; the cause is unknown. An Indian tanker was hit off Fujairah.",
+      "summary": "A US F-16 went down near Hormuz; officials are probing whether friendly fire was responsible. Iran's Guards say five tankers caught fire in Hormuz. CIA chief says Iran will lose all oil revenue by year-end. Guterres says Iran could reopen Hormuz if the US accepts its enrichment rights.",
       "status": "active",
       "first_seen": "2026-10-16",
-      "last_updated": "2026-12-05",
+      "last_updated": "2026-12-06",
       "events": [
+        {
+          "date": "2026-12-06",
+          "text": "US military investigates whether friendly fire downed the F-16 near Hormuz, a source tells The Hill; the Pentagon did not disclose the cause.",
+          "url": "https://thehill.com/policy/defense/6261729-us-f16-downed-friendly-fire/"
+        },
+        {
+          "date": "2026-12-06",
+          "text": "Iran's Guards say five oil tankers caught fire in the Strait of Hormuz, calling them illicit crude carriers on unauthorised routes, Al Jazeera reports.",
+          "url": "https://www.aljazeera.com/news/2026/12/5/five-oil-tankers-catch-fire-in-strait-of-hormuz-irgc-navy-says?traffic_source=rss"
+        },
+        {
+          "date": "2026-12-06",
+          "text": "CIA Director Ratcliffe says Iran will have no oil revenue by year-end for the first time in 47 years, Bloomberg reports.",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-06/iran-to-lose-all-oil-revenue-by-end-of-year-cia-chief-says"
+        },
         {
           "date": "2026-12-05",
           "text": "Guterres says Iran could reopen Hormuz if the US accepts domestic enrichment; Araghchi says US war goals have failed and urges negotiation, the Guardian and Al Jazeera report.",
@@ -589,16 +604,6 @@
           "date": "2026-11-10",
           "text": "Reuters/Ipsos poll finds 71% of Americans want Congress to pass legislation ending the conflict with Iran.",
           "url": "https://www.defensenews.com/global/mideast-africa/2026/11/10/most-americans-want-new-democratic-congress-to-end-trumps-iran-war-poll-finds/"
-        },
-        {
-          "date": "2026-11-10",
-          "text": "US reportedly evacuated aircraft from RAF Mildenhall after an Iranian threat, the WSJ reported, per the Guardian.",
-          "url": "https://www.theguardian.com/uk-news/2026/nov/10/us-reportedly-evacuated-aircraft-from-raf-mildenhall-over-iran-threat"
-        },
-        {
-          "date": "2026-11-10",
-          "text": "Saudi forces intercept two missiles fired at Riyadh after reporting damage to the East-West pipeline, Al Jazeera reports.",
-          "url": "https://www.aljazeera.com/news/2026/11/10/saudi-arabia-downs-missiles-fired-at-riyadh-after-houthi-attack-on-pipeline?traffic_source=rss"
         }
       ]
     },
@@ -655,11 +660,16 @@
     {
       "id": "sl-israel-election",
       "title": "Israel election deadlock",
-      "summary": "Herzog tasked Gadi Eisenkot with forming a government. He sealed deals with Bennett and Lapid, and Al Jazeera says he is expected to tell Herzog he has a government by the Dec. 6 deadline. Ultra-Orthodox and Arab parties hold its fate.",
+      "summary": "Herzog tasked Gadi Eisenkot with forming a government. He sealed deals with Bennett and Lapid; ultra-Orthodox leaders are now weighing his proposal amid talks on military service exemptions as the Dec. 6 deadline arrives.",
       "status": "active",
       "first_seen": "2026-11-01",
-      "last_updated": "2026-12-05",
+      "last_updated": "2026-12-06",
       "events": [
+        {
+          "date": "2026-12-06",
+          "text": "Ultra-Orthodox leaders discuss Eisenkot's coalition proposal as talks on military service exemptions continue and the deadline looms, Al Jazeera reports.",
+          "url": "https://www.aljazeera.com/news/2026/12/6/israeli-ultra-orthodox-leaders-discuss-eisenkots-coalition-proposal?traffic_source=rss"
+        },
         {
           "date": "2026-12-05",
           "text": "Al Jazeera says Eisenkot is expected to tell Herzog he has a government as the Dec. 6 deadline looms; ultra-Orthodox and Arab parties hold the outcome.",
@@ -860,11 +870,16 @@
     {
       "id": "sl-anthropic-pacing",
       "title": "Anthropic delays model, urges AI limits",
-      "summary": "OpenAI and Anthropic said Dec. 5 the cryptography weaknesses they found are not an immediate threat and they are speeding safeguards. Bitcoin fell below $41,000 on AI encryption fears. Anthropic delayed pretraining its next model to at least January and Amodei urged laws to pace AI.",
+      "summary": "OpenAI and Anthropic said Dec. 5 the cryptography weaknesses they found are not an immediate threat and they are speeding safeguards. Bitcoin fell below $41,000 on encryption fears. Bankers complain about upgrade costs. Anthropic delayed its next model's pretraining to at least January.",
       "status": "active",
       "first_seen": "2026-11-30",
-      "last_updated": "2026-12-05",
+      "last_updated": "2026-12-06",
       "events": [
+        {
+          "date": "2026-12-06",
+          "text": "FT reports bankers are frustrated over the cost of defending financial systems against AI-driven cyber risk created by Big Tech.",
+          "url": "https://www.ft.com/content/523d684d-0aca-409b-9ba6-5f8623f189f1?syn-25a6b1a6=1"
+        },
         {
           "date": "2026-12-05",
           "text": "OpenAI and Anthropic say newfound cryptography weaknesses are not an immediate threat and speed safeguards; the FT reports a post-quantum switch by first half of 2027.",

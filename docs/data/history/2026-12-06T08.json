@@ -1,0 +1,855 @@
+{
+  "version": 2,
+  "drop": {
+    "id": "2026-12-06T08",
+    "at": "2026-12-06T08:35:34Z",
+    "model": "claude-sonnet-5-5",
+    "count": 29
+  },
+  "cards": [
+    {
+      "id": "2026-12-06T08-c01",
+      "drop": "2026-12-06T08",
+      "headline": "Israel says it killed Hamas military chief Nafez Sabih in Gaza",
+      "summary": "The Israeli military says Nafez Sabih, head of Hamas's military wing, was killed in an overnight strike in Gaza \"to remove the threat he posed.\" A relative told Al Jazeera that Sabih was killed and a funeral procession will be held.",
+      "why_it_matters": "The killing of a top Hamas commander could shift the fragile Gaza situation, and any retaliation would affect US-backed ceasefire and troop plans.",
+      "region": "Middle East",
+      "topics": [
+        "middle-east",
+        "war-conflict"
+      ],
+      "entities": [
+        "Hamas",
+        "Israel",
+        "Nafez Sabih"
+      ],
+      "importance": 4,
+      "follows": null,
+      "storyline_id": null,
+      "published_at": "2026-12-06T06:17:58.000Z",
+      "sources": [
+        {
+          "outlet": "BBC",
+          "title": "Hamas military chief killed in overnight Gaza strike, says IDF",
+          "url": "https://www.bbc.co.uk/news/articles/cmkgk17zkgqeo?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "outlet": "Al Jazeera",
+          "title": "Israel says it kills Hamas commander Nafez Sabih in Gaza attack",
+          "url": "https://www.aljazeera.com/news/2026/12/6/israel-says-it-killed-hamas-commander-nafez-sabih-in-gaza-attack?traffic_source=rss"
+        }
+      ],
+      "has_article": true
+    },
+    {
+      "id": "2026-12-06T08-c02",
+      "drop": "2026-12-06T08",
+      "headline": "US military probes whether friendly fire downed F-16 near Hormuz",
+      "summary": "A source familiar with the matter told The Hill the US military is investigating whether friendly fire brought down the F-16 that went into the Strait of Hormuz on Friday. A Pentagon official did not disclose the cause.",
+      "why_it_matters": "Whether the jet was lost to Iran or to US fire bears on how the war is read at home and on rules of engagement.",
+      "region": "Middle East",
+      "topics": [
+        "war-conflict",
+        "defense"
+      ],
+      "entities": [
+        "United States",
+        "Iran",
+        "Pentagon"
+      ],
+      "importance": 3,
+      "follows": "2026-12-05T01-c02",
+      "storyline_id": "sl-us-iran-war",
+      "published_at": "2026-12-06T01:12:58.000Z",
+      "sources": [
+        {
+          "outlet": "The Hill",
+          "title": "US military investigating if friendly fire downed F-16 near Iran",
+          "url": "https://thehill.com/policy/defense/6261729-us-f16-downed-friendly-fire/"
+        }
+      ],
+      "has_article": false
+    },
+    {
+      "id": "2026-12-06T08-c03",
+      "drop": "2026-12-06T08",
+      "headline": "Iran's Guards say five oil tankers on fire in Strait of Hormuz",
+      "summary": "Iran's Revolutionary Guards naval forces said five vessels caught fire in the Strait of Hormuz, saying they were carrying crude illicitly on unauthorised routes. The claim was reported by Al Jazeera; independent confirmation was not in the report.",
+      "why_it_matters": "Attacks on shipping in Hormuz threaten global oil flows and US gasoline and fuel prices.",
+      "region": "Middle East",
+      "topics": [
+        "energy",
+        "war-conflict"
+      ],
+      "entities": [
+        "Iran",
+        "Revolutionary Guards",
+        "Strait of Hormuz"
+      ],
+      "importance": 4,
+      "follows": null,
+      "storyline_id": "sl-us-iran-war",
+      "published_at": "2026-12-05T23:34:18.000Z",
+      "sources": [
+        {
+          "outlet": "Al Jazeera",
+          "title": "Five oil tankers catch fire in Strait of Hormuz, Iran says",
+          "url": "https://www.aljazeera.com/news/2026/12/5/five-oil-tankers-catch-fire-in-strait-of-hormuz-irgc-navy-says?traffic_source=rss"
+        }
+      ],
+      "has_article": true
+    },
+    {
+      "id": "2026-12-06T08-c04",
+      "drop": "2026-12-06T08",
+      "headline": "CIA chief says Iran will lose all oil revenue by year-end",
+      "summary": "CIA Director John Ratcliffe said Saturday that Iran will have no oil income by the end of the year for the first time in 47 years, adding that economic pressure will grow on its leaders to accept US demands.",
+      "why_it_matters": "The US is betting economic pressure can force a deal; the claim is an administration assessment and Iran has not confirmed it.",
+      "region": "Middle East",
+      "topics": [
+        "geopolitics",
+        "energy"
+      ],
+      "entities": [
+        "John Ratcliffe",
+        "Iran",
+        "CIA"
+      ],
+      "importance": 3,
+      "follows": null,
+      "storyline_id": "sl-us-iran-war",
+      "published_at": "2026-12-06T00:13:07.000Z",
+      "sources": [
+        {
+          "outlet": "Bloomberg",
+          "title": "Iran to Lose All Oil Revenue by End of Year, CIA Chief Says",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-06/iran-to-lose-all-oil-revenue-by-end-of-year-cia-chief-says"
+        }
+      ],
+      "has_article": false
+    },
+    {
+      "id": "2026-12-06T08-c05",
+      "drop": "2026-12-06T08",
+      "headline": "CIA chief: Putin unlikely to consider peace deal before spring",
+      "summary": "CIA Director John Ratcliffe said Vladimir Putin plans to try to break Kyiv this winter and is unlikely to consider a diplomatic end to the war until at least spring. He said the Kremlin's war assessment is rosier than US intelligence's.",
+      "why_it_matters": "It signals US intelligence expects a long war, affecting US aid, weapons supplies and European security planning.",
+      "region": "Europe",
+      "topics": [
+        "war-conflict",
+        "geopolitics"
+      ],
+      "entities": [
+        "John Ratcliffe",
+        "Vladimir Putin",
+        "Ukraine",
+        "CIA"
+      ],
+      "importance": 3,
+      "follows": null,
+      "storyline_id": "sl-ukraine-us-rift",
+      "published_at": "2026-12-06T05:15:15.000Z",
+      "sources": [
+        {
+          "outlet": "The Guardian",
+          "title": "Putin unlikely to consider Ukraine peace deal until at least end of winter, says CIA chief",
+          "url": "https://www.theguardian.com/world/2026/dec/06/putin-unlikely-to-consider-ukraine-peace-deal-until-at-least-end-of-winter-says-cia-chief"
+        }
+      ],
+      "has_article": true
+    },
+    {
+      "id": "2026-12-06T08-c06",
+      "drop": "2026-12-06T08",
+      "headline": "CIA director says he warned Cuba not to share Maduro's fate",
+      "summary": "CIA Director John Ratcliffe says he warned Havana officials in May not to share Nicolas Maduro's fate, and that President Trump will not tolerate adversaries in Cuba, Fox News reports as the administration turns attention to Havana.",
+      "why_it_matters": "It points to rising US pressure on Cuba, 90 miles from Florida, with possible consequences for migration and regional stability.",
+      "region": "Americas",
+      "topics": [
+        "geopolitics",
+        "latin-america"
+      ],
+      "entities": [
+        "John Ratcliffe",
+        "Cuba",
+        "Nicolas Maduro"
+      ],
+      "importance": 3,
+      "follows": null,
+      "storyline_id": null,
+      "published_at": "2026-12-06T07:01:57.000Z",
+      "sources": [
+        {
+          "outlet": "Fox News",
+          "title": "CIA director reveals warning to Cuban regime as Trump administration turns its attention to Havana",
+          "url": "https://www.foxnews.com/politics/cia-director-reveals-warning-cuban-regime-trump-administration-turns-attention-havana"
+        }
+      ],
+      "has_article": true
+    },
+    {
+      "id": "2026-12-06T08-c07",
+      "drop": "2026-12-06T08",
+      "headline": "Lebanon clashes: over 80 security personnel hurt at Hezbollah protests",
+      "summary": "More than 80 Lebanese soldiers and security personnel have been injured in clashes during pro-Hezbollah protests, Al Jazeera reports, including a grenade attack that hurt security forces.",
+      "why_it_matters": "Unrest between Hezbollah supporters and the state tests Lebanon's stability amid the wider Iran war and Gulf tensions.",
+      "region": "Middle East",
+      "topics": [
+        "middle-east",
+        "war-conflict"
+      ],
+      "entities": [
+        "Hezbollah",
+        "Lebanon"
+      ],
+      "importance": 3,
+      "follows": "2026-12-04T01-c21",
+      "storyline_id": null,
+      "published_at": "2026-12-06T02:19:56.000Z",
+      "sources": [
+        {
+          "outlet": "Al Jazeera",
+          "title": "Grenade injures Lebanese security forces during Hezbollah protests",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/6/aje-onl-nf_grenade-injures-lebanese-security-forces-hezbollah-051226?traffic_source=rss"
+        }
+      ],
+      "has_article": false
+    },
+    {
+      "id": "2026-12-06T08-c08",
+      "drop": "2026-12-06T08",
+      "headline": "Israeli ultra-Orthodox leaders weigh Eisenkot's coalition offer",
+      "summary": "Ultra-Orthodox leaders are discussing Gadi Eisenkot's coalition proposal as talks over military service exemptions continue, with Eisenkot facing a deadline to form a new government.",
+      "why_it_matters": "The outcome decides whether Netanyahu is replaced, which shapes Israel's Iran and Gaza policy and its ties with Washington.",
+      "region": "Middle East",
+      "topics": [
+        "elections",
+        "middle-east"
+      ],
+      "entities": [
+        "Gadi Eisenkot",
+        "Israel"
+      ],
+      "importance": 3,
+      "follows": "2026-12-05T21-c09",
+      "storyline_id": "sl-israel-election",
+      "published_at": "2026-12-06T02:28:16.000Z",
+      "sources": [
+        {
+          "outlet": "Al Jazeera",
+          "title": "Israeli ultra-Orthodox leaders discuss Eisenkot’s coalition proposal",
+          "url": "https://www.aljazeera.com/news/2026/12/6/israeli-ultra-orthodox-leaders-discuss-eisenkots-coalition-proposal?traffic_source=rss"
+        }
+      ],
+      "has_article": true
+    },
+    {
+      "id": "2026-12-06T08-c09",
+      "drop": "2026-12-06T08",
+      "headline": "Fighting nears Uvira in eastern Congo as families flee",
+      "summary": "Renewed clashes near Uvira in the Democratic Republic of Congo have forced families from their homes, many fleeing to neighbouring Burundi, and fears are growing of another rebel takeover, Al Jazeera reports.",
+      "why_it_matters": "Another city falling would deepen one of Africa's worst humanitarian crises and regional instability over minerals the US and allies want.",
+      "region": "Africa",
+      "topics": [
+        "africa",
+        "war-conflict"
+      ],
+      "entities": [
+        "Democratic Republic of Congo",
+        "Uvira",
+        "Burundi"
+      ],
+      "importance": 3,
+      "follows": null,
+      "storyline_id": null,
+      "published_at": "2026-12-06T02:02:16.000Z",
+      "sources": [
+        {
+          "outlet": "Al Jazeera",
+          "title": "Fears of another rebel takeover in DRC grow as fighting nears Uvira",
+          "url": "https://www.aljazeera.com/news/2026/12/6/fears-of-another-rebel-takeover-in-drc-grow-as-fighting-nears-uvira?traffic_source=rss"
+        }
+      ],
+      "has_article": true
+    },
+    {
+      "id": "2026-12-06T08-c10",
+      "drop": "2026-12-06T08",
+      "headline": "Eight killed, including three foreigners, in Pakistan mine attack",
+      "summary": "Authorities say three foreign nationals and five Pakistanis died in the militant attack on the Reko Diq mining project in Balochistan. Dozens more were held hostage, according to the BBC.",
+      "why_it_matters": "Attacks on foreign-run mining projects threaten investment in a major copper and gold site and add to Pakistan's security strain.",
+      "region": "Asia",
+      "topics": [
+        "asia",
+        "war-conflict"
+      ],
+      "entities": [
+        "Pakistan",
+        "Reko Diq",
+        "Balochistan"
+      ],
+      "importance": 3,
+      "follows": "2026-12-05T21-c07",
+      "storyline_id": null,
+      "published_at": "2026-12-06T03:21:21.000Z",
+      "sources": [
+        {
+          "outlet": "BBC",
+          "title": "Three foreigners among eight killed in militant attack on Pakistan mine",
+          "url": "https://www.bbc.co.uk/news/articles/cm782xw1dw56o?at_medium=RSS&at_campaign=rss"
+        }
+      ],
+      "has_article": true
+    },
+    {
+      "id": "2026-12-06T08-c11",
+      "drop": "2026-12-06T08",
+      "headline": "Democratic governors pick Katie Hobbs to chair DGA",
+      "summary": "Arizona Gov. Katie Hobbs will lead the Democratic Governors Association next cycle, with Massachusetts Gov. Maura Healey as vice chair, the first time two women have led the group, The Hill reports.",
+      "why_it_matters": "The DGA chair steers party money and strategy in 2028 governor races, a key piece of Democrats' post-midterm leadership picture.",
+      "region": "US",
+      "topics": [
+        "elections",
+        "us-politics"
+      ],
+      "entities": [
+        "Katie Hobbs",
+        "Maura Healey",
+        "Democratic Governors Association"
+      ],
+      "importance": 2,
+      "follows": null,
+      "storyline_id": "sl-midterms-2026",
+      "published_at": "2026-12-06T03:31:33.000Z",
+      "sources": [
+        {
+          "outlet": "The Hill",
+          "title": "Democratic governors pick Hobbs to lead their campaign arm",
+          "url": "https://thehill.com/homenews/campaign/6261791-katie-hobbs-dga-chair/"
+        }
+      ],
+      "has_article": true
+    },
+    {
+      "id": "2026-12-06T08-c12",
+      "drop": "2026-12-06T08",
+      "headline": "Texas Republicans and new Democrats urge border cost repayment",
+      "summary": "Sen. John Cornyn and Gov. Greg Abbott joined newly elected Texas Democrats, including James Talarico, in a letter asking the Trump administration to reimburse Texas for billions it spent on border security, The Hill reports.",
+      "why_it_matters": "A rare bipartisan state push tests federal budget priorities and who pays for border enforcement.",
+      "region": "US",
+      "topics": [
+        "policy-regulation",
+        "us-politics"
+      ],
+      "entities": [
+        "Texas",
+        "John Cornyn",
+        "Greg Abbott",
+        "Trump administration"
+      ],
+      "importance": 2,
+      "follows": null,
+      "storyline_id": null,
+      "published_at": "2026-12-05T21:09:50.000Z",
+      "sources": [
+        {
+          "outlet": "The Hill",
+          "title": "Talarico, Hinojosa join Cruz, Cornyn, Abbott in push to recoup Texas border costs",
+          "url": "https://thehill.com/homenews/state-watch/6261542-cornyn-abbott-talarico-hinojosa-cruz-border/"
+        }
+      ],
+      "has_article": true
+    },
+    {
+      "id": "2026-12-06T08-c13",
+      "drop": "2026-12-06T08",
+      "headline": "Analysis projects US population to shrink for first time",
+      "summary": "A joint report projects the US population will shrink for the first time, in part due to Trump's immigration policies, The Hill reports. Lawmakers in both parties are alarmed; Republicans dispute the White House's role.",
+      "why_it_matters": "A shrinking population would affect labor supply, Social Security and Medicare financing, and economic growth.",
+      "region": "US",
+      "topics": [
+        "economy",
+        "policy-regulation"
+      ],
+      "entities": [
+        "Trump administration",
+        "United States"
+      ],
+      "importance": 3,
+      "follows": null,
+      "storyline_id": null,
+      "published_at": "2026-12-05T22:00:00.000Z",
+      "sources": [
+        {
+          "outlet": "The Hill",
+          "title": "Shrinking US population projection linked to Trump policies sparks alarm",
+          "url": "https://thehill.com/homenews/administration/6260220-us-population-projected-to-shrink/"
+        }
+      ],
+      "has_article": true
+    },
+    {
+      "id": "2026-12-06T08-c14",
+      "drop": "2026-12-06T08",
+      "headline": "EPA says Iowa Army munitions blast showed no lead increase",
+      "summary": "The EPA said its scientists detected no increase in lead after the Army's controlled detonation of old lead munitions in Iowa before Thanksgiving, which had drawn objections from locals and some lawmakers, The Hill reports.",
+      "why_it_matters": "It addresses community fears about contamination from military cleanup operations, though critics' concerns may persist.",
+      "region": "US",
+      "topics": [
+        "climate",
+        "policy-regulation"
+      ],
+      "entities": [
+        "Environmental Protection Agency",
+        "US Army",
+        "Iowa"
+      ],
+      "importance": 2,
+      "follows": null,
+      "storyline_id": null,
+      "published_at": "2026-12-06T00:15:59.000Z",
+      "sources": [
+        {
+          "outlet": "The Hill",
+          "title": "EPA concludes Army's munitions detonation in Iowa 'not a lead deposition event'",
+          "url": "https://thehill.com/policy/energy-environment/6261705-iowa-army-munitions-blast-results/"
+        }
+      ],
+      "has_article": true
+    },
+    {
+      "id": "2026-12-06T08-c15",
+      "drop": "2026-12-06T08",
+      "headline": "Mangione says in letter he is 'certainly not a hero'",
+      "summary": "In a Saturday court filing ahead of sentencing, Luigi Mangione wrote that admiration directed at him is unwarranted and misplaced. His lawyers are asking for a sentence of less than 25 years.",
+      "why_it_matters": "The statement addresses his folk-hero status online, as a federal judge weighs sentencing in the killing of a health insurance CEO.",
+      "region": "US",
+      "topics": [
+        "crime-justice",
+        "courts"
+      ],
+      "entities": [
+        "Luigi Mangione",
+        "Brian Thompson"
+      ],
+      "importance": 2,
+      "follows": "2026-12-05T21-c06",
+      "storyline_id": null,
+      "published_at": "2026-12-05T19:27:13.000Z",
+      "sources": [
+        {
+          "outlet": "NPR",
+          "title": "'I am certainly not a hero.' Luigi Mangione pens apology letter ahead of sentencing",
+          "url": "https://www.npr.org/2026/12/05/nx-s1-6066529/luigi-mangione-apology-letter"
+        },
+        {
+          "outlet": "Washington Examiner",
+          "title": "Mangione offers stern words to admirers in court letter",
+          "url": "https://www.washingtonexaminer.com/news/crime/4824361/mangione-stern-words-admirers-court-letter/"
+        }
+      ],
+      "has_article": true
+    },
+    {
+      "id": "2026-12-06T08-c16",
+      "drop": "2026-12-06T08",
+      "headline": "New Yorkers march over death of chef after subway attack",
+      "summary": "Lawmakers, relatives and community members crossed the Brooklyn Bridge to demand justice for Jacky Liang, a chef who died about a week after being beaten in a Brooklyn subway attack. Gov. Hochul offered condolences.",
+      "why_it_matters": "The case is fueling debate in New York over transit safety and accountability.",
+      "region": "US",
+      "topics": [
+        "crime-justice"
+      ],
+      "entities": [
+        "Jacky Liang",
+        "Kathy Hochul",
+        "New York City"
+      ],
+      "importance": 2,
+      "follows": null,
+      "storyline_id": null,
+      "published_at": "2026-12-05T22:36:01.000Z",
+      "sources": [
+        {
+          "outlet": "The Guardian",
+          "title": "‘His life was not cheap’: New York City march honors chef slain in subway attack",
+          "url": "https://www.theguardian.com/us-news/2026/dec/05/new-york-city-chef-subway-attack-march"
+        },
+        {
+          "outlet": "Washington Examiner",
+          "title": "New York lawmakers offer condolences to family of man slain in subway attack",
+          "url": "https://www.washingtonexaminer.com/news/crime/4824407/new-york-lawmakers-condolences-man-slain-subway-attack/"
+        }
+      ],
+      "has_article": true
+    },
+    {
+      "id": "2026-12-06T08-c17",
+      "drop": "2026-12-06T08",
+      "headline": "Dollar hits strongest level since March 2025 after near-10% surge",
+      "summary": "The US dollar has reached its strongest level against a basket of peers since March 2025 after a near-10% surge, with the FT crediting the greenback's yield advantage over other currencies.",
+      "why_it_matters": "A stronger dollar makes foreign travel and imports cheaper for Americans but squeezes exporters and emerging markets.",
+      "region": "Global",
+      "topics": [
+        "markets",
+        "fed-rates"
+      ],
+      "entities": [
+        "US dollar"
+      ],
+      "importance": 3,
+      "follows": null,
+      "storyline_id": null,
+      "published_at": "2026-12-06T05:00:07.000Z",
+      "sources": [
+        {
+          "outlet": "Financial Times",
+          "title": "How the US dollar’s ‘yield supremacy’ shook off the bears",
+          "url": "https://www.ft.com/content/207ea02a-e716-417e-b04a-4e5a3d66e094?syn-25a6b1a6=1"
+        }
+      ],
+      "has_article": false
+    },
+    {
+      "id": "2026-12-06T08-c18",
+      "drop": "2026-12-06T08",
+      "headline": "SK Hynix and TSMC rely on Nvidia for nearly a fifth of revenue",
+      "summary": "The FT reports SK Hynix and TSMC depend on Nvidia for nearly a fifth of their revenues, and chipmakers are seeking to reduce that dependence as Nvidia faces scrutiny.",
+      "why_it_matters": "Concentration on one customer ties the chip supply chain to Nvidia's fortunes and legal troubles.",
+      "region": "Asia",
+      "topics": [
+        "chips",
+        "markets"
+      ],
+      "entities": [
+        "Nvidia",
+        "SK Hynix",
+        "TSMC"
+      ],
+      "importance": 2,
+      "follows": null,
+      "storyline_id": null,
+      "published_at": "2026-12-06T05:00:06.000Z",
+      "sources": [
+        {
+          "outlet": "Financial Times",
+          "title": "Chipmakers seek to reduce dependence on Nvidia",
+          "url": "https://www.ft.com/content/557f53e8-f2d7-4595-9525-d7c12f1b2d63?syn-25a6b1a6=1"
+        }
+      ],
+      "has_article": false
+    },
+    {
+      "id": "2026-12-06T08-c19",
+      "drop": "2026-12-06T08",
+      "headline": "Bankers balk at cost of defending against AI-driven cyber risk",
+      "summary": "The FT reports bankers are frustrated by the cost of protecting financial systems from cyberattacks, with one saying it is like buying a fire extinguisher from the arsonists, as Big Tech's AI raises the risks.",
+      "why_it_matters": "Costs of upgrading encryption and defenses could eventually reach customers and shape bank spending and regulation.",
+      "region": "Global",
+      "topics": [
+        "cybersecurity",
+        "ai"
+      ],
+      "entities": [
+        "OpenAI",
+        "Anthropic"
+      ],
+      "importance": 2,
+      "follows": null,
+      "storyline_id": "sl-anthropic-pacing",
+      "published_at": "2026-12-06T05:00:15.000Z",
+      "sources": [
+        {
+          "outlet": "Financial Times",
+          "title": "‘Buying a fire extinguisher from the arsonists’: Bankers fume about Big Tech’s AI risk",
+          "url": "https://www.ft.com/content/523d684d-0aca-409b-9ba6-5f8623f189f1?syn-25a6b1a6=1"
+        }
+      ],
+      "has_article": false
+    },
+    {
+      "id": "2026-12-06T08-c20",
+      "drop": "2026-12-06T08",
+      "headline": "Healthcare cyber breaches expose sensitive patient data",
+      "summary": "A growing list of breaches this year at drugmakers, IVF clinics and other healthcare firms shows patient records can reach hackers even when operations keep running, CNBC reports.",
+      "why_it_matters": "Medical records are among the most sensitive personal data, and breaches carry risks of fraud and privacy harm.",
+      "region": "Global",
+      "topics": [
+        "cybersecurity",
+        "health"
+      ],
+      "entities": [],
+      "importance": 2,
+      "follows": null,
+      "storyline_id": null,
+      "published_at": "2026-12-06T06:00:01.000Z",
+      "sources": [
+        {
+          "outlet": "CNBC",
+          "title": "From drugmakers to IVF clinics, cyberattacks put sensitive patient data at risk",
+          "url": "https://www.cnbc.com/2026/12/06/cyber-attacks-health-pharma-patients.html"
+        }
+      ],
+      "has_article": true
+    },
+    {
+      "id": "2026-12-06T08-c21",
+      "drop": "2026-12-06T08",
+      "headline": "Etsy sellers close shops over AI training policy before Christmas",
+      "summary": "Artists and makers are closing Etsy shops in the key holiday period, forgoing sales, after the marketplace said their content could be used to train AI models, the Guardian reports.",
+      "why_it_matters": "The dispute shows creators' growing resistance to AI training on their work, including among small US businesses.",
+      "region": "Global",
+      "topics": [
+        "ai",
+        "big-tech"
+      ],
+      "entities": [
+        "Etsy"
+      ],
+      "importance": 2,
+      "follows": null,
+      "storyline_id": null,
+      "published_at": "2026-12-06T08:00:50.000Z",
+      "sources": [
+        {
+          "outlet": "The Guardian",
+          "title": "‘Stab in the back’: Sellers close shops on Etsy in key Christmas period over new AI policy",
+          "url": "https://www.theguardian.com/money/2026/dec/06/stab-in-the-back-sellers-close-shops-on-etsy-in-key-christmas-period-over-new-ai-policy"
+        }
+      ],
+      "has_article": true
+    },
+    {
+      "id": "2026-12-06T08-c22",
+      "drop": "2026-12-06T08",
+      "headline": "Meta removed 1.5 million accounts in Australia's under-16 ban year",
+      "summary": "Meta says it removed more than 1.5 million Facebook and Instagram accounts used by under-16s in the first year of Australia's ban. The communications minister said there are still too many kids on social media.",
+      "why_it_matters": "Other countries and US states are watching Australia's ban as a model for limiting youth social media use.",
+      "region": "Asia",
+      "topics": [
+        "policy-regulation",
+        "big-tech"
+      ],
+      "entities": [
+        "Meta",
+        "Australia"
+      ],
+      "importance": 3,
+      "follows": null,
+      "storyline_id": null,
+      "published_at": "2026-12-06T06:00:48.000Z",
+      "sources": [
+        {
+          "outlet": "The Guardian",
+          "title": "More than 1.5m Meta accounts removed in first year of Australia’s under-16s social media ban, company says",
+          "url": "https://www.theguardian.com/australia-news/2026/dec/06/more-than-15m-meta-accounts-removed-in-first-year-of-under-16s-social-media-ban-company-says"
+        }
+      ],
+      "has_article": true
+    },
+    {
+      "id": "2026-12-06T08-c23",
+      "drop": "2026-12-06T08",
+      "headline": "Thousands gather at Bondi Beach to honour terror attack victims",
+      "summary": "Loved ones of the dead, survivors and dignitaries including Prime Minister Anthony Albanese attended the Hanukah gathering at Sydney's Bondi Beach, marking the anniversary of the terror attack.",
+      "why_it_matters": "The commemoration reflects ongoing concern about antisemitic violence that also weighs on Jewish communities in the US.",
+      "region": "Asia",
+      "topics": [
+        "crime-justice",
+        "culture-sports"
+      ],
+      "entities": [
+        "Bondi Beach",
+        "Anthony Albanese"
+      ],
+      "importance": 2,
+      "follows": null,
+      "storyline_id": null,
+      "published_at": "2026-12-06T08:12:52.000Z",
+      "sources": [
+        {
+          "outlet": "The Guardian",
+          "title": "Thousands gather at Sydney’s Bondi beach to honour victims of terror attack",
+          "url": "https://www.theguardian.com/australia-news/2026/dec/06/bondi-beach-anniversary-terror-attack-we-are-one-event-ntwnfb"
+        }
+      ],
+      "has_article": true
+    },
+    {
+      "id": "2026-12-06T08-c24",
+      "drop": "2026-12-06T08",
+      "headline": "Two Britons freed after 18 years in Dubai prison",
+      "summary": "Ryan Cornelius and Charles Ridley were released after 18 years in the UAE. They completed original 10-year sentences in 2018, but authorities extended their detention. A UN group had called Cornelius's detention arbitrary.",
+      "why_it_matters": "The case highlights risks for foreign nationals in Gulf legal systems, including Americans who work or travel there.",
+      "region": "Middle East",
+      "topics": [
+        "geopolitics",
+        "crime-justice"
+      ],
+      "entities": [
+        "Ryan Cornelius",
+        "Charles Ridley",
+        "United Arab Emirates"
+      ],
+      "importance": 2,
+      "follows": null,
+      "storyline_id": null,
+      "published_at": "2026-12-05T23:34:30.000Z",
+      "sources": [
+        {
+          "outlet": "BBC",
+          "title": "Two British men freed after 18 years in Dubai prison",
+          "url": "https://www.bbc.co.uk/news/articles/c6x208vg39yvo?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "outlet": "The Guardian",
+          "title": "British businessman released after 18 years’ imprisonment in Dubai",
+          "url": "https://www.theguardian.com/world/2026/dec/05/british-businessman-released-18-years-imprisonment-dubai-ryan-cornelius-uae-dib"
+        }
+      ],
+      "has_article": true
+    },
+    {
+      "id": "2026-12-06T08-c25",
+      "drop": "2026-12-06T08",
+      "headline": "Le Pen to meet Meloni in surprise rapprochement",
+      "summary": "France's far-right presidential frontrunner Marine Le Pen is to meet Italian Prime Minister Giorgia Meloni to seek common ground, the FT reports, amid a rising conservative tide in Europe.",
+      "why_it_matters": "A Le Pen-Meloni axis could reshape EU politics, Ukraine policy and trade ties with the US.",
+      "region": "Europe",
+      "topics": [
+        "europe",
+        "elections"
+      ],
+      "entities": [
+        "Marine Le Pen",
+        "Giorgia Meloni"
+      ],
+      "importance": 2,
+      "follows": null,
+      "storyline_id": null,
+      "published_at": "2026-12-06T05:00:15.000Z",
+      "sources": [
+        {
+          "outlet": "Financial Times",
+          "title": "Le Pen to meet Meloni in surprise rapprochement",
+          "url": "https://www.ft.com/content/382ba688-d94d-43c1-8c42-871618a28b8f?syn-25a6b1a6=1"
+        }
+      ],
+      "has_article": false
+    },
+    {
+      "id": "2026-12-06T08-c26",
+      "drop": "2026-12-06T08",
+      "headline": "France to halve Russian tourist visas in 2027",
+      "summary": "France will cut tourist visas issued to Russians by half in 2027, and Russian diplomats will need French approval to travel from France to other Schengen countries, Al Jazeera reports.",
+      "why_it_matters": "It is another European step to pressure Russia over Ukraine, tightening ties as US-Europe coordination on the war is tested.",
+      "region": "Europe",
+      "topics": [
+        "europe",
+        "geopolitics"
+      ],
+      "entities": [
+        "France",
+        "Russia"
+      ],
+      "importance": 2,
+      "follows": null,
+      "storyline_id": null,
+      "published_at": "2026-12-06T01:31:54.000Z",
+      "sources": [
+        {
+          "outlet": "Al Jazeera",
+          "title": "France to slash Russian tourist visas by half in 2027",
+          "url": "https://www.aljazeera.com/news/2026/12/6/france-to-slash-russian-tourist-visas-by-half-in-2027?traffic_source=rss"
+        }
+      ],
+      "has_article": true
+    },
+    {
+      "id": "2026-12-06T08-c27",
+      "drop": "2026-12-06T08",
+      "headline": "Flash floods hit Portugal's Azores; Ecuador rains kill one",
+      "summary": "Flash floods on Sao Miguel in the Azores injured at least five and displaced dozens, sweeping away cars. In Ecuador, heavy rains and landslides as El Nino intensifies left at least one dead and three missing.",
+      "why_it_matters": "Extreme weather tied to El Nino is hitting several regions, with effects on food and fuel prices worldwide.",
+      "region": "Global",
+      "topics": [
+        "climate",
+        "science"
+      ],
+      "entities": [
+        "Azores",
+        "Ecuador"
+      ],
+      "importance": 2,
+      "follows": null,
+      "storyline_id": null,
+      "published_at": "2026-12-06T03:40:01.000Z",
+      "sources": [
+        {
+          "outlet": "Al Jazeera",
+          "title": "Flash floods injure at least five, displace dozens in Portugal’s Azores",
+          "url": "https://www.aljazeera.com/news/2026/12/6/flash-floods-injure-at-least-five-displace-dozens-in-portugals-azores?traffic_source=rss"
+        },
+        {
+          "outlet": "Al Jazeera",
+          "title": "Heavy rains trigger floods and landslides in Ecuador as El Nino intensifies",
+          "url": "https://www.aljazeera.com/news/2026/12/6/heavy-rains-trigger-floods-and-landslides-in-ecuador-as-el-nino-intensifies?traffic_source=rss"
+        }
+      ],
+      "has_article": true
+    },
+    {
+      "id": "2026-12-06T08-c28",
+      "drop": "2026-12-06T08",
+      "headline": "Australia faces heatwaves and high bushfire risk",
+      "summary": "South Australia reached temperatures as high as 46C on Sunday, with heatwaves intensifying in Queensland and Western Australia and bushfire risk spiking in the south-east ahead of an expected cool change.",
+      "why_it_matters": "Extreme heat and fire hit a close US ally and add to climate-related disruption in global supply chains.",
+      "region": "Asia",
+      "topics": [
+        "climate"
+      ],
+      "entities": [
+        "Australia"
+      ],
+      "importance": 2,
+      "follows": null,
+      "storyline_id": null,
+      "published_at": "2026-12-06T06:33:20.000Z",
+      "sources": [
+        {
+          "outlet": "The Guardian",
+          "title": "Heatwaves intensify in Queensland and WA as bushfire risk spikes in Australia’s south-east",
+          "url": "https://www.theguardian.com/australia-news/2026/dec/06/heatwaves-intensify-in-queensland-and-wa-as-bushfire-risk-spikes-in-australias-south-east"
+        }
+      ],
+      "has_article": true
+    },
+    {
+      "id": "2026-12-06T08-c29",
+      "drop": "2026-12-06T08",
+      "headline": "Boxer David Benavidez stops Cieslak to win WBC cruiserweight belt",
+      "summary": "David Benavidez stopped Michal Cieslak to win the WBC cruiserweight title, his 27th win by knockout, improving his professional record to 33-0.",
+      "why_it_matters": "A notable title win for a top US boxer, though of limited wider significance.",
+      "region": "US",
+      "topics": [
+        "culture-sports"
+      ],
+      "entities": [
+        "David Benavidez",
+        "Michal Cieslak"
+      ],
+      "importance": 1,
+      "follows": null,
+      "storyline_id": null,
+      "published_at": "2026-12-06T08:14:56.000Z",
+      "sources": [
+        {
+          "outlet": "Al Jazeera",
+          "title": "David Benavidez stops Michal Cieslak to win WBC cruiserweight belt",
+          "url": "https://www.aljazeera.com/sports/2026/12/6/david-benavidez-stops-michal-cieslak-to-win-wbc-cruiserweight-belt?traffic_source=rss"
+        }
+      ],
+      "has_article": true
+    }
+  ]
+}
