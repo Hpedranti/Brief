@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-06T21:07:33Z",
+  "updated_at": "2026-12-07T01:01:10Z",
   "storylines": [
     {
       "id": "sl-france-unrest",
@@ -75,11 +75,16 @@
     {
       "id": "sl-ukraine-us-rift",
       "title": "US-Ukraine rift over Starlink and strikes",
-      "summary": "CIA chief Ratcliffe says Putin is unlikely to consider peace before spring and plans to try to break Kyiv this winter. Russian drones hit a Zaporizhzhia Christmas tree crowd. Allies vowed a tougher shadow fleet clampdown; Zelenskyy presses for interceptors.",
+      "summary": "Zelenskyy questions Ukraine's exclusion from next week's G20 in Florida. CIA chief Ratcliffe says Putin is unlikely to consider peace before spring. Russian drones hit a Zaporizhzhia Christmas tree crowd; allies vowed a tougher shadow fleet clampdown.",
       "status": "active",
       "first_seen": "2026-10-16",
       "last_updated": "2026-12-06",
       "events": [
+        {
+          "date": "2026-12-06",
+          "text": "Zelensky asks 'Who is the boss, Trump or Putin?' over Ukraine's exclusion from next week's G20 summit in Florida, The Hill reports.",
+          "url": "https://thehill.com/policy/international/6262291-zelensky-questions-g20-exclusion/"
+        },
         {
           "date": "2026-12-06",
           "text": "CIA Director Ratcliffe says Putin is unlikely to consider a diplomatic end to the war until at least spring and plans to break Kyiv this winter, the Guardian reports.",
@@ -169,11 +174,6 @@
           "date": "2026-11-09",
           "text": "Rosneft limits petrol sales after new Ukrainian refinery strikes, the FT reports.",
           "url": "https://www.ft.com/content/ae06452b-3447-4fee-bd94-355cd324d1c5?syn-25a6b1a6=1"
-        },
-        {
-          "date": "2026-11-08",
-          "text": "Trump tells '60 Minutes' that 'hatred' between Zelensky and Putin is a main obstacle to ending the war, The Hill reports.",
-          "url": "https://thehill.com/homenews/6207193-trump-blames-zelensky-putin-hatred/"
         }
       ]
     },
@@ -285,11 +285,16 @@
     {
       "id": "sl-fed-warsh",
       "title": "Fed under Warsh weighs further hikes",
-      "summary": "November payrolls fell 6,000 versus expectations of gains, though unemployment slipped to 4.0%. Hassett blames fewer immigrant and federal jobs. Kalshi still prices a 25bp hike at the Dec. 9 meeting at 97%.",
+      "summary": "November payrolls fell 6,000 though unemployment slipped to 4.0%. Trump demands an immediate big rate cut, but Kalshi prices a 25bp hike at the Dec. 9 meeting at 97%. Hassett blames fewer immigrant and federal jobs.",
       "status": "active",
       "first_seen": "2026-10-16",
       "last_updated": "2026-12-06",
       "events": [
+        {
+          "date": "2026-12-06",
+          "text": "Trump blames the Fed for a 'dead' housing market and demands an immediate major rate cut before Wednesday's meeting, The Hill and Al Jazeera report.",
+          "url": "https://thehill.com/homenews/administration/6262598-trump-blames-fed-housing-market/"
+        },
         {
           "date": "2026-12-06",
           "text": "Hassett attributes the November job loss to fewer jobs held by undocumented immigrants and federal employees; a strategist expects the Fed to hike anyway, The Hill and Bloomberg report.",
@@ -379,22 +384,22 @@
           "date": "2026-11-01",
           "text": "NPR: GDP growth is up but so are prices; interest rates are staying the same for now, with midterms ahead.",
           "url": "https://www.npr.org/2026/10/31/nx-s-6022285/mixed-economic-forecast-weighs-heavy-ahead-of-midterms"
-        },
-        {
-          "date": "2026-10-21",
-          "text": "Axios: traders bet oil prices stay elevated longer, threatening to prolong inflation pressure.",
-          "url": "https://www.axios.com/2026/10/21/oil-prices-inflation-central-banking"
         }
       ]
     },
     {
       "id": "sl-midterms-2026",
       "title": "2026 midterm elections",
-      "summary": "Democrats won the House, Senate and most governorships; Jake Johnson became the 260th House Democrat. Schumer, just re-elected leader, will retire in 2028. Jeffries is building his team and Katie Hobbs will chair the DGA. Louisiana runoff is Dec. 12.",
+      "summary": "Democrats won the House, Senate and most governorships; Jake Johnson became the 260th House Democrat. Schumer, just re-elected leader, will retire in 2028 and Republicans eye his seat. Katie Hobbs will chair the DGA. Louisiana runoff is Dec. 12.",
       "status": "active",
       "first_seen": "2026-10-16",
       "last_updated": "2026-12-06",
       "events": [
+        {
+          "date": "2026-12-06",
+          "text": "After Schumer's retirement news, Sen. Tim Scott says Republicans want to flip his New York seat in 2028; Democrats praise his leadership, The Hill reports.",
+          "url": "https://thehill.com/homenews/senate/6262427-gop-aims-new-york-flip/"
+        },
         {
           "date": "2026-12-06",
           "text": "Chuck Schumer says he will not seek reelection in 2028, days after winning re-election as Democratic leader, Axios and The Hill report.",
@@ -489,22 +494,27 @@
           "date": "2026-11-10",
           "text": "Hegseth calls the impeachment effort a 'farce' at his first briefing since May; Vance says the vote 'isn't about Iran.'",
           "url": "https://www.defensenews.com/pentagon/2026/11/10/hegseth-denounces-farce-impeachment-in-first-briefing-since-may/"
-        },
-        {
-          "date": "2026-11-10",
-          "text": "Massie says there is a 'high probability' Hegseth won't last the year; Trump says Hegseth should be praised, not impeached.",
-          "url": "https://thehill.com/policy/defense/6209701-massie-impeaches-hegseth/"
         }
       ]
     },
     {
       "id": "sl-us-iran-war",
       "title": "US-Iran war and oil prices",
-      "summary": "A US F-16 went down near Hormuz; officials probe whether friendly fire was responsible. Houthis hit a Riyadh skyscraper. Gulf mediators urge Democrats not to ease pressure. CIA chief says Iran will lose all oil revenue by year-end.",
+      "summary": "CENTCOM says the F-16 downed near Hormuz was hit by another US aircraft through incorrect targeting. The US disabled a tanker trying to break its blockade. Houthis hit a Riyadh skyscraper; CIA chief says Iran will lose all oil revenue by year-end.",
       "status": "active",
       "first_seen": "2026-10-16",
       "last_updated": "2026-12-06",
       "events": [
+        {
+          "date": "2026-12-06",
+          "text": "US Central Command says it disabled a commercial tanker in the Gulf of Oman that tried to break the Iran blockade, The Hill reports.",
+          "url": "https://thehill.com/policy/defense/6262548-u-s-military-disables-tanker-iran-naval-blockade/"
+        },
+        {
+          "date": "2026-12-06",
+          "text": "Centcom says the downed F-16 near Hormuz was struck through incorrect targeting by another US aircraft; the pilot was rescued, The Hill and BBC report.",
+          "url": "https://thehill.com/policy/defense/6262469-centcom-confirms-us-f16-friendly-fire/"
+        },
         {
           "date": "2026-12-06",
           "text": "A Houthi drone hits a skyscraper in Riyadh in an attack claimed by the Iran-backed group, NPR and Al Jazeera report.",
@@ -594,16 +604,6 @@
           "date": "2026-12-01",
           "text": "A Houthi strike across the Saudi border reportedly kills 60 Yemeni soldiers, the Guardian reports; Qatar says it is trying to revive US-Iran talks.",
           "url": "https://www.theguardian.com/world/2026/dec/01/houthi-strike-saudi-arabia-reportedly-kills-yemeni-soldiers"
-        },
-        {
-          "date": "2026-12-01",
-          "text": "A Houthi drone attack hits a gas station in Khamis Mushait, Saudi Arabia, as Yemen fighting displaces 370,000, Al Jazeera reports.",
-          "url": "https://www.aljazeera.com/news/2026/12/1/houthis-attack-saudi-gas-station-as-fighting-in-yemen-displaces-370000?traffic_source=rss"
-        },
-        {
-          "date": "2026-11-30",
-          "text": "A US warplane destroys an Iranian sea drone in the Strait of Hormuz amid mine-clearing efforts; Iran signals it will try to break the US blockade.",
-          "url": "https://www.defensenews.com/news/2026/11/30/us-blows-up-iranian-drone-in-struggle-against-magnetic-mines/"
         }
       ]
     },
@@ -765,11 +765,16 @@
     {
       "id": "sl-nvidia-huang",
       "title": "Nvidia CEO Huang spy scandal",
-      "summary": "Attorney General Blanche says DOJ has no evidence Nvidia or Huang broke the law, though an investigation continues. Nvidia delayed its filing citing control weaknesses. Huang testifies to House Intelligence next week; Lutnick testifies Dec. 17 and Sen. Kennedy floats curbing his authority.",
+      "summary": "Attorney General Blanche says DOJ has no evidence Nvidia or Huang broke the law, though an investigation continues. Nvidia delayed its filing citing control weaknesses. Huang testifies to House Intelligence next week; Lutnick testifies Dec. 17. Rubio reportedly sides with China hawks.",
       "status": "active",
       "first_seen": "2026-11-08",
       "last_updated": "2026-12-06",
       "events": [
+        {
+          "date": "2026-12-06",
+          "text": "The Hill reports Rubio, who commissioned the memo alerting Trump, is aligning quietly with China hawks as the affair divides Trump and congressional Republicans.",
+          "url": "https://thehill.com/homenews/administration/6260680-rubio-quietly-aligns-with-china-hawks-as-nvidia-scandal-splits-trump-world/"
+        },
         {
           "date": "2026-12-06",
           "text": "Blanche says DOJ has no evidence Nvidia or Huang broke export law but the probe continues; Sen. Kennedy threatens to strip Lutnick of export-control authority.",
@@ -859,11 +864,6 @@
           "date": "2026-12-01",
           "text": "Huang tells House committees in closed-door testimony he did not believe Alice Huang was a Chinese spy and did not give her sensitive information.",
           "url": "https://www.cnbc.com/2026/12/01/nvidia-jensen-huang-congress-china-testimony.html"
-        },
-        {
-          "date": "2026-12-01",
-          "text": "Nvidia says its new chief compliance officer will report directly to Huang as the company strengthens export-control oversight, CNBC reports.",
-          "url": "https://www.cnbc.com/2026/12/01/nvidia-jensen-huang-new-compliance-chief.html"
         }
       ]
     },

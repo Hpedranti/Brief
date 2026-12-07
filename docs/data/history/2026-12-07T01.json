@@ -1,0 +1,671 @@
+{
+  "version": 2,
+  "drop": {
+    "id": "2026-12-07T01",
+    "at": "2026-12-07T01:01:10Z",
+    "model": "claude-sonnet-5-5",
+    "count": 22
+  },
+  "cards": [
+    {
+      "id": "2026-12-07T01-c01",
+      "drop": "2026-12-07T01",
+      "headline": "US says F-16 downed near Hormuz was hit by another US aircraft",
+      "summary": "US Central Command said a preliminary assessment found the F-16 that went down near the Strait of Hormuz was struck through incorrect targeting by another US aircraft. The pilot ejected and was rescued by a drone boat.",
+      "why_it_matters": "A friendly-fire loss during active operations against Iran raises questions about US command and targeting procedures while American forces remain in the Gulf.",
+      "region": "Middle East",
+      "topics": [
+        "war-conflict",
+        "defense"
+      ],
+      "entities": [
+        "US Central Command",
+        "Iran"
+      ],
+      "importance": 4,
+      "follows": "2026-12-06T08-c02",
+      "storyline_id": "sl-us-iran-war",
+      "published_at": "2026-12-06T23:00:16.000Z",
+      "sources": [
+        {
+          "outlet": "The Hill",
+          "title": "Centcom confirms F-16 downed by friendly fire near Strait of Hormuz",
+          "url": "https://thehill.com/policy/defense/6262469-centcom-confirms-us-f16-friendly-fire/"
+        },
+        {
+          "outlet": "BBC",
+          "title": "Fighter jet downed near Hormuz was 'friendly fire' incident, US military says",
+          "url": "https://www.bbc.co.uk/news/articles/cje39dnq1lplo?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "outlet": "The Guardian",
+          "title": "F-16 fighter jet went down after ‘incorrect targeting’ by US aircraft, military says",
+          "url": "https://www.theguardian.com/us-news/2026/dec/06/f-16-downing-incorrect-targeting"
+        }
+      ],
+      "has_article": true
+    },
+    {
+      "id": "2026-12-07T01-c02",
+      "drop": "2026-12-07T01",
+      "headline": "US military disables tanker trying to break Iran blockade",
+      "summary": "US Central Command said it disabled a commercial tanker in the Gulf of Oman on Sunday after its crew repeatedly disregarded directions, saying the ship was trying to break the blockade of Iran.",
+      "why_it_matters": "Enforcing the blockade at sea risks further confrontation with Iran and affects oil shipping that influences fuel prices.",
+      "region": "Middle East",
+      "topics": [
+        "war-conflict",
+        "energy"
+      ],
+      "entities": [
+        "US Central Command",
+        "Iran"
+      ],
+      "importance": 3,
+      "follows": null,
+      "storyline_id": "sl-us-iran-war",
+      "published_at": "2026-12-06T23:22:19.000Z",
+      "sources": [
+        {
+          "outlet": "The Hill",
+          "title": "US military disables tanker attempting to break Iran naval blockade in Gulf of Oman",
+          "url": "https://thehill.com/policy/defense/6262548-u-s-military-disables-tanker-iran-naval-blockade/"
+        }
+      ],
+      "has_article": false
+    },
+    {
+      "id": "2026-12-07T01-c03",
+      "drop": "2026-12-07T01",
+      "headline": "Trump demands immediate big rate cut as Fed expected to hike",
+      "summary": "President Trump said on Sunday that US interest rates are far too high, blamed the Federal Reserve for a weak housing market and called for an immediate large cut. Markets expect a quarter-point hike at Wednesday's meeting.",
+      "why_it_matters": "Open pressure on the Fed before a decision that sets borrowing costs for mortgages and loans tests the central bank's independence.",
+      "region": "US",
+      "topics": [
+        "fed-rates",
+        "us-politics",
+        "economy"
+      ],
+      "entities": [
+        "Donald Trump",
+        "Federal Reserve"
+      ],
+      "importance": 4,
+      "follows": null,
+      "storyline_id": "sl-fed-warsh",
+      "published_at": "2026-12-06T23:28:36.000Z",
+      "sources": [
+        {
+          "outlet": "The Hill",
+          "title": "Trump blames Fed for ‘dead’ housing market, demands immediate major rate cut",
+          "url": "https://thehill.com/homenews/administration/6262598-trump-blames-fed-housing-market/"
+        },
+        {
+          "outlet": "Al Jazeera",
+          "title": "Trump calls for ‘giant’ rate cut ahead of Federal Reserve meeting",
+          "url": "https://www.aljazeera.com/economy/2026/12/6/trump-calls-for-giant-rate-cut-ahead-of-federal-reserve-meeting?traffic_source=rss"
+        }
+      ],
+      "has_article": true
+    },
+    {
+      "id": "2026-12-07T01-c04",
+      "drop": "2026-12-07T01",
+      "headline": "Australian man tested for possible Ebola after Congo trip",
+      "summary": "A New South Wales man who returned from the Democratic Republic of Congo will be tested at a Sydney biocontainment facility. Authorities say he had non-specific symptoms, none on the flight home, and would not have been infectious then.",
+      "why_it_matters": "It shows how far the Congo outbreak can reach through travel; health officials in other countries, including the US, watch such cases closely.",
+      "region": "Asia",
+      "topics": [
+        "health"
+      ],
+      "entities": [
+        "New South Wales",
+        "Democratic Republic of Congo"
+      ],
+      "importance": 3,
+      "follows": "2026-12-06T21-c12",
+      "storyline_id": null,
+      "published_at": "2026-12-06T23:48:53.000Z",
+      "sources": [
+        {
+          "outlet": "The Guardian",
+          "title": "NSW man with possible Ebola transported to biocontainment facility for testing",
+          "url": "https://www.theguardian.com/australia-news/2026/dec/07/nsw-man-isolating-as-possible-first-ebola-case-in-australia"
+        },
+        {
+          "outlet": "Al Jazeera",
+          "title": "Traveller returning from DRC tested for possible Ebola in Australia",
+          "url": "https://www.aljazeera.com/news/2026/12/6/traveller-returning-from-drc-tested-for-possible-ebola-in-australia?traffic_source=rss"
+        }
+      ],
+      "has_article": true
+    },
+    {
+      "id": "2026-12-07T01-c05",
+      "drop": "2026-12-07T01",
+      "headline": "US strike on alleged drug boat in Caribbean kills two",
+      "summary": "US Southern Command said it struck a boat on narco-trafficking routes in the Caribbean, killing two people. The Guardian counts at least 248 deaths in such strikes since September 2025; Al Jazeera says nearly 250.",
+      "why_it_matters": "The continuing campaign raises legal and oversight questions about lethal force against suspected smugglers without public evidence in each case.",
+      "region": "Americas",
+      "topics": [
+        "defense",
+        "latin-america",
+        "crime-justice"
+      ],
+      "entities": [
+        "US Southern Command",
+        "Donald Trump"
+      ],
+      "importance": 3,
+      "follows": null,
+      "storyline_id": null,
+      "published_at": "2026-12-06T23:24:58.000Z",
+      "sources": [
+        {
+          "outlet": "The Hill",
+          "title": "US military kills 2 in latest strike on suspected drug boat in Caribbean",
+          "url": "https://thehill.com/policy/defense/6262542-us-military-latest-strike-suspected-drug-boat-caribbean/"
+        },
+        {
+          "outlet": "The Guardian",
+          "title": "US military kills 2 in strike on alleged drug boat in Caribbean",
+          "url": "https://www.theguardian.com/us-news/2026/dec/06/military-strike-boat-caribbean"
+        },
+        {
+          "outlet": "Al Jazeera",
+          "title": "US military launches another boat strike in Caribbean Sea, killing two",
+          "url": "https://www.aljazeera.com/news/2026/12/7/us-military-launches-another-boat-strike-in-caribbean-sea-killing-two?traffic_source=rss"
+        }
+      ],
+      "has_article": false
+    },
+    {
+      "id": "2026-12-07T01-c06",
+      "drop": "2026-12-07T01",
+      "headline": "Zelensky asks why Ukraine is left out of Florida G20 summit",
+      "summary": "Ukrainian President Volodymyr Zelensky questioned his country's exclusion from next week's G20 summit in Florida, asking on social media whether Trump or Putin is in charge. He said Trump represents America at the summit.",
+      "why_it_matters": "Who attends US-hosted summits signals how Washington balances Kyiv and Moscow as peace prospects look distant.",
+      "region": "Europe",
+      "topics": [
+        "geopolitics",
+        "war-conflict"
+      ],
+      "entities": [
+        "Volodymyr Zelensky",
+        "Donald Trump",
+        "Vladimir Putin"
+      ],
+      "importance": 3,
+      "follows": null,
+      "storyline_id": "sl-ukraine-us-rift",
+      "published_at": "2026-12-06T21:23:32.000Z",
+      "sources": [
+        {
+          "outlet": "The Hill",
+          "title": "Zelensky questions G20 exclusion: 'Who is the boss, Trump or Putin?'",
+          "url": "https://thehill.com/policy/international/6262291-zelensky-questions-g20-exclusion/"
+        }
+      ],
+      "has_article": false
+    },
+    {
+      "id": "2026-12-07T01-c07",
+      "drop": "2026-12-07T01",
+      "headline": "Rubio aligns with China hawks as Nvidia affair divides Trump allies",
+      "summary": "The Hill reports Secretary of State Marco Rubio, who commissioned the memo that alerted Trump to the Nvidia matter, is balancing China-hawk instincts with loyalty to the administration as the affair divides the president and congressional Republicans.",
+      "why_it_matters": "How the administration handles chip exports to China affects national security policy and the world's most valuable chipmaker.",
+      "region": "US",
+      "topics": [
+        "us-politics",
+        "chips",
+        "china"
+      ],
+      "entities": [
+        "Marco Rubio",
+        "Nvidia",
+        "Jensen Huang"
+      ],
+      "importance": 3,
+      "follows": null,
+      "storyline_id": "sl-nvidia-huang",
+      "published_at": "2026-12-06T22:00:00.000Z",
+      "sources": [
+        {
+          "outlet": "The Hill",
+          "title": "Rubio quietly aligns with China hawks as Nvidia scandal splits Trump World",
+          "url": "https://thehill.com/homenews/administration/6260680-rubio-quietly-aligns-with-china-hawks-as-nvidia-scandal-splits-trump-world/"
+        }
+      ],
+      "has_article": false
+    },
+    {
+      "id": "2026-12-07T01-c08",
+      "drop": "2026-12-07T01",
+      "headline": "Reactions to Schumer's retirement turn to 2028 Senate race",
+      "summary": "Sen. Tim Scott, who heads Senate Republicans' campaign arm, said he wants the GOP to flip Schumer's New York seat in 2028. Democrats including Sen. Mark Warner praised his leadership, while Fox News looks at Rep. Alexandria Ocasio-Cortez's options.",
+      "why_it_matters": "An open seat in New York and a leadership transition shape the Senate map and the Democratic party's direction.",
+      "region": "US",
+      "topics": [
+        "us-politics",
+        "elections"
+      ],
+      "entities": [
+        "Chuck Schumer",
+        "Tim Scott",
+        "Mark Warner",
+        "Alexandria Ocasio-Cortez"
+      ],
+      "importance": 3,
+      "follows": "2026-12-06T21-c02",
+      "storyline_id": "sl-midterms-2026",
+      "published_at": "2026-12-06T20:00:44.000Z",
+      "sources": [
+        {
+          "outlet": "The Hill",
+          "title": "Democrats reflect on Schumer's leadership",
+          "url": "https://thehill.com/homenews/senate/6262228-obama-aoc-mamdani-react-schumer/"
+        },
+        {
+          "outlet": "The Hill",
+          "title": "Scott wants to 'turn New York red' after Schumer retirement",
+          "url": "https://thehill.com/homenews/senate/6262427-gop-aims-new-york-flip/"
+        },
+        {
+          "outlet": "Fox News",
+          "title": "The Hitchhiker’s Guide to how Schumer’s retirement is really about Ocasio-Cortez",
+          "url": "https://www.foxnews.com/politics/hitchhikers-guide-how-schumers-retirement-really-about-ocasio-cortez"
+        }
+      ],
+      "has_article": false
+    },
+    {
+      "id": "2026-12-07T01-c09",
+      "drop": "2026-12-07T01",
+      "headline": "GOP 2028 nomination seen as open race after midterm losses",
+      "summary": "Axios reports the Republican presidential field has opened up after the midterm losses. Retiring Sen. Steve Daines told Axios the party now has a jump ball, where before the election JD Vance was seen as the front-runner.",
+      "why_it_matters": "Early jockeying shapes the Republican party's direction and who may lead it after Trump.",
+      "region": "US",
+      "topics": [
+        "elections",
+        "us-politics"
+      ],
+      "entities": [
+        "JD Vance",
+        "Steve Daines"
+      ],
+      "importance": 2,
+      "follows": null,
+      "storyline_id": null,
+      "published_at": "2026-12-06T22:50:08.000Z",
+      "sources": [
+        {
+          "outlet": "Axios",
+          "title": "Why the GOP presidential primary is a \"jump ball\"",
+          "url": "https://www.axios.com/2026/12/06/gop-2028-presidential-election-jump-ball"
+        }
+      ],
+      "has_article": false
+    },
+    {
+      "id": "2026-12-07T01-c10",
+      "drop": "2026-12-07T01",
+      "headline": "Asian stocks erase early gains after Friday's AI-led selloff",
+      "summary": "Asian shares and US equity futures lost early momentum as markets struggled to stabilize after Friday's selloff on fresh concerns about the AI trade. Bitcoin steadied after its recent plunge.",
+      "why_it_matters": "AI stocks make up a large share of US retirement and index funds, so a prolonged selloff would hit many households.",
+      "region": "Global",
+      "topics": [
+        "markets",
+        "ai"
+      ],
+      "entities": [
+        "Bitcoin"
+      ],
+      "importance": 3,
+      "follows": null,
+      "storyline_id": "sl-ai-debt-selloff",
+      "published_at": "2026-12-06T22:12:43.000Z",
+      "sources": [
+        {
+          "outlet": "Bloomberg",
+          "title": "Asian Stocks Erase Early Gains, Bitcoin Steadies: Markets Wrap",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-06/asia-stocks-may-track-us-peers-lower-on-ai-worries-markets-wrap"
+        }
+      ],
+      "has_article": false
+    },
+    {
+      "id": "2026-12-07T01-c11",
+      "drop": "2026-12-07T01",
+      "headline": "Bond investors most divided on Fed path since 2023",
+      "summary": "Bloomberg reports bond investors are more divided over the direction of US interest rates going into the new year than at any time since 2023, doubting whether the Fed can lower inflation without derailing the economy.",
+      "why_it_matters": "Rate expectations drive mortgage rates, car loans and savings yields for American households.",
+      "region": "US",
+      "topics": [
+        "fed-rates",
+        "markets"
+      ],
+      "entities": [
+        "Federal Reserve"
+      ],
+      "importance": 2,
+      "follows": null,
+      "storyline_id": "sl-fed-warsh",
+      "published_at": "2026-12-06T19:53:07.000Z",
+      "sources": [
+        {
+          "outlet": "Bloomberg",
+          "title": "Bond Traders Guessing Fed’s Path in 2027 Are Casting a Wide Net",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-06/bond-traders-guessing-fed-s-path-in-2027-are-casting-a-wide-net"
+        }
+      ],
+      "has_article": false
+    },
+    {
+      "id": "2026-12-07T01-c12",
+      "drop": "2026-12-07T01",
+      "headline": "Oil steadies after two-day decline as Mideast fighting continues",
+      "summary": "Oil steadied after a two-day decline as continued hostilities in the Middle East raised concerns about an escalation that could disrupt supplies. Gold rose for a fourth day as traders weighed the Fed's appetite for hikes.",
+      "why_it_matters": "Energy prices feed directly into gasoline costs and inflation, which the Fed is fighting.",
+      "region": "Global",
+      "topics": [
+        "energy",
+        "markets"
+      ],
+      "entities": [
+        "Federal Reserve"
+      ],
+      "importance": 2,
+      "follows": null,
+      "storyline_id": "sl-us-iran-war",
+      "published_at": "2026-12-06T23:03:02.000Z",
+      "sources": [
+        {
+          "outlet": "Bloomberg",
+          "title": "Latest Oil Market News and Analysis for Dec. 7",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-06/latest-oil-market-news-and-analysis-for-dec-7"
+        },
+        {
+          "outlet": "Bloomberg",
+          "title": "Gold Climbs as Traders Assess Fed’s Appetite for Rate Hikes",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-06/gold-steadies-as-traders-assess-fed-s-appetite-for-rate-hikes"
+        }
+      ],
+      "has_article": false
+    },
+    {
+      "id": "2026-12-07T01-c13",
+      "drop": "2026-12-07T01",
+      "headline": "Budget airlines face fuel cost squeeze from Middle East conflict",
+      "summary": "BBC reports airlines are struggling with a deep, sustained rise in fuel costs triggered by the Middle East conflict, raising the question of whether more budget carriers will fail and fares rise.",
+      "why_it_matters": "Higher jet fuel costs can lift ticket prices for holiday and international travel.",
+      "region": "Global",
+      "topics": [
+        "energy",
+        "autos-transport"
+      ],
+      "entities": [],
+      "importance": 2,
+      "follows": null,
+      "storyline_id": null,
+      "published_at": "2026-12-07T00:05:38.000Z",
+      "sources": [
+        {
+          "outlet": "BBC",
+          "title": "Will more budget airlines go bankrupt and ticket prices go up?",
+          "url": "https://www.bbc.co.uk/news/articles/cklyew7pg22go?at_medium=RSS&at_campaign=rss"
+        }
+      ],
+      "has_article": true
+    },
+    {
+      "id": "2026-12-07T01-c14",
+      "drop": "2026-12-07T01",
+      "headline": "Global arms industry revenue hits record $766 billion in 2025",
+      "summary": "Combined revenue of the world's 100 largest arms makers rose 7.7% from a year earlier to a record $766 billion, according to SIPRI.",
+      "why_it_matters": "Record sales reflect wars and rearmament, and show where US and allied defense budgets are flowing.",
+      "region": "Global",
+      "topics": [
+        "defense",
+        "economy"
+      ],
+      "entities": [
+        "SIPRI"
+      ],
+      "importance": 2,
+      "follows": null,
+      "storyline_id": null,
+      "published_at": "2026-12-06T23:01:00.000Z",
+      "sources": [
+        {
+          "outlet": "Defense News",
+          "title": "Global arms-industry revenue climbs to record in 2025, SIPRI reports",
+          "url": "https://www.defensenews.com/industry/2026/12/06/global-arms-industry-revenue-climbs-to-record-in-2025-sipri-reports/"
+        }
+      ],
+      "has_article": true
+    },
+    {
+      "id": "2026-12-07T01-c15",
+      "drop": "2026-12-07T01",
+      "headline": "Landslide kills five children in Ecuador as El Niño rains continue",
+      "summary": "A landslide buried a family home in Ecuador, killing five children. Heavy rains linked to El Niño also caused flooding on the coast, where at least three people died.",
+      "why_it_matters": "El Niño is driving deadly weather across Latin America and affects food and fuel costs worldwide.",
+      "region": "Americas",
+      "topics": [
+        "climate",
+        "latin-america"
+      ],
+      "entities": [
+        "Ecuador"
+      ],
+      "importance": 2,
+      "follows": "2026-12-06T08-c27",
+      "storyline_id": null,
+      "published_at": "2026-12-06T21:17:08.000Z",
+      "sources": [
+        {
+          "outlet": "Al Jazeera",
+          "title": "Five children killed as landslide buries family home in Ecuador",
+          "url": "https://www.aljazeera.com/news/2026/12/6/five-children-killed-as-landslide-buries-family-home-in-ecuador?traffic_source=rss"
+        }
+      ],
+      "has_article": true
+    },
+    {
+      "id": "2026-12-07T01-c16",
+      "drop": "2026-12-07T01",
+      "headline": "Liberal senator Price ordered to pay $150,000 for defaming land council chief",
+      "summary": "Australian senator Jacinta Nampijinpa Price was ordered to pay Central Land Council chief executive Les Turner $150,000 in damages for defamation over a media release emailed to almost 2,000 journalists.",
+      "why_it_matters": "The ruling shows the limits on political speech in Australia, a close US ally.",
+      "region": "Asia",
+      "topics": [
+        "courts"
+      ],
+      "entities": [
+        "Jacinta Nampijinpa Price",
+        "Les Turner"
+      ],
+      "importance": 2,
+      "follows": null,
+      "storyline_id": null,
+      "published_at": "2026-12-07T00:47:03.000Z",
+      "sources": [
+        {
+          "outlet": "The Guardian",
+          "title": "Jacinta Nampijinpa Price to pay $150,000 in damages for defamation against Indigenous leader",
+          "url": "https://www.theguardian.com/australia-news/2026/dec/07/jacinta-nampijinpa-price-to-pay-150000-in-damages-for-defamation-against-indigenous-leader-ntwnfb"
+        }
+      ],
+      "has_article": true
+    },
+    {
+      "id": "2026-12-07T01-c17",
+      "drop": "2026-12-07T01",
+      "headline": "Thai EV tax rise prompts rush to buy before prices climb",
+      "summary": "Electric vehicle sales in Thailand are rising as consumers upgrade or trade in combustion-engine cars ahead of tax changes taking effect early next year.",
+      "why_it_matters": "Thailand is a major auto-manufacturing hub, so EV policy affects global carmakers and Chinese-US competition.",
+      "region": "Asia",
+      "topics": [
+        "autos-transport",
+        "asia"
+      ],
+      "entities": [
+        "Thailand"
+      ],
+      "importance": 2,
+      "follows": null,
+      "storyline_id": null,
+      "published_at": "2026-12-06T23:07:48.000Z",
+      "sources": [
+        {
+          "outlet": "Bloomberg",
+          "title": "EV Tax Hike in Thailand Spurs Rush to Buy Before Prices Rise",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-06/ev-tax-hike-in-thailand-spurs-rush-to-buy-before-prices-rise"
+        }
+      ],
+      "has_article": false
+    },
+    {
+      "id": "2026-12-07T01-c18",
+      "drop": "2026-12-07T01",
+      "headline": "England to name hospitals with worst corridor care",
+      "summary": "The Guardian reports hospitals with the worst levels of corridor care in England will be named in league tables for the first time, and failing NHS bosses could be sacked under new plans.",
+      "why_it_matters": "The plans show how a close ally is tackling strained health systems, a pressure many US hospitals also face.",
+      "region": "Europe",
+      "topics": [
+        "health",
+        "europe"
+      ],
+      "entities": [
+        "NHS"
+      ],
+      "importance": 2,
+      "follows": null,
+      "storyline_id": null,
+      "published_at": "2026-12-06T22:30:06.000Z",
+      "sources": [
+        {
+          "outlet": "The Guardian",
+          "title": "NHS’s worst corridor care offenders to be named and shamed in effort to tackle crisis",
+          "url": "https://www.theguardian.com/society/2026/dec/06/nhss-worst-corridor-care-offenders-to-be-named-and-shamed-in-effort-to-tackle-crisis"
+        }
+      ],
+      "has_article": true
+    },
+    {
+      "id": "2026-12-07T01-c19",
+      "drop": "2026-12-07T01",
+      "headline": "India's chipmaking push is taking off, but hard part lies ahead",
+      "summary": "Despite a government push, experts say India will need time to catch up with Taiwan or South Korea in semiconductor manufacturing, BBC reports.",
+      "why_it_matters": "A new chip hub could help diversify supply chains that now depend heavily on Taiwan.",
+      "region": "Asia",
+      "topics": [
+        "chips",
+        "asia"
+      ],
+      "entities": [
+        "India",
+        "Taiwan",
+        "South Korea"
+      ],
+      "importance": 2,
+      "follows": null,
+      "storyline_id": null,
+      "published_at": "2026-12-07T00:28:13.000Z",
+      "sources": [
+        {
+          "outlet": "BBC",
+          "title": "India's chipmaking ambitions are taking off, but the real challenge is ahead",
+          "url": "https://www.bbc.co.uk/news/articles/c54gn3mwgx8no?at_medium=RSS&at_campaign=rss"
+        }
+      ],
+      "has_article": true
+    },
+    {
+      "id": "2026-12-07T01-c20",
+      "drop": "2026-12-07T01",
+      "headline": "Vibe-coding startup Anything shuts down a year after $100M valuation",
+      "summary": "Anything, an AI app-building startup valued at $100 million a year ago, is shutting down its app builder and recommending customers migrate to rival Replit.",
+      "why_it_matters": "It shows the shakeout among AI coding startups as funding tightens and competition grows.",
+      "region": "US",
+      "topics": [
+        "startups-vc",
+        "ai"
+      ],
+      "entities": [
+        "Anything",
+        "Replit"
+      ],
+      "importance": 2,
+      "follows": null,
+      "storyline_id": null,
+      "published_at": "2026-12-06T21:42:49.000Z",
+      "sources": [
+        {
+          "outlet": "TechCrunch",
+          "title": "Vibe-coding startup Anything shuts down its AI app builder a year after reaching $100M valuation",
+          "url": "https://techcrunch.com/2026/12/06/vibe-coding-startup-anything-shuts-down-its-ai-app-builder-a-year-after-reaching-100m-valuation/"
+        }
+      ],
+      "has_article": true
+    },
+    {
+      "id": "2026-12-07T01-c21",
+      "drop": "2026-12-07T01",
+      "headline": "Qatar's prime minister says regional security must come from within",
+      "summary": "Qatar's Prime Minister Sheikh Mohammed said Middle East security must come from within the region and that restoring Palestinians' rights is key to stability and normalisation with Israel. He praised Trump's willingness to engage adversaries.",
+      "why_it_matters": "Qatar is a main mediator on Iran and Gaza, and its view shapes US diplomacy in the Gulf.",
+      "region": "Middle East",
+      "topics": [
+        "middle-east",
+        "geopolitics"
+      ],
+      "entities": [
+        "Qatar",
+        "Sheikh Mohammed"
+      ],
+      "importance": 2,
+      "follows": null,
+      "storyline_id": null,
+      "published_at": "2026-12-06T21:14:16.000Z",
+      "sources": [
+        {
+          "outlet": "Al Jazeera",
+          "title": "Qatar PM says Middle East security must come from within the region",
+          "url": "https://www.aljazeera.com/news/2026/12/6/qatar-pm-says-middle-east-security-must-come-from-within-the-region?traffic_source=rss"
+        },
+        {
+          "outlet": "Al Jazeera",
+          "title": "Qatar’s PM praises Trump’s willingness to engage with adversaries",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/6/qatars-pm-praises-trumps-willingness-to-engage-with-adversaries?traffic_source=rss"
+        }
+      ],
+      "has_article": true
+    },
+    {
+      "id": "2026-12-07T01-c22",
+      "drop": "2026-12-07T01",
+      "headline": "Two years after Assad's fall, Syrian coastal minorities fear for future",
+      "summary": "NPR reports that on Syria's Mediterranean coast, minorities are mourning loved ones lost to violence and questioning whether there is a place for them in the new Syria two years after Assad's fall.",
+      "why_it_matters": "Minority protection will affect Syria's stability and whether Western governments deepen ties with its new leaders.",
+      "region": "Middle East",
+      "topics": [
+        "middle-east"
+      ],
+      "entities": [
+        "Syria"
+      ],
+      "importance": 2,
+      "follows": null,
+      "storyline_id": null,
+      "published_at": "2026-12-06T22:49:03.000Z",
+      "sources": [
+        {
+          "outlet": "NPR",
+          "title": "Two years after the fall of Assad regime, some Syrian minorities worry for the future",
+          "url": "https://www.npr.org/2026/12/06/nx-s1-6054885/two-years-after-the-fall-of-assad-regime-some-syrian-minorities-worry-for-the-future"
+        }
+      ],
+      "has_article": false
+    }
+  ]
+}
