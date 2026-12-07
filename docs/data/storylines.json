@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-07T01:01:10Z",
+  "updated_at": "2026-12-07T09:30:34Z",
   "storylines": [
     {
       "id": "sl-france-unrest",
@@ -75,11 +75,16 @@
     {
       "id": "sl-ukraine-us-rift",
       "title": "US-Ukraine rift over Starlink and strikes",
-      "summary": "Zelenskyy questions Ukraine's exclusion from next week's G20 in Florida. CIA chief Ratcliffe says Putin is unlikely to consider peace before spring. Russian drones hit a Zaporizhzhia Christmas tree crowd; allies vowed a tougher shadow fleet clampdown.",
+      "summary": "Zelenskyy, in London, warns Russia will escalate hybrid attacks including on UK financial markets. He also questions Ukraine's exclusion from next week's G20 in Florida. CIA chief Ratcliffe says Putin is unlikely to consider peace before spring.",
       "status": "active",
       "first_seen": "2026-10-16",
-      "last_updated": "2026-12-06",
+      "last_updated": "2026-12-07",
       "events": [
+        {
+          "date": "2026-12-07",
+          "text": "Zelensky, visiting the UK, warns Russia 'hates' Britain and will increase hybrid attacks, including on its financial markets, the BBC reports.",
+          "url": "https://www.bbc.co.uk/news/articles/crwy4j7yvw4do?at_medium=RSS&at_campaign=rss"
+        },
         {
           "date": "2026-12-06",
           "text": "Zelensky asks 'Who is the boss, Trump or Putin?' over Ukraine's exclusion from next week's G20 summit in Florida, The Hill reports.",
@@ -285,11 +290,16 @@
     {
       "id": "sl-fed-warsh",
       "title": "Fed under Warsh weighs further hikes",
-      "summary": "November payrolls fell 6,000 though unemployment slipped to 4.0%. Trump demands an immediate big rate cut, but Kalshi prices a 25bp hike at the Dec. 9 meeting at 97%. Hassett blames fewer immigrant and federal jobs.",
+      "summary": "November payrolls fell 6,000 though unemployment slipped to 4.0%. Trump demands an immediate big rate cut, but Kalshi prices a 25bp hike at the Dec. 9 meeting at 97% and an FT poll of economists expects back-to-back hikes.",
       "status": "active",
       "first_seen": "2026-10-16",
-      "last_updated": "2026-12-06",
+      "last_updated": "2026-12-07",
       "events": [
+        {
+          "date": "2026-12-07",
+          "text": "An FT poll shows economists expect back-to-back Fed rate rises, with policymakers looking past market volatility to persistently high inflation.",
+          "url": "https://www.ft.com/content/26ce9b75-1a84-4039-9ec7-9eea51f7d7b6?syn-25a6b1a6=1"
+        },
         {
           "date": "2026-12-06",
           "text": "Trump blames the Fed for a 'dead' housing market and demands an immediate major rate cut before Wednesday's meeting, The Hill and Al Jazeera report.",
@@ -379,11 +389,6 @@
           "date": "2026-11-03",
           "text": "September job openings rise to 7.52 million, above the 7.15 million consensus, ahead of the payrolls report.",
           "url": "https://www.cnbc.com/2026/11/03/job-openings-posted-big-september-gain-in-positive-sign-for-labor-market-ahead-of-payrolls-report.html"
-        },
-        {
-          "date": "2026-11-01",
-          "text": "NPR: GDP growth is up but so are prices; interest rates are staying the same for now, with midterms ahead.",
-          "url": "https://www.npr.org/2026/10/31/nx-s-6022285/mixed-economic-forecast-weighs-heavy-ahead-of-midterms"
         }
       ]
     },
@@ -500,11 +505,16 @@
     {
       "id": "sl-us-iran-war",
       "title": "US-Iran war and oil prices",
-      "summary": "CENTCOM says the F-16 downed near Hormuz was hit by another US aircraft through incorrect targeting. The US disabled a tanker trying to break its blockade. Houthis hit a Riyadh skyscraper; CIA chief says Iran will lose all oil revenue by year-end.",
+      "summary": "CENTCOM says the F-16 downed near Hormuz was hit by another US aircraft through incorrect targeting. The US disabled a tanker trying to break its blockade. Houthis hit a Riyadh skyscraper and a Saudi island power plant; CIA chief says Iran will lose all oil revenue by year-end.",
       "status": "active",
       "first_seen": "2026-10-16",
-      "last_updated": "2026-12-06",
+      "last_updated": "2026-12-07",
       "events": [
+        {
+          "date": "2026-12-07",
+          "text": "Houthis strike Riyadh's Al Faisaliah Tower and a power plant on Farasan Island, officials say, escalating repeated attacks on Saudi Arabia, the Guardian reports.",
+          "url": "https://www.theguardian.com/world/2026/dec/07/houthis-drone-strike-al-faisaliah-tower-riyadh-farasan-island-power-plant-saudi-arabia"
+        },
         {
           "date": "2026-12-06",
           "text": "US Central Command says it disabled a commercial tanker in the Gulf of Oman that tried to break the Iran blockade, The Hill reports.",
@@ -599,11 +609,6 @@
           "date": "2026-12-02",
           "text": "Senate Democrats propose Iran war funding restrictions in the stopgap spending bill; Treasury says its sanctions campaign is squeezing Iran.",
           "url": "https://breakingdefense.com/2026/12/senate-democrats-propose-adding-iran-war-funding-restrictions-to-cr/"
-        },
-        {
-          "date": "2026-12-01",
-          "text": "A Houthi strike across the Saudi border reportedly kills 60 Yemeni soldiers, the Guardian reports; Qatar says it is trying to revive US-Iran talks.",
-          "url": "https://www.theguardian.com/world/2026/dec/01/houthi-strike-saudi-arabia-reportedly-kills-yemeni-soldiers"
         }
       ]
     },
@@ -660,11 +665,16 @@
     {
       "id": "sl-israel-election",
       "title": "Israel election deadlock",
-      "summary": "Gadi Eisenkot announced Dec. 6 he has formed a government to replace Netanyahu and will seek a Knesset confidence vote within days. Ultra-Orthodox talks had been unresolved hours earlier.",
+      "summary": "Gadi Eisenkot announced Dec. 6 he has formed an emergency government to replace Netanyahu and will seek a Knesset confidence vote within days, while continuing talks to broaden the coalition. Ben-Gvir accuses him of joining 'terror supporters'.",
       "status": "active",
       "first_seen": "2026-11-01",
-      "last_updated": "2026-12-06",
+      "last_updated": "2026-12-07",
       "events": [
+        {
+          "date": "2026-12-07",
+          "text": "BBC reports Eisenkot says he had no choice but to form an 'emergency government' before continuing talks to broaden his coalition.",
+          "url": "https://www.bbc.co.uk/news/articles/c6z9d0gqe2pno?at_medium=RSS&at_campaign=rss"
+        },
         {
           "date": "2026-12-06",
           "text": "Eisenkot announces he has formed a new government and will seek a Knesset confidence vote within days, Axios and Al Jazeera report.",
@@ -754,22 +764,22 @@
           "date": "2026-11-04",
           "text": "President Herzog begins consultations with parties and warns not every promise can be fulfilled if they want to avoid another election.",
           "url": "https://www.bbc.co.uk/news/articles/c6z98z5z91ppo?at_medium=RSS&at_campaign=rss"
-        },
-        {
-          "date": "2026-11-01",
-          "text": "Israel's election body says the deadlocked result will stand even if foreign-interference claims are proven, as Netanyahu alleges the election was 'stolen'.",
-          "url": "https://www.aljazeera.com/news/2026/11/2/israeli-officials-say-results-stand-as-netanyahu-claims-election-stolen?traffic_source=rss"
         }
       ]
     },
     {
       "id": "sl-nvidia-huang",
       "title": "Nvidia CEO Huang spy scandal",
-      "summary": "Attorney General Blanche says DOJ has no evidence Nvidia or Huang broke the law, though an investigation continues. Nvidia delayed its filing citing control weaknesses. Huang testifies to House Intelligence next week; Lutnick testifies Dec. 17. Rubio reportedly sides with China hawks.",
+      "summary": "CBS reports DOJ is investigating Alice Huang over possible foreign-agent violations. Attorney General Blanche says DOJ has no evidence Nvidia or Huang broke the law, though a probe continues. Nvidia delayed its filing; Huang testifies to House Intelligence next week; Lutnick Dec. 17.",
       "status": "active",
       "first_seen": "2026-11-08",
-      "last_updated": "2026-12-06",
+      "last_updated": "2026-12-07",
       "events": [
+        {
+          "date": "2026-12-07",
+          "text": "CBS reports the Justice Department is investigating former Megaspeed executive Alice Huang over possible foreign-agent violations, CNBC reports.",
+          "url": "https://www.cnbc.com/2026/12/07/doj-alice-huang-nvidia-ai-security.html"
+        },
         {
           "date": "2026-12-06",
           "text": "The Hill reports Rubio, who commissioned the memo alerting Trump, is aligning quietly with China hawks as the affair divides Trump and congressional Republicans.",
@@ -859,22 +869,22 @@
           "date": "2026-12-02",
           "text": "Commerce Secretary Lutnick agrees to a rescheduled Senate Banking hearing after Sen. Tim Scott threatened a subpoena.",
           "url": "https://thehill.com/homenews/senate/6253104-lutnick-reverses-decision-to-pull-out-of-senate-hearing/"
-        },
-        {
-          "date": "2026-12-01",
-          "text": "Huang tells House committees in closed-door testimony he did not believe Alice Huang was a Chinese spy and did not give her sensitive information.",
-          "url": "https://www.cnbc.com/2026/12/01/nvidia-jensen-huang-congress-china-testimony.html"
         }
       ]
     },
     {
       "id": "sl-anthropic-pacing",
       "title": "Anthropic delays model, urges AI limits",
-      "summary": "OpenAI and Anthropic say the cryptography weaknesses they found are not an immediate threat and they are speeding safeguards. Axios reports months of private talks with the administration and NSA. Bitcoin fell below $41,000. Anthropic delayed its next model's pretraining to at least January.",
+      "summary": "OpenAI and Anthropic say the cryptography weaknesses they found are not an immediate threat and they are speeding safeguards. Axios reports months of private talks with the administration and NSA. Bitcoin fell below $41,000. Bloomberg reports growing alarm over post-quantum cryptography.",
       "status": "active",
       "first_seen": "2026-11-30",
-      "last_updated": "2026-12-06",
+      "last_updated": "2026-12-07",
       "events": [
+        {
+          "date": "2026-12-07",
+          "text": "Bloomberg explains why warnings about post-quantum cryptography are growing after the NSA said AI labs flagged encryption vulnerabilities.",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-07/why-everyone-is-sounding-the-alarm-about-post-quantum-cryptography"
+        },
         {
           "date": "2026-12-06",
           "text": "Axios reports the encryption warning grew from months of private talks between the administration and frontier labs; CNBC says OpenAI and Anthropic are speeding safeguards.",

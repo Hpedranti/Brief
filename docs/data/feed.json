@@ -1,13 +1,7 @@
 {
   "version": 2,
-  "updated_at": "2026-12-07T01:01:10Z",
+  "updated_at": "2026-12-07T09:30:34Z",
   "drops": [
-    {
-      "id": "2026-12-04T21",
-      "at": "2026-12-04T21:23:40Z",
-      "model": "claude-sonnet-5-5",
-      "count": 46
-    },
     {
       "id": "2026-12-05T01",
       "at": "2026-12-05T01:35:42Z",
@@ -37,1500 +31,15 @@
       "at": "2026-12-07T01:01:10Z",
       "model": "claude-sonnet-5-5",
       "count": 22
+    },
+    {
+      "id": "2026-12-07T09",
+      "at": "2026-12-07T09:30:34Z",
+      "model": "claude-sonnet-5-5",
+      "count": 32
     }
   ],
   "cards": [
-    {
-      "id": "2026-12-04T21-c01",
-      "drop": "2026-12-04T21",
-      "headline": "US employers cut 6,000 jobs in November; unemployment falls to 4.0%",
-      "summary": "The Labor Department's report showed payrolls fell by 6,000 in November, against economists' expectations of roughly 86,000 to 90,000 gains. The unemployment rate edged lower to 4.0%. The report landed days before the Fed's Dec. 9 meeting.",
-      "why_it_matters": "A job loss complicates the Fed's expected rate hike and bears on mortgage, loan and savings rates.",
-      "region": "US",
-      "topics": [
-        "jobs-labor",
-        "economy",
-        "fed-rates"
-      ],
-      "entities": [
-        "Federal Reserve",
-        "Labor Department"
-      ],
-      "importance": 5,
-      "follows": "2026-12-04T01-c12",
-      "storyline_id": "sl-fed-warsh",
-      "published_at": "2026-12-04T14:59:42.000Z",
-      "sources": [
-        {
-          "outlet": "CNBC",
-          "title": "Jobs market hits the brakes with 'shocking' 6,000 drop in November, clouding the picture for the Fed",
-          "url": "https://www.cnbc.com/2026/12/04/jobs-report-november-2026-.html"
-        },
-        {
-          "outlet": "BBC",
-          "title": "Surprise 6,000 fall in US jobs in November ahead of Fed rate decision",
-          "url": "https://www.bbc.co.uk/news/articles/c5y4jgzp8n3mo?at_medium=RSS&at_campaign=rss"
-        },
-        {
-          "outlet": "Financial Times",
-          "title": "US economy unexpectedly loses 6,000 jobs in November",
-          "url": "https://www.ft.com/content/6d88cf08-9b7b-419e-b8f9-dab49c6552ba?syn-25a6b1a6=1"
-        }
-      ],
-      "has_article": true
-    },
-    {
-      "id": "2026-12-04T21-c02",
-      "drop": "2026-12-04T21",
-      "headline": "Treasuries rally as traders pare Fed hike bets after weak jobs data",
-      "summary": "Treasuries gained after the payrolls miss led traders to trim bets on how aggressively the Fed will tighten into next year. MarketWatch quotes one portfolio manager saying the stock selloff does some of the Fed's tightening, while a soft payroll number does not.",
-      "why_it_matters": "Falling yields can ease pressure on mortgage and borrowing costs, though inflation remains the Fed's stated concern.",
-      "region": "US",
-      "topics": [
-        "markets",
-        "fed-rates"
-      ],
-      "entities": [
-        "Federal Reserve"
-      ],
-      "importance": 3,
-      "follows": null,
-      "storyline_id": "sl-fed-warsh",
-      "published_at": "2026-12-04T13:40:04.000Z",
-      "sources": [
-        {
-          "outlet": "Bloomberg",
-          "title": "Treasuries Rally as Traders Pare Fed-Hike Bets on Weak Jobs Data",
-          "url": "https://www.bloomberg.com/news/articles/2026-12-04/treasuries-rise-after-weak-jobs-report-pares-fed-rate-hike-bets"
-        },
-        {
-          "outlet": "MarketWatch",
-          "title": "Treasury yields are falling Friday, but don’t blame the ugly jobs report",
-          "url": "https://www.marketwatch.com/story/treasury-yields-are-falling-friday-but-dont-blame-the-ugly-jobs-report-c0a06f11?mod=mw_rss_topstories"
-        }
-      ],
-      "has_article": false
-    },
-    {
-      "id": "2026-12-04T21-c03",
-      "drop": "2026-12-04T21",
-      "headline": "Nvidia and AI stocks slide on OpenAI revenue report and filing worries",
-      "summary": "Nvidia shares fell the most in two weeks, along with neocloud and chip stocks, after the WSJ reported OpenAI is behind its internal fourth-quarter revenue targets. Semafor reported Nvidia may be late with its quarterly 10-Q filing.",
-      "why_it_matters": "AI spending supports a large share of the S&P 500, so doubts about OpenAI's growth reach retirement accounts.",
-      "region": "US",
-      "topics": [
-        "markets",
-        "ai",
-        "chips"
-      ],
-      "entities": [
-        "Nvidia",
-        "OpenAI",
-        "Oracle"
-      ],
-      "importance": 4,
-      "follows": null,
-      "storyline_id": "sl-ai-debt-selloff",
-      "published_at": "2026-12-04T16:10:06.000Z",
-      "sources": [
-        {
-          "outlet": "CNBC",
-          "title": "Neoclouds, chip stocks plunge as WSJ reports OpenAI fourth-quarter revenue weakness",
-          "url": "https://www.cnbc.com/2026/12/04/openai-revenue-target-wsj.html"
-        },
-        {
-          "outlet": "Bloomberg",
-          "title": "Nvidia Slides After OpenAI Fears, Slow 10-Q Add to Anxiety",
-          "url": "https://www.bloomberg.com/news/articles/2026-12-04/nvidia-slides-after-openai-fears-slow-10-q-weigh-on-investors"
-        },
-        {
-          "outlet": "BBC",
-          "title": "Nvidia shares tumble and US markets slide on ongoing AI concerns",
-          "url": "https://www.bbc.co.uk/news/articles/cqgm340l8x41o?at_medium=RSS&at_campaign=rss"
-        }
-      ],
-      "has_article": true
-    },
-    {
-      "id": "2026-12-04T21-c04",
-      "drop": "2026-12-04T21",
-      "headline": "Oracle heads for worst year since 2001 as OpenAI doubts weigh on debt",
-      "summary": "Oracle shares are sinking toward their worst year since 2001, MarketWatch reports, as fresh questions about OpenAI's growth hang over the stock and credit markets. Bloomberg separately flags a liquidity squeeze in AI-linked credit.",
-      "why_it_matters": "Stress in AI-related debt could spread to broader credit markets and investor portfolios.",
-      "region": "US",
-      "topics": [
-        "markets",
-        "big-tech"
-      ],
-      "entities": [
-        "Oracle",
-        "OpenAI"
-      ],
-      "importance": 3,
-      "follows": null,
-      "storyline_id": "sl-ai-debt-selloff",
-      "published_at": "2026-12-04T19:30:01.000Z",
-      "sources": [
-        {
-          "outlet": "MarketWatch",
-          "title": "Oracle shares sink toward their worst year since 2001 as debt fears mount",
-          "url": "https://www.marketwatch.com/story/oracle-shares-sink-toward-their-worst-year-since-2001-as-debt-fears-mount-caa58e20?mod=mw_rss_topstories"
-        },
-        {
-          "outlet": "Bloomberg",
-          "title": "The Liquidity Crunch Comes for the AI Trade",
-          "url": "https://www.bloomberg.com/news/newsletters/2026-12-04/the-liquidity-crunch-comes-for-the-ai-trade"
-        }
-      ],
-      "has_article": false
-    },
-    {
-      "id": "2026-12-04T21-c05",
-      "drop": "2026-12-04T21",
-      "headline": "Bitcoin falls below $50,000 for first time in two years on encryption fears",
-      "summary": "Bitcoin dropped below $48,000 on fears AI could break its cryptography, per Bloomberg. Glassnode data cited by CNBC show Thursday was the largest capitulation day ever, with holders realizing $4 billion in losses.",
-      "why_it_matters": "The slide hits crypto holders and companies with bitcoin exposure, and highlights the push for quantum-resistant security.",
-      "region": "Global",
-      "topics": [
-        "markets",
-        "cybersecurity"
-      ],
-      "entities": [
-        "Bitcoin",
-        "Glassnode"
-      ],
-      "importance": 4,
-      "follows": "2026-12-03T15-c03",
-      "storyline_id": "sl-anthropic-pacing",
-      "published_at": "2026-12-04T18:03:45.000Z",
-      "sources": [
-        {
-          "outlet": "Bloomberg",
-          "title": "Bitcoin Tumbles Below $48,000 on AI-Driven Encryption Fears",
-          "url": "https://www.bloomberg.com/news/articles/2026-12-04/bitcoin-slides-below-50-000-on-ai-driven-encryption-fears"
-        },
-        {
-          "outlet": "CNBC",
-          "title": "Bitcoin drops below $50,000 for the first time in 2 years on fears AI will crack its encryption",
-          "url": "https://www.cnbc.com/2026/12/04/bitcoin-price-today-quantum-fears.html"
-        },
-        {
-          "outlet": "Financial Times",
-          "title": "Bitcoin plunges below $50,000 on fears AI could crack its security",
-          "url": "https://www.ft.com/content/3e510b20-6ac5-4051-878b-f6c85515e5ac?syn-25a6b1a6=1"
-        }
-      ],
-      "has_article": true
-    },
-    {
-      "id": "2026-12-04T21-c06",
-      "drop": "2026-12-04T21",
-      "headline": "Chrome to stop trusting popular HTTPS certificates in March",
-      "summary": "Google is accelerating its move to post-quantum HTTPS, Ars Technica reports, with Chrome set to stop trusting widely used certificates in March.",
-      "why_it_matters": "Websites relying on those certificates will need upgrades to avoid browser warnings for users.",
-      "region": "Global",
-      "topics": [
-        "cybersecurity",
-        "big-tech"
-      ],
-      "entities": [
-        "Google",
-        "Chrome"
-      ],
-      "importance": 2,
-      "follows": null,
-      "storyline_id": "sl-anthropic-pacing",
-      "published_at": "2026-12-04T20:09:20.000Z",
-      "sources": [
-        {
-          "outlet": "Ars Technica",
-          "title": "Chrome will stop trusting popular HTTPS certificates in March",
-          "url": "https://arstechnica.com/security/2026/12/chrome-will-stop-trusting-popular-https-certificates-in-march/"
-        }
-      ],
-      "has_article": true
-    },
-    {
-      "id": "2026-12-04T21-c07",
-      "drop": "2026-12-04T21",
-      "headline": "Trump defends Huang, says he saw 'nothing criminal' in hearings",
-      "summary": "Trump told reporters he came away from Huang's Senate testimony seeing nothing criminal, called chips a powerful weapon and said Huang must be protected. Axios reports GOP allies privately fear impeachment fights; BBC notes his stance is out of step with many Republicans.",
-      "why_it_matters": "Division between Trump and congressional Republicans over Nvidia and China may shape export controls and oversight.",
-      "region": "US",
-      "topics": [
-        "us-politics",
-        "chips",
-        "china"
-      ],
-      "entities": [
-        "Donald Trump",
-        "Jensen Huang",
-        "Nvidia"
-      ],
-      "importance": 4,
-      "follows": "2026-12-04T01-c01",
-      "storyline_id": "sl-nvidia-huang",
-      "published_at": "2026-12-04T10:49:09.000Z",
-      "sources": [
-        {
-          "outlet": "BBC",
-          "title": "Trump defends Jensen Huang day after Nvidia CEO's grilling in Congress",
-          "url": "https://www.bbc.co.uk/news/articles/cm4gn0k3yl1do?at_medium=RSS&at_campaign=rss"
-        },
-        {
-          "outlet": "Axios",
-          "title": "Trump's Nvidia defense has his GOP allies privately fearing impeachment",
-          "url": "https://www.axios.com/2026/12/04/trump-nvidia-impeachment-jensen-huang"
-        },
-        {
-          "outlet": "The Verge",
-          "title": "Trump is flip-flopping on Jensen Huang — or is he?",
-          "url": "https://www.theverge.com/policy/1050553/trump-jensen-huang-testimony-babe-ruth"
-        }
-      ],
-      "has_article": true
-    },
-    {
-      "id": "2026-12-04T21-c08",
-      "drop": "2026-12-04T21",
-      "headline": "Senate Banking subpoenas Lutnick; Commerce members want in on Dec. 17 hearing",
-      "summary": "Senate Banking subpoenaed Commerce Secretary Lutnick to ensure he appears Dec. 17. Several Commerce Committee members want to join. Axios reports some Republicans are open to removing him; Trump praised Lutnick at the TSMC event.",
-      "why_it_matters": "A Cabinet official's handling of chip-smuggling warnings is drawing scrutiny from both parties.",
-      "region": "US",
-      "topics": [
-        "us-politics",
-        "chips",
-        "policy-regulation"
-      ],
-      "entities": [
-        "Howard Lutnick",
-        "Senate Banking Committee",
-        "Nvidia"
-      ],
-      "importance": 3,
-      "follows": "2026-12-04T01-c02",
-      "storyline_id": "sl-nvidia-huang",
-      "published_at": "2026-12-04T10:00:04.000Z",
-      "sources": [
-        {
-          "outlet": "The Hill",
-          "title": "Senate Commerce members push to join Lutnick hearing",
-          "url": "https://thehill.com/homenews/senate/6260059-senate-commerce-banking-lutnick-nvidia-hearing/"
-        },
-        {
-          "outlet": "Axios",
-          "title": "GOP \"hunger\" to remove Lutnick rises in the Senate",
-          "url": "https://www.axios.com/2026/12/04/senate-republicans-lutnick-nvidia-remove"
-        },
-        {
-          "outlet": "Washington Examiner",
-          "title": "Lutnick stands by Trump’s side at TSMC groundbreaking event in Arizona",
-          "url": "https://www.washingtonexaminer.com/news/white-house/4823814/howard-lutnick-attends-trump-tsmc-groundbreaking-ceremony-arizona/"
-        }
-      ],
-      "has_article": false
-    },
-    {
-      "id": "2026-12-04T21-c09",
-      "drop": "2026-12-04T21",
-      "headline": "TSMC raises Arizona investment to $365 billion at Trump-attended groundbreaking",
-      "summary": "Trump and Lutnick spoke at a groundbreaking for TSMC's Arizona expansion after the company added $100 billion, bringing its US investment to $365 billion. The White House says the project would support more than 21,000 direct and indirect jobs.",
-      "why_it_matters": "Domestic chipmaking affects supply security and local jobs, as scrutiny of chip exports intensifies.",
-      "region": "US",
-      "topics": [
-        "chips",
-        "trade",
-        "economy"
-      ],
-      "entities": [
-        "TSMC",
-        "Donald Trump",
-        "Howard Lutnick"
-      ],
-      "importance": 4,
-      "follows": null,
-      "storyline_id": null,
-      "published_at": "2026-12-04T19:09:19.000Z",
-      "sources": [
-        {
-          "outlet": "CNBC",
-          "title": "TSMC adds $100 billion to Arizona chipmaking buildout ahead of Trump speech",
-          "url": "https://www.cnbc.com/2026/12/04/tsmc-arizona-groundbreaking-trump-su.html"
-        },
-        {
-          "outlet": "The Hill",
-          "title": "Watch: Trump helps break ground on Arizona chip factory",
-          "url": "https://thehill.com/homenews/administration/6259996-watch-live-donald-trump-arizona-groundbreaking-semiconductor-factory/"
-        }
-      ],
-      "has_article": true
-    },
-    {
-      "id": "2026-12-04T21-c10",
-      "drop": "2026-12-04T21",
-      "headline": "Bolton sentenced to six months in prison for retaining classified material",
-      "summary": "A federal judge sentenced John Bolton to six months for retaining national defense information in diary entries shared with family. Prosecutors had sought five years, the FT reports. Trump welcomed the sentence; Bolton pleaded guilty in June.",
-      "why_it_matters": "The case involves a former national security adviser and a prominent critic of the president, and tests handling of classified material.",
-      "region": "US",
-      "topics": [
-        "crime-justice",
-        "courts",
-        "us-politics"
-      ],
-      "entities": [
-        "John Bolton",
-        "Donald Trump"
-      ],
-      "importance": 4,
-      "follows": "2026-12-04T01-c29",
-      "storyline_id": null,
-      "published_at": "2026-12-04T18:36:42.000Z",
-      "sources": [
-        {
-          "outlet": "NPR",
-          "title": "John Bolton sentenced to 6 months in prison over sharing classified materials",
-          "url": "https://www.npr.org/2026/12/04/nx-s1-6065515/john-bolton-sentenced-prison-classified-material"
-        },
-        {
-          "outlet": "The Hill",
-          "title": "Trump reacts to 'sleazebag' Bolton's sentence: 'This is what should happen'",
-          "url": "https://thehill.com/regulation/court-battles/6260107-donald-trump-john-bolton-sentencing-reaction/"
-        },
-        {
-          "outlet": "Financial Times",
-          "title": "John Bolton sentenced to six months in prison for mishandling classified documents",
-          "url": "https://www.ft.com/content/6fd7b7de-ee44-46da-959e-6ba98f758aa0?syn-25a6b1a6=1"
-        }
-      ],
-      "has_article": false
-    },
-    {
-      "id": "2026-12-04T21-c11",
-      "drop": "2026-12-04T21",
-      "headline": "Supreme Court declines to halt Fort Hood shooter's execution",
-      "summary": "The Supreme Court refused to stop Nidal Hasan's execution by firing squad, set for Saturday at Fort Hood. He killed 13 people in 2009. It would be the first US military execution since 1961.",
-      "why_it_matters": "It would mark a rare military execution, ending a long-delayed case.",
-      "region": "US",
-      "topics": [
-        "courts",
-        "crime-justice"
-      ],
-      "entities": [
-        "Nidal Hasan",
-        "Supreme Court"
-      ],
-      "importance": 4,
-      "follows": "2026-12-03T15-c19",
-      "storyline_id": null,
-      "published_at": "2026-12-04T19:43:17.000Z",
-      "sources": [
-        {
-          "outlet": "Axios",
-          "title": "Supreme Court clears way for first U.S. military execution in 65 years",
-          "url": "https://www.axios.com/2026/12/04/supreme-court-fort-hood-execution-nidal-hasan"
-        },
-        {
-          "outlet": "NPR",
-          "title": "Supreme Court upholds execution of Nidal Hasan, Fort Hood shooter",
-          "url": "https://www.npr.org/2026/12/04/nx-s1-6063981/fort-hood-execution-nidal-hasan-scotus"
-        },
-        {
-          "outlet": "BBC",
-          "title": "US Supreme Court will not stop Fort Hood attacker's execution",
-          "url": "https://www.bbc.co.uk/news/articles/ckr5g7840j06o?at_medium=RSS&at_campaign=rss"
-        }
-      ],
-      "has_article": true
-    },
-    {
-      "id": "2026-12-04T21-c12",
-      "drop": "2026-12-04T21",
-      "headline": "Judge lets Kennedy Center close for renovation but blocks renaming",
-      "summary": "Judge Christopher Cooper lifted an injunction so the administration can close the Kennedy Center for a planned two-year renovation, but upheld the block on adding Trump's name. Trump called the order a big win.",
-      "why_it_matters": "A major national arts venue will go dark for two years while the naming dispute continues.",
-      "region": "US",
-      "topics": [
-        "courts",
-        "policy-regulation",
-        "culture-sports"
-      ],
-      "entities": [
-        "Kennedy Center",
-        "Donald Trump",
-        "Christopher Cooper"
-      ],
-      "importance": 3,
-      "follows": null,
-      "storyline_id": null,
-      "published_at": "2026-12-04T18:53:21.000Z",
-      "sources": [
-        {
-          "outlet": "Axios",
-          "title": "Trump can proceed with Kennedy Center closure — but not its renaming",
-          "url": "https://www.axios.com/2026/12/04/trump-kennedy-center-two-year-closure"
-        },
-        {
-          "outlet": "Al Jazeera",
-          "title": "US judge says Kennedy Center can close in bump for Trump",
-          "url": "https://www.aljazeera.com/news/2026/12/4/us-judge-says-kennedy-center-can-close-in-bump-for-trump?traffic_source=rss"
-        },
-        {
-          "outlet": "Washington Examiner",
-          "title": "Judge permits Kennedy Center closure for renovation project",
-          "url": "https://www.washingtonexaminer.com/news/justice/4823471/judge-christopher-cooper-permits-kennedy-center-closure-renovations/"
-        }
-      ],
-      "has_article": true
-    },
-    {
-      "id": "2026-12-04T21-c13",
-      "drop": "2026-12-04T21",
-      "headline": "Judge blocks Trump's planned 250-foot arch near Arlington cemetery",
-      "summary": "Judge Tanya Chutkan blocked construction of the triumphal arch near Arlington National Cemetery, finding the project likely unlawful, Fox News reports.",
-      "why_it_matters": "The ruling halts a signature presidential building project on national land.",
-      "region": "US",
-      "topics": [
-        "courts",
-        "policy-regulation"
-      ],
-      "entities": [
-        "Tanya Chutkan",
-        "Donald Trump"
-      ],
-      "importance": 3,
-      "follows": null,
-      "storyline_id": null,
-      "published_at": "2026-12-04T10:42:33.000Z",
-      "sources": [
-        {
-          "outlet": "Fox News",
-          "title": "Judge blocks Trump's massive triumphal arch, says project likely violates federal law",
-          "url": "https://www.foxnews.com/politics/judge-blocks-trumps-massive-triumphal-arch-says-project-likely-violates-federal-law"
-        }
-      ],
-      "has_article": true
-    },
-    {
-      "id": "2026-12-04T21-c14",
-      "drop": "2026-12-04T21",
-      "headline": "Russia summons UK and French envoys over alleged Burnham-Macron call",
-      "summary": "Moscow summoned both ambassadors over a purported leaked call about seizing Kaliningrad and threatened retaliation. Burnham and Macron jointly called it crude disinformation and said no such call occurred. Their governments called the claims a new low.",
-      "why_it_matters": "The dispute raises tensions between Russia and two NATO allies amid a war in Ukraine.",
-      "region": "Europe",
-      "topics": [
-        "geopolitics",
-        "europe"
-      ],
-      "entities": [
-        "Russia",
-        "Andy Burnham",
-        "Emmanuel Macron"
-      ],
-      "importance": 3,
-      "follows": "2026-12-03T20-c09",
-      "storyline_id": null,
-      "published_at": "2026-12-04T17:04:25.000Z",
-      "sources": [
-        {
-          "outlet": "BBC",
-          "title": "Russia's claims of Burnham-Macron call 'a new low', say UK and France",
-          "url": "https://www.bbc.co.uk/news/articles/ck987p066nllo?at_medium=RSS&at_campaign=rss"
-        },
-        {
-          "outlet": "The Guardian",
-          "title": "Burnham and Macron rebuke Russia’s ‘crude disinformation’ over supposed Kaliningrad plot",
-          "url": "https://www.theguardian.com/world/2026/dec/04/burnham-and-macron-rebuke-russia-for-crude-disinformation-over-supposed-kaliningrad-plot"
-        },
-        {
-          "outlet": "Financial Times",
-          "title": "Moscow summons UK and French envoys over alleged Macron-Burnham call",
-          "url": "https://www.ft.com/content/31220187-0c67-42e1-9c89-1e60438af139?syn-25a6b1a6=1"
-        }
-      ],
-      "has_article": true
-    },
-    {
-      "id": "2026-12-04T21-c15",
-      "drop": "2026-12-04T21",
-      "headline": "Five killed in fire at Russian nuclear research centre in Sarov",
-      "summary": "Five people died in an emergency at a nuclear weapons research facility in the Nizhny Novgorod region. Officials say there is no threat to the public or environment.",
-      "why_it_matters": "Accidents at nuclear weapons sites draw international attention, though officials report no radiation risk.",
-      "region": "Europe",
-      "topics": [
-        "geopolitics",
-        "science"
-      ],
-      "entities": [
-        "Russia",
-        "Sarov"
-      ],
-      "importance": 3,
-      "follows": null,
-      "storyline_id": null,
-      "published_at": "2026-12-04T16:07:39.000Z",
-      "sources": [
-        {
-          "outlet": "BBC",
-          "title": "Five killed in explosion at Russian nuclear centre, officials say",
-          "url": "https://www.bbc.co.uk/news/articles/c8zx9325q13eo?at_medium=RSS&at_campaign=rss"
-        },
-        {
-          "outlet": "The Guardian",
-          "title": "Five killed in fire at Russian nuclear research centre",
-          "url": "https://www.theguardian.com/world/2026/dec/04/russian-nuclear-research-centre-serious-incident"
-        }
-      ],
-      "has_article": true
-    },
-    {
-      "id": "2026-12-04T21-c16",
-      "drop": "2026-12-04T21",
-      "headline": "Vance meets Qatari and Emirati officials on Iran outreach",
-      "summary": "Vice President Vance met senior Qatari and Emirati officials at the White House to coordinate channels to Iran, Axios reports. Iran's president said Tehran welcomes talks as the US blockade and strikes continue; no significant negotiations are under way.",
-      "why_it_matters": "Diplomacy could affect the Iran war, oil prices and US troop safety.",
-      "region": "Middle East",
-      "topics": [
-        "middle-east",
-        "geopolitics",
-        "war-conflict"
-      ],
-      "entities": [
-        "JD Vance",
-        "Iran",
-        "Qatar",
-        "Masoud Pezeshkian"
-      ],
-      "importance": 4,
-      "follows": null,
-      "storyline_id": "sl-us-iran-war",
-      "published_at": "2026-12-04T18:14:09.000Z",
-      "sources": [
-        {
-          "outlet": "Axios",
-          "title": "Scoop: Vance meets Qatari, Emirati officials to coordinate Iran outreach",
-          "url": "https://www.axios.com/2026/12/04/vance-qatar-uae-mediate-iran-war"
-        },
-        {
-          "outlet": "Fox News",
-          "title": "Iranian president says Tehran welcomes US talks, wants peaceful resolution to months of fighting",
-          "url": "https://www.foxnews.com/politics/iranian-president-says-tehran-welcomes-us-talks-wants-peaceful-resolution-months-fighting"
-        }
-      ],
-      "has_article": false
-    },
-    {
-      "id": "2026-12-04T21-c17",
-      "drop": "2026-12-04T21",
-      "headline": "Allies vow tougher clampdown on Russia's shadow fleet",
-      "summary": "After a Paris meeting, Ukraine's Western allies pledged stricter inspections, sanctions and interdictions of oil tankers used by Russia.",
-      "why_it_matters": "Shadow fleet curbs target Russian oil revenue and could affect shipping and energy markets.",
-      "region": "Europe",
-      "topics": [
-        "geopolitics",
-        "energy",
-        "war-conflict"
-      ],
-      "entities": [
-        "Russia",
-        "Ukraine"
-      ],
-      "importance": 3,
-      "follows": null,
-      "storyline_id": "sl-ukraine-us-rift",
-      "published_at": "2026-12-04T18:00:30.000Z",
-      "sources": [
-        {
-          "outlet": "Al Jazeera",
-          "title": "Ukraine’s Western allies vow tougher clampdown on Russia’s ‘shadow fleet’",
-          "url": "https://www.aljazeera.com/news/2026/12/4/ukraines-western-allies-vow-tougher-clampdown-on-russias-shadow-fleet?traffic_source=rss"
-        }
-      ],
-      "has_article": true
-    },
-    {
-      "id": "2026-12-04T21-c18",
-      "drop": "2026-12-04T21",
-      "headline": "Eisenkot nears government as Israel coalition talks continue",
-      "summary": "Intense negotiations continue over a coalition led by Gadi Eisenkot to replace Netanyahu. Al Jazeera's report says the effort continues; Axios reports Democrats' Capitol Hill fights over the US-Israel alliance will continue even if Netanyahu is ousted.",
-      "why_it_matters": "A change of government in Israel would affect US policy on Iran, Gaza and the alliance.",
-      "region": "Middle East",
-      "topics": [
-        "middle-east",
-        "geopolitics"
-      ],
-      "entities": [
-        "Gadi Eisenkot",
-        "Benjamin Netanyahu"
-      ],
-      "importance": 3,
-      "follows": "2026-12-03T20-c20",
-      "storyline_id": "sl-israel-election",
-      "published_at": "2026-12-04T03:16:39.000Z",
-      "sources": [
-        {
-          "outlet": "Al Jazeera",
-          "title": "Can Gadi Eisenkot replace Netanyahu as Israel’s leader?",
-          "url": "https://www.aljazeera.com/video/inside-story/2026/12/4/can-gadi-eisenkot-replace-netanyahu-as-israels-leader?traffic_source=rss"
-        },
-        {
-          "outlet": "Axios",
-          "title": "Capitol Hill fights coming for post-Netanyahu Israel",
-          "url": "https://www.axios.com/2026/12/04/democrats-netanyahu-israel-eisenkot-congress"
-        }
-      ],
-      "has_article": false
-    },
-    {
-      "id": "2026-12-04T21-c19",
-      "drop": "2026-12-04T21",
-      "headline": "Planes drop leaflets over Havana calling for free elections",
-      "summary": "Two small planes dropped leaflets over Havana demanding free elections and free speech. President Diaz-Canel called it a counterrevolutionary provocation and condemned an airspace violation; Al Jazeera says the US denies involvement.",
-      "why_it_matters": "The incident could heighten US-Cuba tensions.",
-      "region": "Americas",
-      "topics": [
-        "latin-america",
-        "geopolitics"
-      ],
-      "entities": [
-        "Cuba",
-        "Miguel Diaz-Canel"
-      ],
-      "importance": 2,
-      "follows": null,
-      "storyline_id": null,
-      "published_at": "2026-12-04T17:14:47.000Z",
-      "sources": [
-        {
-          "outlet": "NPR",
-          "title": "Planes drop leaflets over Havana calling for free Cuban elections",
-          "url": "https://www.npr.org/2026/12/04/nx-s1-6065247/planes-drop-leaflets-cuba"
-        },
-        {
-          "outlet": "Al Jazeera",
-          "title": "Jet drops leaflets over Havana that call for free elections in Cuba",
-          "url": "https://www.aljazeera.com/news/2026/12/4/jet-drops-leaflets-over-havana-that-call-for-free-elections-in-cuba?traffic_source=rss"
-        },
-        {
-          "outlet": "BBC",
-          "title": "Cuba condemns plane dropping leaflets for 'violation' of its airspace",
-          "url": "https://www.bbc.co.uk/news/articles/cm894q94xy08o?at_medium=RSS&at_campaign=rss"
-        }
-      ],
-      "has_article": true
-    },
-    {
-      "id": "2026-12-04T21-c20",
-      "drop": "2026-12-04T21",
-      "headline": "China reportedly tested a space-based interceptor",
-      "summary": "A Pentagon spokesperson confirmed the Defense Department is aware of a Chinese space weapons test but gave no other details, Breaking Defense reports.",
-      "why_it_matters": "Space-based interceptors bear on missile defense and the US-China military balance.",
-      "region": "Asia",
-      "topics": [
-        "defense",
-        "china",
-        "space"
-      ],
-      "entities": [
-        "China",
-        "Pentagon"
-      ],
-      "importance": 3,
-      "follows": null,
-      "storyline_id": null,
-      "published_at": "2026-12-04T20:06:30.000Z",
-      "sources": [
-        {
-          "outlet": "Breaking Defense",
-          "title": "China tested a space-based interceptor: Report",
-          "url": "https://breakingdefense.com/2026/12/china-tested-a-space-based-interceptor-report/"
-        }
-      ],
-      "has_article": true
-    },
-    {
-      "id": "2026-12-04T21-c21",
-      "drop": "2026-12-04T21",
-      "headline": "Anthropic and OpenAI said vulnerable to Chinese state hackers",
-      "summary": "Reviews found the labs lack sufficient protection against sophisticated attacks aimed at stealing model weights and sensitive research, the FT reports.",
-      "why_it_matters": "Theft of leading AI models would carry national security and economic consequences.",
-      "region": "US",
-      "topics": [
-        "cybersecurity",
-        "ai",
-        "china"
-      ],
-      "entities": [
-        "Anthropic",
-        "OpenAI",
-        "China"
-      ],
-      "importance": 3,
-      "follows": null,
-      "storyline_id": null,
-      "published_at": "2026-12-04T20:00:08.000Z",
-      "sources": [
-        {
-          "outlet": "Financial Times",
-          "title": "Anthropic and OpenAI systems vulnerable to Chinese state hackers",
-          "url": "https://www.ft.com/content/a44619d4-8c3f-4443-8c36-592be4814df3?syn-25a6b1a6=1"
-        }
-      ],
-      "has_article": false
-    },
-    {
-      "id": "2026-12-04T21-c22",
-      "drop": "2026-12-04T21",
-      "headline": "OpenAI memo tells staff to focus on revenue ahead of 2027 IPO",
-      "summary": "A memo from Greg Brockman tells employees to lean into the pressures of being a public company, Bloomberg and CNBC report, with revenue a 'north star'. OpenAI is also reported behind internal Q4 revenue targets.",
-      "why_it_matters": "OpenAI's finances matter to the AI trade and to the partners and investors tied to it.",
-      "region": "US",
-      "topics": [
-        "ai",
-        "startups-vc",
-        "markets"
-      ],
-      "entities": [
-        "OpenAI",
-        "Greg Brockman"
-      ],
-      "importance": 3,
-      "follows": null,
-      "storyline_id": "sl-ai-debt-selloff",
-      "published_at": "2026-12-04T19:58:43.000Z",
-      "sources": [
-        {
-          "outlet": "CNBC",
-          "title": "OpenAI tells employees it must ‘lean into the pressures’ of being public company",
-          "url": "https://www.cnbc.com/2026/12/04/openai-tells-employees-it-must-lean-into-the-pressures-of-being-public-company.html"
-        },
-        {
-          "outlet": "Bloomberg",
-          "title": "OpenAI Tells Staff to Target Revenue as ‘North Star’ Before IPO",
-          "url": "https://www.bloomberg.com/news/videos/2026-12-04/openai-tells-staff-to-target-revenue-before-ipo-video"
-        }
-      ],
-      "has_article": true
-    },
-    {
-      "id": "2026-12-04T21-c23",
-      "drop": "2026-12-04T21",
-      "headline": "DoorDash discloses data breach by hackers using automated AI tools",
-      "summary": "DoorDash said a November cyberattack exposed users' addresses and contact information. The company said attackers used automated AI tools to access its systems.",
-      "why_it_matters": "Customers may face phishing risks, and the attack shows AI-assisted hacking reaching consumer firms.",
-      "region": "US",
-      "topics": [
-        "cybersecurity",
-        "ai"
-      ],
-      "entities": [
-        "DoorDash"
-      ],
-      "importance": 3,
-      "follows": null,
-      "storyline_id": null,
-      "published_at": "2026-12-04T13:57:34.000Z",
-      "sources": [
-        {
-          "outlet": "The Verge",
-          "title": "DoorDash systems were hacked using ‘automated AI tools’",
-          "url": "https://www.theverge.com/tech/1050304/doordash-november-cyberattack-ai-tools-data-breach"
-        },
-        {
-          "outlet": "The Hill",
-          "title": "DoorDash impacted by an AI cyberattack: Here's what to know",
-          "url": "https://thehill.com/policy/technology/6260030-doordash-ai-cybersecurity-breach-what-to-know/"
-        }
-      ],
-      "has_article": false
-    },
-    {
-      "id": "2026-12-04T21-c24",
-      "drop": "2026-12-04T21",
-      "headline": "OECD raises global growth forecast but warns AI selloff could hurt",
-      "summary": "The OECD lifted its global growth forecast but said inflation, high debt and financial market risks, including an AI selloff, could test an increasingly thin economic cushion.",
-      "why_it_matters": "A sharp AI-driven market drop could slow growth and hit US jobs and savings.",
-      "region": "Global",
-      "topics": [
-        "economy",
-        "markets"
-      ],
-      "entities": [
-        "OECD"
-      ],
-      "importance": 3,
-      "follows": null,
-      "storyline_id": null,
-      "published_at": "2026-12-04T13:57:27.000Z",
-      "sources": [
-        {
-          "outlet": "CNBC",
-          "title": "World economy’s ‘buffers wearing thin’ as OECD warns AI sell-off could hamper global growth",
-          "url": "https://www.cnbc.com/2026/12/04/oecd-growth-forecast-ai-sell-off.html"
-        }
-      ],
-      "has_article": true
-    },
-    {
-      "id": "2026-12-04T21-c25",
-      "drop": "2026-12-04T21",
-      "headline": "Samsung nears $15 billion deal for cooling maker Modexus",
-      "summary": "Samsung Electronics is in advanced talks to buy Modexus Solutions for about $15 billion, according to Bloomberg's sources. It would be South Korea's biggest overseas takeover.",
-      "why_it_matters": "Cooling is a bottleneck for AI data centers, so the deal shows where tech money is moving.",
-      "region": "Asia",
-      "topics": [
-        "markets",
-        "chips",
-        "startups-vc"
-      ],
-      "entities": [
-        "Samsung Electronics",
-        "Modexus Solutions"
-      ],
-      "importance": 2,
-      "follows": null,
-      "storyline_id": null,
-      "published_at": "2026-12-04T21:07:06.000Z",
-      "sources": [
-        {
-          "outlet": "Bloomberg",
-          "title": "Samsung Nears $15 Billion Acquisition of Modexus Solutions",
-          "url": "https://www.bloomberg.com/news/articles/2026-12-04/samsung-is-said-to-near-15-billion-deal-for-modexus-solutions"
-        }
-      ],
-      "has_article": false
-    },
-    {
-      "id": "2026-12-04T21-c26",
-      "drop": "2026-12-04T21",
-      "headline": "SEC charges Kazakh billionaire Turlov with $4 billion fraud",
-      "summary": "The SEC alleges Timur Turlov's Freedom Holding failed to execute trades for millions of shares of US IPO securities, the FT reports.",
-      "why_it_matters": "The case concerns alleged harm to US investors in IPO trading.",
-      "region": "US",
-      "topics": [
-        "crime-justice",
-        "markets"
-      ],
-      "entities": [
-        "Timur Turlov",
-        "Freedom Holding",
-        "SEC"
-      ],
-      "importance": 2,
-      "follows": null,
-      "storyline_id": null,
-      "published_at": "2026-12-04T19:22:10.000Z",
-      "sources": [
-        {
-          "outlet": "Financial Times",
-          "title": "Kazakh billionaire charged with $4bn fraud by SEC",
-          "url": "https://www.ft.com/content/cab52a5f-f4b6-431d-9450-b9fd81d86910?syn-25a6b1a6=1"
-        }
-      ],
-      "has_article": false
-    },
-    {
-      "id": "2026-12-04T21-c27",
-      "drop": "2026-12-04T21",
-      "headline": "Regulators finalize changes to secret CAMELS bank ratings",
-      "summary": "US regulators finalized changes to the confidential CAMELS system used to rate banks, which Bloomberg describes as another win for lenders under Trump.",
-      "why_it_matters": "Looser supervision could change bank risk-taking and lending, with benefits and risks for depositors.",
-      "region": "US",
-      "topics": [
-        "policy-regulation",
-        "markets"
-      ],
-      "entities": [
-        "CAMELS"
-      ],
-      "importance": 2,
-      "follows": null,
-      "storyline_id": null,
-      "published_at": "2026-12-04T20:38:28.000Z",
-      "sources": [
-        {
-          "outlet": "Bloomberg",
-          "title": "Secret CAMELS Bank Rating Changes Finalized by US Regulators",
-          "url": "https://www.bloomberg.com/news/articles/2026-12-04/secret-camels-bank-rating-changes-finalized-by-us-regulators"
-        }
-      ],
-      "has_article": false
-    },
-    {
-      "id": "2026-12-04T21-c28",
-      "drop": "2026-12-04T21",
-      "headline": "Lagarde offered chair of World Economic Forum",
-      "summary": "The World Economic Forum offered its chair role to outgoing ECB President Christine Lagarde. Al Jazeera reports she is set to accept and would likely start in March 2027.",
-      "why_it_matters": "It marks a leadership reset at the Davos organizer as the ECB faces a new chief.",
-      "region": "Europe",
-      "topics": [
-        "economy",
-        "europe"
-      ],
-      "entities": [
-        "Christine Lagarde",
-        "World Economic Forum",
-        "European Central Bank"
-      ],
-      "importance": 2,
-      "follows": null,
-      "storyline_id": null,
-      "published_at": "2026-12-04T17:49:09.000Z",
-      "sources": [
-        {
-          "outlet": "Bloomberg",
-          "title": "World Economic Forum Offers ECB’s Lagarde Role of Chair",
-          "url": "https://www.bloomberg.com/news/articles/2026-12-04/world-economic-forum-offers-ecb-s-lagarde-role-of-chair"
-        },
-        {
-          "outlet": "Al Jazeera",
-          "title": "Outgoing ECB President Lagarde picked to head World Economic Forum",
-          "url": "https://www.aljazeera.com/economy/2026/12/4/outgoing-ecb-president-lagarde-picked-to-head-world-economic-forum?traffic_source=rss"
-        }
-      ],
-      "has_article": true
-    },
-    {
-      "id": "2026-12-04T21-c29",
-      "drop": "2026-12-04T21",
-      "headline": "Musk's 2026 election donations topped $500 million, FEC filings show",
-      "summary": "Elon Musk gave roughly $515 million to keep Republicans in power in 2026, per FEC filings. CNBC says he now questions whether it was worth it, calling it 'pretty foolish'.",
-      "why_it_matters": "The figure shows the scale of private money in US elections.",
-      "region": "US",
-      "topics": [
-        "elections",
-        "us-politics"
-      ],
-      "entities": [
-        "Elon Musk"
-      ],
-      "importance": 3,
-      "follows": null,
-      "storyline_id": "sl-midterms-2026",
-      "published_at": "2026-12-04T17:20:07.000Z",
-      "sources": [
-        {
-          "outlet": "CNBC",
-          "title": "'Pretty foolish': Elon Musk's 2026 election donations topped $500 million, FEC filings reveal",
-          "url": "https://www.cnbc.com/2026/12/04/elon-musk-election-spending-republicans-texas-talarico.html"
-        }
-      ],
-      "has_article": true
-    },
-    {
-      "id": "2026-12-04T21-c30",
-      "drop": "2026-12-04T21",
-      "headline": "Democrats reach 260 House seats, the most in over 30 years",
-      "summary": "Democrat Jake Johnson's recount win in Minnesota over Rep. Brad Finstad gave Democrats 260 House seats, the most in more than three decades, as the final race of the Nov. 3 election was settled.",
-      "why_it_matters": "The margin shapes Democrats' power to investigate and block the administration in the next Congress.",
-      "region": "US",
-      "topics": [
-        "elections",
-        "us-politics"
-      ],
-      "entities": [
-        "Jake Johnson",
-        "Brad Finstad",
-        "House Democrats"
-      ],
-      "importance": 2,
-      "follows": "2026-12-04T01-c05",
-      "storyline_id": "sl-midterms-2026",
-      "published_at": "2026-12-04T14:47:47.000Z",
-      "sources": [
-        {
-          "outlet": "Al Jazeera",
-          "title": "Democrats secure 260 seats in US House – the most in more than 30 years",
-          "url": "https://www.aljazeera.com/news/2026/12/4/democrats-secure-260-seats-in-us-house-the-most-in-more-than-30-years?traffic_source=rss"
-        },
-        {
-          "outlet": "Fox News",
-          "title": "GOP midterm bloodbath deepens as Minnesota House Republican falls",
-          "url": "https://www.foxnews.com/politics/gop-midterm-bloodbath-deepens-minnesota-house-republican-falls"
-        }
-      ],
-      "has_article": true
-    },
-    {
-      "id": "2026-12-04T21-c31",
-      "drop": "2026-12-04T21",
-      "headline": "FDA reportedly discussing splitting MMR vaccine after Trump push",
-      "summary": "Ars Technica reports the FDA is discussing Trump's idea of splitting the MMR vaccine into separate shots. Ars calls the idea rooted in anti-vaccine misinformation; the report is unconfirmed by the agency in the article.",
-      "why_it_matters": "Changes to measles vaccination could affect protection as measles outbreaks continue.",
-      "region": "US",
-      "topics": [
-        "health",
-        "policy-regulation"
-      ],
-      "entities": [
-        "FDA",
-        "Donald Trump"
-      ],
-      "importance": 3,
-      "follows": null,
-      "storyline_id": null,
-      "published_at": "2026-12-04T19:39:23.000Z",
-      "sources": [
-        {
-          "outlet": "Ars Technica",
-          "title": "Trump bafflingly wants MMR vaccine split; FDA is bafflingly pursuing it: Report",
-          "url": "https://arstechnica.com/health/2026/12/report-fda-actually-discussing-trumps-bonkers-idea-to-split-mmr-vaccine/"
-        }
-      ],
-      "has_article": true
-    },
-    {
-      "id": "2026-12-04T21-c32",
-      "drop": "2026-12-04T21",
-      "headline": "FDA approves first drug for CNS lymphoma and Roche's Gazyva for lupus",
-      "summary": "The FDA approved the first drug specifically for primary central nervous system lymphoma, a rare aggressive cancer. It also approved Roche's Gazyva for the most common form of lupus.",
-      "why_it_matters": "New options for patients with rare cancer and a common autoimmune disease.",
-      "region": "US",
-      "topics": [
-        "health",
-        "science"
-      ],
-      "entities": [
-        "FDA",
-        "Roche"
-      ],
-      "importance": 2,
-      "follows": null,
-      "storyline_id": null,
-      "published_at": "2026-12-04T17:11:38.000Z",
-      "sources": [
-        {
-          "outlet": "STAT",
-          "title": "STAT+: FDA approves first drug for CNS lymphoma",
-          "url": "https://www.statnews.com/2026/12/04/biotech-news-fda-approves-first-drug-for-cns-lymphoma/?utm_campaign=rss"
-        },
-        {
-          "outlet": "STAT",
-          "title": "STAT+: Roche wins FDA approval for Gazyva to treat the most common form of lupus",
-          "url": "https://www.statnews.com/2026/12/04/fda-approval-roche-gazyva-new-treatment-lupus-sle/?utm_campaign=rss"
-        }
-      ],
-      "has_article": false
-    },
-    {
-      "id": "2026-12-04T21-c33",
-      "drop": "2026-12-04T21",
-      "headline": "Record-breaking El Niño could push 50 million into food insecurity",
-      "summary": "Ars Technica reports an unprecedented El Niño is worsening the climate picture and could push nearly 50 million more people into food insecurity. Nature says forecasts for 2027 are ominous as global temperatures hit records.",
-      "why_it_matters": "Extreme weather and crop stress can raise food prices and strain aid worldwide.",
-      "region": "Global",
-      "topics": [
-        "climate",
-        "science"
-      ],
-      "entities": [
-        "El Niño"
-      ],
-      "importance": 3,
-      "follows": "2026-12-03T15-c25",
-      "storyline_id": null,
-      "published_at": "2026-12-04T00:00:00.000Z",
-      "sources": [
-        {
-          "outlet": "Ars Technica",
-          "title": "An unprecedented El Niño is making a bad climate situation worse",
-          "url": "https://arstechnica.com/science/2026/12/record-breaking-el-nino-could-wreak-havoc-well-into-2027/"
-        },
-        {
-          "outlet": "Nature",
-          "title": "The super El Niño is peaking — forecasts for 2027 are ominous",
-          "url": "https://www.nature.com/articles/d41586-026-03976-2"
-        }
-      ],
-      "has_article": true
-    },
-    {
-      "id": "2026-12-04T21-c34",
-      "drop": "2026-12-04T21",
-      "headline": "King Charles hosts tech leaders; firms agree to 10 AI principles",
-      "summary": "After meeting the King, tech giants agreed to the Dumfries House Principles, 10 rules focused on responsible, human-centred AI development, the BBC reports.",
-      "why_it_matters": "The voluntary pledge shows growing pressure on AI firms, though it carries no legal force.",
-      "region": "Europe",
-      "topics": [
-        "ai",
-        "policy-regulation"
-      ],
-      "entities": [
-        "King Charles III"
-      ],
-      "importance": 2,
-      "follows": null,
-      "storyline_id": "sl-anthropic-pacing",
-      "published_at": "2026-12-04T17:12:59.000Z",
-      "sources": [
-        {
-          "outlet": "BBC",
-          "title": "Tech giants agree to 10 rules for AI development after meeting with the King",
-          "url": "https://www.bbc.co.uk/news/articles/cq4gnw481y3mo?at_medium=RSS&at_campaign=rss"
-        },
-        {
-          "outlet": "The Guardian",
-          "title": "Last-minute scramble to inject more AI policies into Burnham’s 10-year plan",
-          "url": "https://www.theguardian.com/technology/2026/dec/04/king-charles-little-time-to-lose-make-ai-safe-palace"
-        }
-      ],
-      "has_article": true
-    },
-    {
-      "id": "2026-12-04T21-c35",
-      "drop": "2026-12-04T21",
-      "headline": "Robot-soldier startup Foundation faces turmoil over co-founder suit",
-      "summary": "Ars Technica reports the startup is struggling after a co-founder was fired and payrolls were missed. The co-founder's lawsuit accuses the CEO of being a serial fraudster; the allegation is unproven.",
-      "why_it_matters": "It tests investor appetite for military robotics startups.",
-      "region": "US",
-      "topics": [
-        "robotics",
-        "startups-vc",
-        "defense"
-      ],
-      "entities": [
-        "Foundation"
-      ],
-      "importance": 2,
-      "follows": null,
-      "storyline_id": null,
-      "published_at": "2026-12-04T20:37:49.000Z",
-      "sources": [
-        {
-          "outlet": "Ars Technica",
-          "title": "Robo-soldier startup imploding after co-founder firing, missed payrolls",
-          "url": "https://arstechnica.com/ai/2026/12/robo-soldier-startup-imploding-after-co-founder-firing-missed-payrolls/"
-        }
-      ],
-      "has_article": true
-    },
-    {
-      "id": "2026-12-04T21-c36",
-      "drop": "2026-12-04T21",
-      "headline": "Machina plans AI-powered robotics factory in Huntsville for missile parts",
-      "summary": "Machina will build a robotics factory in Huntsville, Alabama, initially making JASSM cruise missile components, with two more factories to follow, CEO Ed Mehr told Breaking Defense.",
-      "why_it_matters": "It reflects a push to raise US munitions output with automation.",
-      "region": "US",
-      "topics": [
-        "defense",
-        "robotics"
-      ],
-      "entities": [
-        "Machina",
-        "Lockheed Martin"
-      ],
-      "importance": 2,
-      "follows": null,
-      "storyline_id": null,
-      "published_at": "2026-12-04T20:37:00.000Z",
-      "sources": [
-        {
-          "outlet": "Breaking Defense",
-          "title": "Machina plans new AI-powered robotics factory in Huntsville, with two more to follow",
-          "url": "https://breakingdefense.com/2026/12/machina-plans-new-ai-powered-robotics-factory-in-huntsville-with-two-more-to-follow/"
-        }
-      ],
-      "has_article": true
-    },
-    {
-      "id": "2026-12-04T21-c37",
-      "drop": "2026-12-04T21",
-      "headline": "Commission of Fine Arts OKs return of Confederate memorial to Arlington",
-      "summary": "The US Commission of Fine Arts approved returning a Confederate memorial to Arlington National Cemetery, reversing the Defense Department's 2023 removal. The commission said the statue will not be named after its sculptor.",
-      "why_it_matters": "The decision revives a dispute over Confederate symbols on federal land.",
-      "region": "US",
-      "topics": [
-        "policy-regulation",
-        "us-politics",
-        "defense"
-      ],
-      "entities": [
-        "Commission of Fine Arts",
-        "Arlington National Cemetery"
-      ],
-      "importance": 3,
-      "follows": null,
-      "storyline_id": null,
-      "published_at": "2026-12-04T20:57:33.000Z",
-      "sources": [
-        {
-          "outlet": "The Hill",
-          "title": "Commission of Fine Arts OKs return of Confederate memorial to Arlington National Cemetery",
-          "url": "https://thehill.com/homenews/administration/6260367-confederate-memorial-arlington-return/"
-        }
-      ],
-      "has_article": false
-    },
-    {
-      "id": "2026-12-04T21-c38",
-      "drop": "2026-12-04T21",
-      "headline": "Duffy keeps John Wayne's name on FAA charts despite county vote",
-      "summary": "Transportation Secretary Sean Duffy said he directed the FAA to keep John Wayne Airport's name on its charts after Orange County voted to restore the airport's name. Supporters of the removal cite Wayne's past racist comments.",
-      "why_it_matters": "A local naming decision is now a federal-local dispute over symbolism.",
-      "region": "US",
-      "topics": [
-        "policy-regulation",
-        "culture-sports"
-      ],
-      "entities": [
-        "Sean Duffy",
-        "John Wayne Airport",
-        "Orange County"
-      ],
-      "importance": 2,
-      "follows": "2026-12-02T22-c47",
-      "storyline_id": null,
-      "published_at": "2026-12-04T18:30:20.000Z",
-      "sources": [
-        {
-          "outlet": "The Hill",
-          "title": "Duffy to keep John Wayne Airport's name in FAA's system despite removal vote",
-          "url": "https://thehill.com/homenews/state-watch/6260138-duffy-keeps-john-wayne-airport/"
-        },
-        {
-          "outlet": "Fox News",
-          "title": "Orange County supervisor Janet Nguyen defends John Wayne after airport renaming vote",
-          "url": "https://www.foxnews.com/politics/orange-county-supervisor-janet-nguyen-defends-john-wayne-after-airport-renaming-vote"
-        }
-      ],
-      "has_article": true
-    },
-    {
-      "id": "2026-12-04T21-c39",
-      "drop": "2026-12-04T21",
-      "headline": "Chinese Princeton researcher released from ICE detention",
-      "summary": "A district judge ordered the release of Eva Yi Xie, a Chinese neuroscience researcher at Princeton detained at a DC airport two weeks ago. She is now out of a Virginia immigration facility.",
-      "why_it_matters": "The case touches on immigration enforcement involving foreign researchers at US universities.",
-      "region": "US",
-      "topics": [
-        "courts",
-        "policy-regulation",
-        "china"
-      ],
-      "entities": [
-        "Eva Yi Xie",
-        "Princeton University",
-        "ICE"
-      ],
-      "importance": 2,
-      "follows": "2026-12-03T15-c39",
-      "storyline_id": null,
-      "published_at": "2026-12-04T19:25:01.000Z",
-      "sources": [
-        {
-          "outlet": "The Guardian",
-          "title": "Chinese Princeton student ordered to be released from ICE detention facility",
-          "url": "https://www.theguardian.com/education/2026/dec/04/chinese-princeton-student-ice-release"
-        }
-      ],
-      "has_article": true
-    },
-    {
-      "id": "2026-12-04T21-c40",
-      "drop": "2026-12-04T21",
-      "headline": "Russia expands military sites near Finland as tensions with Europe rise",
-      "summary": "Construction visible at five locations from the Leningrad region to the Arctic includes new troop housing, equipment storage and expanded training grounds, Defense News reports.",
-      "why_it_matters": "The buildup near a NATO member shapes European and US defense planning.",
-      "region": "Europe",
-      "topics": [
-        "defense",
-        "geopolitics"
-      ],
-      "entities": [
-        "Russia",
-        "Finland",
-        "NATO"
-      ],
-      "importance": 3,
-      "follows": null,
-      "storyline_id": null,
-      "published_at": "2026-12-04T19:04:15.000Z",
-      "sources": [
-        {
-          "outlet": "Defense News",
-          "title": "Russia expands military sites near Finland as tensions with Europe mount",
-          "url": "https://www.defensenews.com/global/europe/2026/12/04/russia-expands-military-sites-near-finland-as-tensions-with-europe-mount/"
-        }
-      ],
-      "has_article": true
-    },
-    {
-      "id": "2026-12-04T21-c41",
-      "drop": "2026-12-04T21",
-      "headline": "Dozens of bears tortured and killed, North Carolina prosecutors say",
-      "summary": "Federal authorities charged a North Carolina man and his two sons with baiting black bears over four years, then torturing and killing dozens. The charges are allegations.",
-      "why_it_matters": "The case involves federal wildlife law enforcement.",
-      "region": "US",
-      "topics": [
-        "crime-justice"
-      ],
-      "entities": [
-        "North Carolina"
-      ],
-      "importance": 1,
-      "follows": null,
-      "storyline_id": null,
-      "published_at": "2026-12-04T21:08:57.000Z",
-      "sources": [
-        {
-          "outlet": "The Guardian",
-          "title": "Dozens of bears were tortured and killed by a father and his sons in North Carolina, prosecutors say",
-          "url": "https://www.theguardian.com/us-news/2026/dec/04/bear-torture-arrests-north-carolina"
-        }
-      ],
-      "has_article": true
-    },
-    {
-      "id": "2026-12-04T21-c42",
-      "drop": "2026-12-04T21",
-      "headline": "Ecuadorian voters rebuke Noboa in local elections",
-      "summary": "Foreign Policy reports local election results showed discontent with President Daniel Noboa, one of Trump's closest Latin American partners.",
-      "why_it_matters": "The result tests US-backed security policies in the region.",
-      "region": "Americas",
-      "topics": [
-        "latin-america",
-        "elections"
-      ],
-      "entities": [
-        "Daniel Noboa",
-        "Ecuador"
-      ],
-      "importance": 2,
-      "follows": null,
-      "storyline_id": null,
-      "published_at": "2026-12-04T13:00:58.000Z",
-      "sources": [
-        {
-          "outlet": "Foreign Policy",
-          "title": "Ecuadorian Voters Rebuke Noboa in Local Elections",
-          "url": "https://foreignpolicy.com/2026/12/04/ecuador-elections-noboa-trump-us-security-boat-strikes/"
-        }
-      ],
-      "has_article": true
-    },
-    {
-      "id": "2026-12-04T21-c43",
-      "drop": "2026-12-04T21",
-      "headline": "Indonesia police say at least 62 killed in Papua riots",
-      "summary": "Police say at least 62 people were killed in the Papua riots, with more than 50 of them civilians, the BBC reports. Earlier counts were lower.",
-      "why_it_matters": "It is one of the deadliest episodes of unrest in Indonesia in years.",
-      "region": "Asia",
-      "topics": [
-        "asia",
-        "war-conflict"
-      ],
-      "entities": [
-        "Indonesia",
-        "Papua"
-      ],
-      "importance": 3,
-      "follows": "2026-12-03T15-c24",
-      "storyline_id": null,
-      "published_at": "2026-12-04T16:00:32.000Z",
-      "sources": [
-        {
-          "outlet": "BBC",
-          "title": "How deadly riots in Indonesia's Papua region unfolded",
-          "url": "https://www.bbc.co.uk/news/videos/c6930vzq79l3o?at_medium=RSS&at_campaign=rss"
-        }
-      ],
-      "has_article": false
-    },
-    {
-      "id": "2026-12-04T21-c44",
-      "drop": "2026-12-04T21",
-      "headline": "NASA's Isaacman to update Moon base plans with Italy on Dec. 8",
-      "summary": "NASA will join Italian Space Day in Washington on Dec. 8, led by Administrator Jared Isaacman, to share progress on a sustained lunar presence with partners. The Artemis III crew also inspected an Orion window panel in November.",
-      "why_it_matters": "It signals the pace of US plans to return to the Moon with allies.",
-      "region": "Global",
-      "topics": [
-        "space",
-        "science"
-      ],
-      "entities": [
-        "NASA",
-        "Jared Isaacman",
-        "Italy"
-      ],
-      "importance": 2,
-      "follows": null,
-      "storyline_id": null,
-      "published_at": "2026-12-04T15:22:27.000Z",
-      "sources": [
-        {
-          "outlet": "NASA",
-          "title": "NASA, Italy to Provide Update on Moon Base Plans",
-          "url": "https://www.nasa.gov/news-release/nasa-italy-to-provide-update-on-moon-base-plans/"
-        },
-        {
-          "outlet": "NASA",
-          "title": "Artemis III Crew Inspects Orion",
-          "url": "https://www.nasa.gov/image-article/artemis-iii-crew-inspects-orion/"
-        }
-      ],
-      "has_article": false
-    },
-    {
-      "id": "2026-12-04T21-c45",
-      "drop": "2026-12-04T21",
-      "headline": "Fourth Circuit lets Maryland synagogue members carry guns to prayer",
-      "summary": "A federal appeals court halted enforcement of a Maryland local law barring firearms within 100 yards of places of worship against members of the Silver Spring Jewish Center who cited self-defense concerns amid growing threats.",
-      "why_it_matters": "The ruling is part of the continuing legal fight over where guns can be carried.",
-      "region": "US",
-      "topics": [
-        "courts",
-        "crime-justice"
-      ],
-      "entities": [
-        "Fourth Circuit",
-        "Silver Spring Jewish Center"
-      ],
-      "importance": 2,
-      "follows": null,
-      "storyline_id": null,
-      "published_at": "2026-12-04T20:11:00.000Z",
-      "sources": [
-        {
-          "outlet": "Washington Examiner",
-          "title": "Fourth Circuit allows Maryland Jewish center members to carry guns to prayer for self-defense",
-          "url": "https://www.washingtonexaminer.com/news/justice/4823354/fourth-circuit-maryland-jewish-center-members-carry-guns-self-defense/"
-        }
-      ],
-      "has_article": true
-    },
-    {
-      "id": "2026-12-04T21-c46",
-      "drop": "2026-12-04T21",
-      "headline": "Rubio's top State Department adviser Dan Holler to leave",
-      "summary": "Dan Holler, Rubio's counselor since 2018 who helped lead Israel-Lebanon negotiations, is leaving the administration, Axios and Fox News report. Axios says he effectively runs the department day to day.",
-      "why_it_matters": "Rubio holds both the State and national security adviser roles, so the departure affects foreign policy management.",
-      "region": "US",
-      "topics": [
-        "us-politics",
-        "geopolitics"
-      ],
-      "entities": [
-        "Dan Holler",
-        "Marco Rubio",
-        "State Department"
-      ],
-      "importance": 2,
-      "follows": null,
-      "storyline_id": null,
-      "published_at": "2026-12-04T19:26:20.000Z",
-      "sources": [
-        {
-          "outlet": "Axios",
-          "title": "Exclusive: Dan Holler, Rubio's \"indispensable\" adviser, leaving State Dept.",
-          "url": "https://www.axios.com/2026/12/04/marco-rubio-state-department-dan-holler"
-        },
-        {
-          "outlet": "Fox News",
-          "title": "Rubio's longtime 'trusted' advisor to exit top role at State Department: report",
-          "url": "https://www.foxnews.com/politics/rubios-longtime-trusted-adviser-exit-top-role-state-department-report"
-        }
-      ],
-      "has_article": true
-    },
     {
       "id": "2026-12-05T01-c01",
       "drop": "2026-12-05T01",
@@ -6877,6 +5386,926 @@
         }
       ],
       "has_article": false
+    },
+    {
+      "id": "2026-12-07T09-c01",
+      "drop": "2026-12-07T09",
+      "headline": "Trump administration reportedly using TikTok settlement for arch",
+      "summary": "The Washington Post and New York Times report the administration plans to use $300 million from TikTok's settlement with the Justice Department to fund Trump's arch, the White House ballroom and other Washington projects. Such settlements normally go elsewhere, the Times notes.",
+      "why_it_matters": "Where settlement money goes is a question of congressional spending control and oversight of presidential projects.",
+      "region": "US",
+      "topics": [
+        "policy-regulation",
+        "us-politics"
+      ],
+      "entities": [
+        "Donald Trump",
+        "TikTok",
+        "Department of Justice"
+      ],
+      "importance": 3,
+      "follows": null,
+      "storyline_id": null,
+      "published_at": "2026-12-07T01:05:21.000Z",
+      "sources": [
+        {
+          "outlet": "The Hill",
+          "title": "Trump administration using $300M TikTok settlement to fund arch: Report",
+          "url": "https://thehill.com/homenews/administration/6262717-trump-tiktok-settlement-funds-arch-dc-projects/"
+        },
+        {
+          "outlet": "The Verge",
+          "title": "Trump reportedly used TikTok settlement to fund DC arch and ballroom projects",
+          "url": "https://www.theverge.com/policy/1051105/trump-tiktok-settlement-fund-dc-makeover"
+        }
+      ],
+      "has_article": false
+    },
+    {
+      "id": "2026-12-07T09-c02",
+      "drop": "2026-12-07T09",
+      "headline": "Trump offers federal help to Mamdani on NYC crime after chef's death",
+      "summary": "President Trump said he is open to working with New York Mayor Zohran Mamdani on crime after chef Liang Jie Cai, 42, died following an attack by three teenagers on a subway train. Fox described the offer as immediate federal intervention.",
+      "why_it_matters": "The offer tests how a Republican president and a Democratic big-city mayor handle public safety, and when federal involvement in cities is welcomed.",
+      "region": "US",
+      "topics": [
+        "crime-justice",
+        "us-politics"
+      ],
+      "entities": [
+        "Donald Trump",
+        "Zohran Mamdani",
+        "New York City"
+      ],
+      "importance": 3,
+      "follows": "2026-12-06T08-c16",
+      "storyline_id": null,
+      "published_at": "2026-12-07T01:15:32.000Z",
+      "sources": [
+        {
+          "outlet": "Washington Examiner",
+          "title": "Trump says he’s open to helping Mamdani curb NYC crime after slew of incidents",
+          "url": "https://www.washingtonexaminer.com/news/white-house/4824569/trump-mamdani-curb-crime-slew-incidents/"
+        },
+        {
+          "outlet": "Fox News",
+          "title": "Trump offers immediate federal intervention in NYC following 42-year-old chef's fatal subway beating",
+          "url": "https://www.foxnews.com/politics/trump-offers-immediate-federal-intervention-nyc-following-42-year-old-chefs-fatal-subway-beating"
+        },
+        {
+          "outlet": "BBC",
+          "title": "New Yorkers march to honour immigrant chef killed in subway attack",
+          "url": "https://www.bbc.co.uk/news/articles/cr782l5pwg94o?at_medium=RSS&at_campaign=rss"
+        }
+      ],
+      "has_article": true
+    },
+    {
+      "id": "2026-12-07T09-c03",
+      "drop": "2026-12-07T09",
+      "headline": "Pakistan blames India for Reko Diq copper mine attack",
+      "summary": "Pakistan's interior minister said a huge car bomb was used in the attack that killed eight and accused India's intelligence agency of orchestrating it. India rejected the claim as baseless.",
+      "why_it_matters": "The accusation raises tension between two nuclear-armed neighbors and affects foreign-backed mining investment in the region.",
+      "region": "Asia",
+      "topics": [
+        "geopolitics",
+        "war-conflict"
+      ],
+      "entities": [
+        "Pakistan",
+        "India",
+        "Barrick"
+      ],
+      "importance": 3,
+      "follows": "2026-12-06T21-c07",
+      "storyline_id": null,
+      "published_at": "2026-12-07T02:28:46.000Z",
+      "sources": [
+        {
+          "outlet": "BBC",
+          "title": "Pakistan accuses India's spy agency of masterminding copper mine attack",
+          "url": "https://www.bbc.co.uk/news/articles/c60rkxvdvp54o?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "outlet": "Al Jazeera",
+          "title": "Pakistan says huge car bomb used in mine attack, blames India",
+          "url": "https://www.aljazeera.com/news/2026/12/7/pakistan-says-huge-car-bomb-used-in-mine-attack-blames-india?traffic_source=rss"
+        }
+      ],
+      "has_article": true
+    },
+    {
+      "id": "2026-12-07T09-c04",
+      "drop": "2026-12-07T09",
+      "headline": "Death toll in central Nigeria village attacks rises to 98",
+      "summary": "A community leader said more bodies were found in different locations after armed men attacked villages in central Nigeria, raising the toll to 98. Earlier reports had put the number at least 30.",
+      "why_it_matters": "The scale of the killing shows the worsening insecurity in Nigeria, Africa's most populous country and a major US partner.",
+      "region": "Africa",
+      "topics": [
+        "africa",
+        "war-conflict"
+      ],
+      "entities": [
+        "Nigeria"
+      ],
+      "importance": 3,
+      "follows": "2026-12-05T21-c35",
+      "storyline_id": null,
+      "published_at": "2026-12-07T03:04:49.000Z",
+      "sources": [
+        {
+          "outlet": "Al Jazeera",
+          "title": "Death toll in central Nigeria village attacks rises to 98",
+          "url": "https://www.aljazeera.com/news/2026/12/7/death-toll-in-central-nigeria-village-attacks-rises-to-98?traffic_source=rss"
+        }
+      ],
+      "has_article": true
+    },
+    {
+      "id": "2026-12-07T09-c05",
+      "drop": "2026-12-07T09",
+      "headline": "Zelensky warns Russia will target UK financial markets",
+      "summary": "Visiting London, Ukraine's president said Russia 'hates' Britain and will step up hybrid attacks, including on its financial markets. He was due to meet Prime Minister Burnham, days after MI6's chief warned of Russian threats.",
+      "why_it_matters": "Russian hybrid attacks on European finance could affect allies and markets Americans rely on, and shape Western support for Kyiv.",
+      "region": "Europe",
+      "topics": [
+        "geopolitics",
+        "war-conflict"
+      ],
+      "entities": [
+        "Volodymyr Zelensky",
+        "Russia",
+        "United Kingdom"
+      ],
+      "importance": 3,
+      "follows": null,
+      "storyline_id": "sl-ukraine-us-rift",
+      "published_at": "2026-12-07T07:41:57.000Z",
+      "sources": [
+        {
+          "outlet": "BBC",
+          "title": "Zelensky warns UK that Russia 'hates you'",
+          "url": "https://www.bbc.co.uk/news/articles/crwy4j7yvw4do?at_medium=RSS&at_campaign=rss"
+        }
+      ],
+      "has_article": true
+    },
+    {
+      "id": "2026-12-07T09-c06",
+      "drop": "2026-12-07T09",
+      "headline": "DOJ reportedly investigating Alice Huang over foreign-agent rules",
+      "summary": "CBS reported the Justice Department is investigating former Megaspeed executive Alice Huang over possible foreign-agent violations. Earlier, Nvidia chief Jensen Huang told Congress he did not believe she was a Chinese spy.",
+      "why_it_matters": "The probe widens the Nvidia chip-export affair, which involves national security, export controls and a major US company.",
+      "region": "US",
+      "topics": [
+        "policy-regulation",
+        "chips",
+        "crime-justice"
+      ],
+      "entities": [
+        "Alice Huang",
+        "Megaspeed",
+        "Nvidia",
+        "Department of Justice"
+      ],
+      "importance": 3,
+      "follows": null,
+      "storyline_id": "sl-nvidia-huang",
+      "published_at": "2026-12-07T03:54:38.000Z",
+      "sources": [
+        {
+          "outlet": "CNBC",
+          "title": "DOJ investigates Alice Huang over potential foreign-agent violations, CBS says",
+          "url": "https://www.cnbc.com/2026/12/07/doj-alice-huang-nvidia-ai-security.html"
+        }
+      ],
+      "has_article": true
+    },
+    {
+      "id": "2026-12-07T09-c07",
+      "drop": "2026-12-07T09",
+      "headline": "FT poll: economists expect back-to-back Fed rate rises",
+      "summary": "An FT poll shows economists expect the Federal Reserve to raise rates again at this week's meeting and to look past stock market volatility to persistently high inflation.",
+      "why_it_matters": "Further hikes keep mortgage and borrowing costs elevated for households and businesses.",
+      "region": "US",
+      "topics": [
+        "fed-rates",
+        "economy"
+      ],
+      "entities": [
+        "Federal Reserve"
+      ],
+      "importance": 4,
+      "follows": null,
+      "storyline_id": "sl-fed-warsh",
+      "published_at": "2026-12-07T05:00:25.000Z",
+      "sources": [
+        {
+          "outlet": "Financial Times",
+          "title": "Economists expect back-to-back rate rises from Fed, FT poll shows",
+          "url": "https://www.ft.com/content/26ce9b75-1a84-4039-9ec7-9eea51f7d7b6?syn-25a6b1a6=1"
+        }
+      ],
+      "has_article": false
+    },
+    {
+      "id": "2026-12-07T09-c08",
+      "drop": "2026-12-07T09",
+      "headline": "US retail diesel falls below $5.50 for first time since August",
+      "summary": "US retail diesel prices dropped below $5.50 a gallon for the first time since August, easing some of the inflation pressure from the surge in fuel costs.",
+      "why_it_matters": "Diesel prices feed into freight and grocery costs, so a decline helps the inflation fight the Fed is waging.",
+      "region": "US",
+      "topics": [
+        "energy",
+        "economy"
+      ],
+      "entities": [],
+      "importance": 2,
+      "follows": null,
+      "storyline_id": null,
+      "published_at": "2026-12-07T08:30:37.000Z",
+      "sources": [
+        {
+          "outlet": "Bloomberg",
+          "title": "US Diesel Falls Below $5.50 for the First Time Since August",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-07/us-diesel-falls-below-5-50-for-the-first-time-since-august"
+        }
+      ],
+      "has_article": false
+    },
+    {
+      "id": "2026-12-07T09-c09",
+      "drop": "2026-12-07T09",
+      "headline": "Houthis strike Riyadh tower and a Saudi island power plant",
+      "summary": "Yemen's Houthis struck Riyadh's Al Faisaliah Tower and a power plant on Farasan Island in the Red Sea, officials said, in an escalation of repeated attacks on Saudi Arabia in recent weeks.",
+      "why_it_matters": "Attacks on Gulf energy and urban targets raise risks for oil supply and for US partners during the Iran war.",
+      "region": "Middle East",
+      "topics": [
+        "middle-east",
+        "war-conflict"
+      ],
+      "entities": [
+        "Houthis",
+        "Saudi Arabia"
+      ],
+      "importance": 3,
+      "follows": "2026-12-06T21-c05",
+      "storyline_id": "sl-us-iran-war",
+      "published_at": "2026-12-07T01:05:11.000Z",
+      "sources": [
+        {
+          "outlet": "The Guardian",
+          "title": "Houthis strike Riyadh’s Al Faisaliah Tower and power plant on Saudi resort island",
+          "url": "https://www.theguardian.com/world/2026/dec/07/houthis-drone-strike-al-faisaliah-tower-riyadh-farasan-island-power-plant-saudi-arabia"
+        }
+      ],
+      "has_article": true
+    },
+    {
+      "id": "2026-12-07T09-c10",
+      "drop": "2026-12-07T09",
+      "headline": "Hezbollah supporters pull back from Beirut airport road",
+      "summary": "Hezbollah supporters began withdrawing from Beirut's main airport road on the sixth night of protests after the group called for it to be reopened.",
+      "why_it_matters": "Access to Beirut's airport matters for travelers and stability in Lebanon, where clashes have injured dozens of security personnel.",
+      "region": "Middle East",
+      "topics": [
+        "middle-east"
+      ],
+      "entities": [
+        "Hezbollah",
+        "Lebanon"
+      ],
+      "importance": 2,
+      "follows": "2026-12-06T08-c07",
+      "storyline_id": null,
+      "published_at": "2026-12-07T03:24:48.000Z",
+      "sources": [
+        {
+          "outlet": "Al Jazeera",
+          "title": "Hezbollah retreats from airport road on 6th night of Beirut protests",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/7/hezbollah-retreats-from-airport-road-on-6th-night-of-beirut-protests?traffic_source=rss"
+        }
+      ],
+      "has_article": false
+    },
+    {
+      "id": "2026-12-07T09-c11",
+      "drop": "2026-12-07T09",
+      "headline": "Bloomberg explains why post-quantum cryptography alarm is growing",
+      "summary": "Bloomberg reports on the warnings about post-quantum cryptography, after the NSA said AI labs had told it of vulnerabilities in widely used encryption. A companion Odd Lots episode covers how AI affects the problem.",
+      "why_it_matters": "Encryption protects bank accounts, messages and government data, so a costly switch to new standards could touch everyday services.",
+      "region": "Global",
+      "topics": [
+        "cybersecurity",
+        "ai"
+      ],
+      "entities": [
+        "NSA",
+        "OpenAI",
+        "Anthropic"
+      ],
+      "importance": 3,
+      "follows": null,
+      "storyline_id": "sl-anthropic-pacing",
+      "published_at": "2026-12-07T09:00:26.000Z",
+      "sources": [
+        {
+          "outlet": "Bloomberg",
+          "title": "Why Everyone Is Sounding the Alarm About Post-Quantum Cryptography",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-07/why-everyone-is-sounding-the-alarm-about-post-quantum-cryptography"
+        }
+      ],
+      "has_article": false
+    },
+    {
+      "id": "2026-12-07T09-c12",
+      "drop": "2026-12-07T09",
+      "headline": "Altman says humanity is 'on the eve of the singularity'",
+      "summary": "OpenAI chief executive Sam Altman said humanity is on the eve of the singularity. His comments come after OpenAI and Anthropic disclosed weaknesses in some cryptography standards.",
+      "why_it_matters": "Claims from AI leaders shape investor expectations and the policy debate over limits, though they remain unproven.",
+      "region": "US",
+      "topics": [
+        "ai",
+        "big-tech"
+      ],
+      "entities": [
+        "Sam Altman",
+        "OpenAI"
+      ],
+      "importance": 2,
+      "follows": null,
+      "storyline_id": null,
+      "published_at": "2026-12-07T04:47:15.000Z",
+      "sources": [
+        {
+          "outlet": "Al Jazeera",
+          "title": "OpenAI CEO Sam Altman says humanity ‘on the eve of the singularity’",
+          "url": "https://www.aljazeera.com/economy/2026/12/7/openai-ceo-sam-altman-says-humanity-on-the-eve-of-the-singularity?traffic_source=rss"
+        }
+      ],
+      "has_article": true
+    },
+    {
+      "id": "2026-12-07T09-c13",
+      "drop": "2026-12-07T09",
+      "headline": "Bernstein warns Micron's memory-chip advantage could flip",
+      "summary": "Bernstein analysts say Micron's high exposure to conventional DRAM has helped it so far but could soon become a disadvantage. The stock was set to fall in premarket trading.",
+      "why_it_matters": "Micron is a major US chipmaker, and its outlook affects AI hardware supply chains and tech stocks.",
+      "region": "US",
+      "topics": [
+        "chips",
+        "markets"
+      ],
+      "entities": [
+        "Micron",
+        "Bernstein"
+      ],
+      "importance": 2,
+      "follows": null,
+      "storyline_id": null,
+      "published_at": "2026-12-07T02:37:00.000Z",
+      "sources": [
+        {
+          "outlet": "MarketWatch",
+          "title": "Micron’s stock set to fall as Bernstein warns its memory-chip advantage could flip",
+          "url": "https://www.marketwatch.com/story/microns-stock-set-to-fall-as-bernstein-warns-its-memory-chip-advantage-could-flip-a26164b5?mod=mw_rss_topstories"
+        }
+      ],
+      "has_article": false
+    },
+    {
+      "id": "2026-12-07T09-c14",
+      "drop": "2026-12-07T09",
+      "headline": "Musk says SpaceX shares could reach Trump Accounts within a week",
+      "summary": "Elon Musk said on Sunday that SpaceX could begin distributing shares to Trump Accounts within a week.",
+      "why_it_matters": "Trump Accounts are the government-linked savings accounts for children, so any share distribution could affect savers and SpaceX's investor base.",
+      "region": "US",
+      "topics": [
+        "space",
+        "markets",
+        "policy-regulation"
+      ],
+      "entities": [
+        "Elon Musk",
+        "SpaceX"
+      ],
+      "importance": 2,
+      "follows": null,
+      "storyline_id": null,
+      "published_at": "2026-12-07T02:20:00.000Z",
+      "sources": [
+        {
+          "outlet": "CNBC",
+          "title": "Musk says SpaceX shares could reach Trump Accounts within a week",
+          "url": "https://www.cnbc.com/2026/12/07/spacex-shares-trump-accounts.html"
+        }
+      ],
+      "has_article": true
+    },
+    {
+      "id": "2026-12-07T09-c15",
+      "drop": "2026-12-07T09",
+      "headline": "Vestas shares plunge after another turbine blade breaks",
+      "summary": "Vestas shares fell the most since March after a blade broke at a recently completed offshore wind farm in the Netherlands, at least the second such incident involving its turbines this year.",
+      "why_it_matters": "Reliability problems at a leading turbine maker can slow offshore wind buildout and raise project costs.",
+      "region": "Europe",
+      "topics": [
+        "energy",
+        "markets"
+      ],
+      "entities": [
+        "Vestas"
+      ],
+      "importance": 2,
+      "follows": null,
+      "storyline_id": null,
+      "published_at": "2026-12-07T08:30:27.000Z",
+      "sources": [
+        {
+          "outlet": "Bloomberg",
+          "title": "Vestas Shares Plunge After Another Wind Turbine Blade Breaks",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-07/vestas-shares-plunge-after-another-wind-turbine-blade-breaks"
+        }
+      ],
+      "has_article": false
+    },
+    {
+      "id": "2026-12-07T09-c16",
+      "drop": "2026-12-07T09",
+      "headline": "China's central bank adds gold for 25th straight month",
+      "summary": "China added more gold to its reserves in November, extending its buying streak to 25 months, even as bullion prices fell to their lowest in more than a year.",
+      "why_it_matters": "Steady central-bank buying signals Beijing's push to diversify away from the dollar.",
+      "region": "Asia",
+      "topics": [
+        "china",
+        "markets"
+      ],
+      "entities": [
+        "People's Bank of China"
+      ],
+      "importance": 2,
+      "follows": null,
+      "storyline_id": null,
+      "published_at": "2026-12-07T08:40:45.000Z",
+      "sources": [
+        {
+          "outlet": "Bloomberg",
+          "title": "China’s PBOC Adds Gold to Reserves in November as Prices Slump",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-07/china-s-pboc-adds-gold-to-reserves-in-november-as-prices-slump"
+        }
+      ],
+      "has_article": false
+    },
+    {
+      "id": "2026-12-07T09-c17",
+      "drop": "2026-12-07T09",
+      "headline": "Kroger to cut 3,000 US corporate jobs while hiring in Bangalore",
+      "summary": "Kroger is cutting 3,000 US corporate roles while hiring in Bangalore. Sen. Eric Schmitt criticized the move, while economists cited by Fox blame Washington's cost policies.",
+      "why_it_matters": "The debate over offshoring white-collar work touches US jobs, corporate costs and the policy choices affecting both.",
+      "region": "US",
+      "topics": [
+        "jobs-labor",
+        "economy"
+      ],
+      "entities": [
+        "Kroger",
+        "Eric Schmitt"
+      ],
+      "importance": 3,
+      "follows": null,
+      "storyline_id": null,
+      "published_at": "2026-12-07T10:00:38.000Z",
+      "sources": [
+        {
+          "outlet": "Fox News",
+          "title": "Corporate greed or DC red tape? What’s really driving retailers slashing American jobs and hiring overseas",
+          "url": "https://www.foxnews.com/politics/corporate-greed-dc-red-tape-whats-driving-retailers-slashing-american-jobs-hiring-overseas"
+        }
+      ],
+      "has_article": true
+    },
+    {
+      "id": "2026-12-07T09-c18",
+      "drop": "2026-12-07T09",
+      "headline": "Search for missing MH370 resumes",
+      "summary": "Malaysia's Transport Ministry said the search for Malaysia Airlines Flight MH370, which vanished in 2014, will be conducted intermittently over a cumulative 60 days. Families are hoping for answers.",
+      "why_it_matters": "The disappearance remains one of aviation's biggest mysteries, with lasting stakes for air safety and for relatives of the 239 people aboard.",
+      "region": "Asia",
+      "topics": [
+        "autos-transport",
+        "science"
+      ],
+      "entities": [
+        "Malaysia Airlines",
+        "Malaysia"
+      ],
+      "importance": 3,
+      "follows": null,
+      "storyline_id": null,
+      "published_at": "2026-12-07T03:15:58.000Z",
+      "sources": [
+        {
+          "outlet": "BBC",
+          "title": "Search for missing MH370 plane resumes as families cling to hope for answers",
+          "url": "https://www.bbc.co.uk/news/articles/cmz9d05ypvzqo?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "outlet": "Al Jazeera",
+          "title": "Search for missing Malaysia Airlines Flight MH370 resumes",
+          "url": "https://www.aljazeera.com/news/2026/12/7/search-for-missing-malaysia-airlines-flight-mh370-resumes?traffic_source=rss"
+        }
+      ],
+      "has_article": true
+    },
+    {
+      "id": "2026-12-07T09-c19",
+      "drop": "2026-12-07T09",
+      "headline": "Nipah virus alert issued in southern India",
+      "summary": "Authorities in Telangana issued a warning after new Nipah infections linked to contaminated palm toddy consumption.",
+      "why_it_matters": "Nipah has a high fatality rate and no approved vaccine, so outbreaks draw close global health monitoring.",
+      "region": "Asia",
+      "topics": [
+        "health"
+      ],
+      "entities": [
+        "Telangana",
+        "India"
+      ],
+      "importance": 2,
+      "follows": null,
+      "storyline_id": null,
+      "published_at": "2026-12-07T07:06:04.000Z",
+      "sources": [
+        {
+          "outlet": "Al Jazeera",
+          "title": "Nipah virus alert issued in southern India amid new infections",
+          "url": "https://www.aljazeera.com/news/2026/12/7/nipah-virus-alert-issued-in-southern-india-amid-new-infections?traffic_source=rss"
+        }
+      ],
+      "has_article": false
+    },
+    {
+      "id": "2026-12-07T09-c20",
+      "drop": "2026-12-07T09",
+      "headline": "HRW says UAE trained Colombian fighters for Sudan's RSF",
+      "summary": "Human Rights Watch accuses the United Arab Emirates of training Colombian fighters who served in Sudan's war and of involvement in Rapid Support Forces crimes. Abu Dhabi has long denied involvement in the conflict.",
+      "why_it_matters": "The claim implicates a close US partner in a conflict with mass atrocities and a major humanitarian crisis.",
+      "region": "Africa",
+      "topics": [
+        "africa",
+        "war-conflict"
+      ],
+      "entities": [
+        "Human Rights Watch",
+        "United Arab Emirates",
+        "Rapid Support Forces"
+      ],
+      "importance": 2,
+      "follows": null,
+      "storyline_id": null,
+      "published_at": "2026-12-07T08:53:59.000Z",
+      "sources": [
+        {
+          "outlet": "Al Jazeera",
+          "title": "HRW accuses UAE of training Colombian fighters in Sudan: What we know",
+          "url": "https://www.aljazeera.com/news/2026/12/7/hrw-accuses-uae-of-training-colombian-fighters-in-sudan-what-we-know?traffic_source=rss"
+        }
+      ],
+      "has_article": true
+    },
+    {
+      "id": "2026-12-07T09-c21",
+      "drop": "2026-12-07T09",
+      "headline": "Rain floods Gaza camps again as families struggle",
+      "summary": "Heavy rain again flooded tents and camps in Gaza, leaving Palestinian families with little shelter, Al Jazeera reports.",
+      "why_it_matters": "Winter weather is worsening a humanitarian crisis that US and international aid efforts are trying to address.",
+      "region": "Middle East",
+      "topics": [
+        "middle-east",
+        "climate"
+      ],
+      "entities": [
+        "Gaza"
+      ],
+      "importance": 2,
+      "follows": null,
+      "storyline_id": null,
+      "published_at": "2026-12-07T09:16:45.000Z",
+      "sources": [
+        {
+          "outlet": "Al Jazeera",
+          "title": "No respite: Palestinian families struggle as rain floods Gaza camps again",
+          "url": "https://www.aljazeera.com/features/2026/12/7/no-respite-gaza-families-struggle-as-rain-floods-their-tents-again?traffic_source=rss"
+        }
+      ],
+      "has_article": true
+    },
+    {
+      "id": "2026-12-07T09-c22",
+      "drop": "2026-12-07T09",
+      "headline": "India's SpiceJet suspends flights for six days",
+      "summary": "Amid mounting losses and repeated cancellations, SpiceJet has suspended flights for six days from Dec. 5, and the BBC asks whether the indebted carrier can recover.",
+      "why_it_matters": "Airline failures cut capacity and raise fares, and fuel costs from the Middle East conflict are straining carriers worldwide.",
+      "region": "Asia",
+      "topics": [
+        "autos-transport",
+        "economy"
+      ],
+      "entities": [
+        "SpiceJet"
+      ],
+      "importance": 2,
+      "follows": null,
+      "storyline_id": null,
+      "published_at": "2026-12-07T09:15:47.000Z",
+      "sources": [
+        {
+          "outlet": "BBC",
+          "title": "Grounded aircraft, mounting debts: Can India's SpiceJet get back in the air?",
+          "url": "https://www.bbc.co.uk/news/articles/c57427wxm38go?at_medium=RSS&at_campaign=rss"
+        }
+      ],
+      "has_article": true
+    },
+    {
+      "id": "2026-12-07T09-c23",
+      "drop": "2026-12-07T09",
+      "headline": "South Africa's ports face disruption after cyber threat",
+      "summary": "A cyber threat to South Africa's port network has been contained but is likely to add pressure to an already struggling system, the BBC reports.",
+      "why_it_matters": "Port delays disrupt global shipping and commodity exports, including minerals US industry buys.",
+      "region": "Africa",
+      "topics": [
+        "cybersecurity",
+        "trade"
+      ],
+      "entities": [
+        "South Africa"
+      ],
+      "importance": 2,
+      "follows": null,
+      "storyline_id": null,
+      "published_at": "2026-12-07T08:37:10.000Z",
+      "sources": [
+        {
+          "outlet": "BBC",
+          "title": "South Africa's ports face fresh disruption after cyber threat",
+          "url": "https://www.bbc.co.uk/news/articles/c3y0x1q0yl8go?at_medium=RSS&at_campaign=rss"
+        }
+      ],
+      "has_article": true
+    },
+    {
+      "id": "2026-12-07T09-c24",
+      "drop": "2026-12-07T09",
+      "headline": "UK grid warns again of tight power supplies",
+      "summary": "Britain's grid called on generators to make extra capacity available as the buffer of spare electricity supply fell below required levels on Monday.",
+      "why_it_matters": "Tight power supply in a major US ally highlights energy security strains during the Middle East conflict.",
+      "region": "Europe",
+      "topics": [
+        "energy",
+        "europe"
+      ],
+      "entities": [
+        "United Kingdom"
+      ],
+      "importance": 2,
+      "follows": null,
+      "storyline_id": null,
+      "published_at": "2026-12-07T07:05:29.000Z",
+      "sources": [
+        {
+          "outlet": "Bloomberg",
+          "title": "UK Grid Issues Another Warning of Tight Power Supplies",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-07/uk-grid-issues-another-warning-of-tight-power-supplies"
+        }
+      ],
+      "has_article": false
+    },
+    {
+      "id": "2026-12-07T09-c25",
+      "drop": "2026-12-07T09",
+      "headline": "Brighthouse ends talks on $4.1 billion sale to Aquarian",
+      "summary": "Life insurer Brighthouse Financial said it is ending talks to sell itself to Aquarian Holdings, walking away from a $4.1 billion deal first announced more than a year ago.",
+      "why_it_matters": "The collapse leaves policyholders and shareholders of a large US annuity provider without the expected new owner.",
+      "region": "US",
+      "topics": [
+        "markets",
+        "economy"
+      ],
+      "entities": [
+        "Brighthouse Financial",
+        "Aquarian Holdings"
+      ],
+      "importance": 2,
+      "follows": null,
+      "storyline_id": null,
+      "published_at": "2026-12-07T06:45:03.000Z",
+      "sources": [
+        {
+          "outlet": "Bloomberg",
+          "title": "Brighthouse Ends Talks on $4.1 Billion Sale to Aquarian",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-07/brighthouse-ends-talks-on-4-1-billion-sale-to-aquarian"
+        }
+      ],
+      "has_article": false
+    },
+    {
+      "id": "2026-12-07T09-c26",
+      "drop": "2026-12-07T09",
+      "headline": "North Korea asks citizens to crowdfund warships",
+      "summary": "North Korean state TV aired footage of citizens donating via a smartphone app to national projects, including warship construction, as Kim Jong Un pushes to expand the navy.",
+      "why_it_matters": "A naval buildup by a nuclear-armed state adds to regional security concerns for US allies South Korea and Japan.",
+      "region": "Asia",
+      "topics": [
+        "defense",
+        "asia"
+      ],
+      "entities": [
+        "North Korea",
+        "Kim Jong Un"
+      ],
+      "importance": 2,
+      "follows": null,
+      "storyline_id": null,
+      "published_at": "2026-12-07T05:58:28.000Z",
+      "sources": [
+        {
+          "outlet": "The Guardian",
+          "title": "North Korea calls on its citizens to crowdfund warship construction",
+          "url": "https://www.theguardian.com/world/2026/dec/07/north-korea-crowdfunding-warship-construction-smartphone-app-kim-jong-un"
+        }
+      ],
+      "has_article": true
+    },
+    {
+      "id": "2026-12-07T09-c27",
+      "drop": "2026-12-07T09",
+      "headline": "Australian deaths in custody hit a record for second year",
+      "summary": "New data shows a record 122 people died in Australian prisons in 2025-26, 30% more than the previous year's record.",
+      "why_it_matters": "The figures raise human-rights and prison-conditions questions in a close US ally.",
+      "region": "Asia",
+      "topics": [
+        "crime-justice"
+      ],
+      "entities": [
+        "Australia"
+      ],
+      "importance": 2,
+      "follows": null,
+      "storyline_id": null,
+      "published_at": "2026-12-07T09:00:19.000Z",
+      "sources": [
+        {
+          "outlet": "The Guardian",
+          "title": "‘Deaths in custody crisis’ grows as Australia marks grim milestone for second year in a row",
+          "url": "https://www.theguardian.com/australia-news/2026/dec/07/deaths-in-custody-crisis-grows-as-australia-marks-grim-milestone-for-second-year-in-a-row-ntwnfb"
+        }
+      ],
+      "has_article": true
+    },
+    {
+      "id": "2026-12-07T09-c28",
+      "drop": "2026-12-07T09",
+      "headline": "Spring-like warmth sweeps central and eastern US",
+      "summary": "Temperatures in southern states approach 30C, 10-15C above seasonal norms across much of the central and eastern US, while El Niño helps fuel one of the most active Pacific hurricane seasons on record.",
+      "why_it_matters": "Unseasonable warmth affects heating demand and farming, and El Niño is shaping weather risks across the Americas.",
+      "region": "US",
+      "topics": [
+        "climate",
+        "science"
+      ],
+      "entities": [
+        "El Niño"
+      ],
+      "importance": 2,
+      "follows": null,
+      "storyline_id": null,
+      "published_at": "2026-12-07T09:04:34.000Z",
+      "sources": [
+        {
+          "outlet": "The Guardian",
+          "title": "Spring-like warmth sweeps across central and eastern US",
+          "url": "https://www.theguardian.com/environment/2026/dec/07/weather-tracker-spring-warmth-us-el-nino"
+        }
+      ],
+      "has_article": true
+    },
+    {
+      "id": "2026-12-07T09-c29",
+      "drop": "2026-12-07T09",
+      "headline": "Malaysia begins second round of repatriations to Myanmar",
+      "summary": "Malaysia sent more Myanmar nationals home to the war-torn country in a second repatriation round, weeks after the UN's top court found Myanmar guilty of genocide.",
+      "why_it_matters": "Returning migrants to an active conflict zone raises humanitarian and legal concerns for the region.",
+      "region": "Asia",
+      "topics": [
+        "asia",
+        "war-conflict"
+      ],
+      "entities": [
+        "Malaysia",
+        "Myanmar"
+      ],
+      "importance": 2,
+      "follows": null,
+      "storyline_id": null,
+      "published_at": "2026-12-07T05:15:53.000Z",
+      "sources": [
+        {
+          "outlet": "Al Jazeera",
+          "title": "Malaysia sends more Myanmar nationals home in second repatriation round",
+          "url": "https://www.aljazeera.com/news/2026/12/7/malaysia-sends-more-myanmar-nationals-home-in-second-repatriation-round?traffic_source=rss"
+        }
+      ],
+      "has_article": true
+    },
+    {
+      "id": "2026-12-07T09-c30",
+      "drop": "2026-12-07T09",
+      "headline": "American aid worker says Israel held her seven hours",
+      "summary": "Lex Pouliot, an American Catholic aid worker, says Israeli officials held her for seven hours on her way to Bethlehem and that the US Embassy refused to help. Israeli officials' account was not provided.",
+      "why_it_matters": "The account raises questions about consular help for US citizens detained abroad.",
+      "region": "Middle East",
+      "topics": [
+        "middle-east",
+        "geopolitics"
+      ],
+      "entities": [
+        "Israel",
+        "US Embassy"
+      ],
+      "importance": 2,
+      "follows": null,
+      "storyline_id": null,
+      "published_at": "2026-12-07T02:42:51.000Z",
+      "sources": [
+        {
+          "outlet": "Al Jazeera",
+          "title": "American detained by Israel, US Embassy refused to help",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/7/american-detained-by-israel-us-embassy-refused-to-help?traffic_source=rss"
+        }
+      ],
+      "has_article": false
+    },
+    {
+      "id": "2026-12-07T09-c31",
+      "drop": "2026-12-07T09",
+      "headline": "FIFA presidential challenger says body faces 'moral crisis'",
+      "summary": "Philippe Diallo, who is challenging FIFA president Gianni Infantino, vowed to restore trust and transparency at world football's governing body.",
+      "why_it_matters": "FIFA runs the World Cup, which the US co-hosts, so its leadership contest affects the sport's biggest events.",
+      "region": "Global",
+      "topics": [
+        "culture-sports"
+      ],
+      "entities": [
+        "Philippe Diallo",
+        "Gianni Infantino",
+        "FIFA"
+      ],
+      "importance": 2,
+      "follows": null,
+      "storyline_id": null,
+      "published_at": "2026-12-07T09:20:22.000Z",
+      "sources": [
+        {
+          "outlet": "Al Jazeera",
+          "title": "FIFA facing ‘moral crisis’, says presidential challenger Philippe Diallo",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/7/fifa-facing-moral-crisis-says-presidential-challenger-philippe-diallo?traffic_source=rss"
+        }
+      ],
+      "has_article": false
+    },
+    {
+      "id": "2026-12-07T09-c32",
+      "drop": "2026-12-07T09",
+      "headline": "Trump posts plans for Lincoln Memorial promenade",
+      "summary": "Trump posted renderings of a promenade linking the Lincoln Memorial to the Potomac, a project originally planned in 1902, and gave an update on the White House ballroom.",
+      "why_it_matters": "The plans continue a series of changes to Washington landmarks that have drawn court challenges.",
+      "region": "US",
+      "topics": [
+        "us-politics",
+        "policy-regulation"
+      ],
+      "entities": [
+        "Donald Trump",
+        "Lincoln Memorial"
+      ],
+      "importance": 1,
+      "follows": null,
+      "storyline_id": null,
+      "published_at": "2026-12-07T03:44:32.000Z",
+      "sources": [
+        {
+          "outlet": "Washington Examiner",
+          "title": "Trump offers updates on White House ballroom and posts renderings of Lincoln Memorial promenade project",
+          "url": "https://www.washingtonexaminer.com/news/white-house/4824574/trump-updates-white-house-ballroom-lincoln-memorial-project/"
+        },
+        {
+          "outlet": "Fox News",
+          "title": "Trump reveals stunning vision for Lincoln Memorial waterfront promenade",
+          "url": "https://www.foxnews.com/politics/trump-reveals-stunning-vision-lincoln-memorial-waterfront-promenade"
+        }
+      ],
+      "has_article": true
     }
   ]
 }
