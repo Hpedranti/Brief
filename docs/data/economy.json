@@ -1,16 +1,16 @@
 {
   "version": 2,
-  "updated_at": "2026-12-07T09:30:34Z",
-  "read": "The Fed raised rates this autumn and is widely expected to hike again Wednesday as inflation stays high. November payrolls fell 6,000 though unemployment slipped to 4.0%. The 10-year Treasury yield is above 5% and 30-year mortgages are over 7%, keeping borrowing costs high.",
+  "updated_at": "2026-12-08T06:22:02Z",
+  "read": "The labor market is soft but not collapsing: payrolls fell 6,000 in November while unemployment edged down to 4.0%. Inflation remains the Fed's main worry, with the 10-year Treasury near 5% and mortgages above 7%. Markets price a quarter-point hike Wednesday, while AI stock volatility adds risk.",
   "indicators": [
     {
       "key": "fedfunds",
       "label": "Fed funds target",
       "value": "3.75–4.00",
       "unit": "%",
-      "as_of": "2026-12-06",
+      "as_of": "2026-12-07",
       "change": "up 0.25",
-      "note": "Range raised from 3.50–3.75"
+      "note": "Range raised from 3.50–3.75 in September"
     },
     {
       "key": "fedfunds_effective",
@@ -19,7 +19,7 @@
       "unit": "%",
       "as_of": "2026-11-01",
       "change": "unch",
-      "note": "Unchanged from October"
+      "note": "Monthly average unchanged"
     },
     {
       "key": "unrate",
@@ -27,26 +27,26 @@
       "value": "4.00",
       "unit": "%",
       "as_of": "2026-11-01",
-      "change": "down 0.1",
-      "note": "Fell despite payroll decline"
+      "change": "down 0.10",
+      "note": "Rate slipped despite payroll decline"
     },
     {
       "key": "dgs10",
       "label": "10-yr Treasury",
-      "value": "5.08",
+      "value": "5.01",
       "unit": "%",
-      "as_of": "2026-12-03",
-      "change": "up 0.01",
-      "note": "Yield stays above 5%"
+      "as_of": "2026-12-04",
+      "change": "down 0.07",
+      "note": "Yields eased after weak jobs report"
     },
     {
       "key": "dgs2",
       "label": "2-yr Treasury",
-      "value": "4.86",
+      "value": "4.79",
       "unit": "%",
-      "as_of": "2026-12-03",
-      "change": "unch",
-      "note": "Unchanged from prior day"
+      "as_of": "2026-12-04",
+      "change": "down 0.07",
+      "note": "Short yields track hike expectations"
     },
     {
       "key": "mortgage30",
@@ -55,7 +55,7 @@
       "unit": "%",
       "as_of": "2026-12-03",
       "change": "unch",
-      "note": "Unchanged from Nov. 25"
+      "note": "Borrowing costs stay above 7%"
     }
   ],
   "fed": {
@@ -63,7 +63,7 @@
     "odds": [
       {
         "label": "Hike 25bps",
-        "prob": 0.97
+        "prob": 0.98
       },
       {
         "label": "Fed maintains rate",
@@ -82,13 +82,18 @@
         "prob": 0.01
       }
     ],
-    "note": "Markets and an FT poll expect a hike; Trump demands a big cut."
+    "note": "Traders see a quarter-point hike nearly certain despite Trump's call for an immediate cut."
   },
   "week_ahead": [
     {
       "date": "2026-12-09",
       "event": "FOMC rate decision",
-      "why_it_matters": "Markets price a 25bp hike; it sets borrowing costs."
+      "why_it_matters": "Markets expect a 25bp hike; guidance on 2027 matters."
+    },
+    {
+      "date": "2026-12-11",
+      "event": "Federal government funding deadline",
+      "why_it_matters": "A lapse would trigger a shutdown affecting agencies and troops."
     }
   ]
 }
