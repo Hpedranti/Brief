@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updated_at": "2026-12-08T06:22:02Z",
+  "updated_at": "2026-12-08T11:41:15Z",
   "drops": [
     {
       "id": "2026-12-05T21",
@@ -37,6 +37,12 @@
       "at": "2026-12-08T06:22:02Z",
       "model": "claude-sonnet-5-5",
       "count": 40
+    },
+    {
+      "id": "2026-12-08T11",
+      "at": "2026-12-08T11:41:15Z",
+      "model": "claude-sonnet-5-5",
+      "count": 37
     }
   ],
   "cards": [
@@ -6159,6 +6165,1085 @@
         }
       ],
       "has_article": true
+    },
+    {
+      "id": "2026-12-08T11-c01",
+      "drop": "2026-12-08T11",
+      "headline": "New York Times sues Musk's SpaceX over Grok copyright",
+      "summary": "The New York Times sued SpaceX in San Francisco federal court, alleging Grok was trained on millions of its articles without permission and recites Times content verbatim. The suit seeks billions in damages.",
+      "why_it_matters": "The case could shape what AI companies owe publishers for training data, and so what chatbots Americans use can say and cost.",
+      "region": "US",
+      "topics": [
+        "ai",
+        "courts",
+        "big-tech"
+      ],
+      "entities": [
+        "New York Times",
+        "SpaceX",
+        "Grok",
+        "Elon Musk"
+      ],
+      "importance": 3,
+      "follows": null,
+      "storyline_id": null,
+      "published_at": "2026-12-08T11:01:22.000Z",
+      "sources": [
+        {
+          "outlet": "The Verge",
+          "title": "New York Times sues Elon Musk’s SpaceX over Grok copyright infringement",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1051811/nyt-sues-elon-musks-spacex-grok-copyright"
+        },
+        {
+          "outlet": "The Guardian",
+          "title": "New York Times sues Elon Musk’s AI company for copyright infringement",
+          "url": "https://www.theguardian.com/science/2026/dec/08/new-york-times-sues-elon-musks-ai-company-for-copyright-infringement"
+        }
+      ],
+      "has_article": true
+    },
+    {
+      "id": "2026-12-08T11-c02",
+      "drop": "2026-12-08T11",
+      "headline": "AfD falls one vote short in first Saxony-Anhalt premier ballot",
+      "summary": "AfD candidate Ulrich Siegmund won 41 votes, one short of a majority in the 83-seat state assembly. A second round began as opponents tried to stop the party forming its first state government.",
+      "why_it_matters": "A far-right party leading a German state would test Europe's largest economy and a key US ally, and shift how mainstream parties handle the AfD.",
+      "region": "Europe",
+      "topics": [
+        "europe",
+        "elections"
+      ],
+      "entities": [
+        "AfD",
+        "Ulrich Siegmund",
+        "Saxony-Anhalt"
+      ],
+      "importance": 4,
+      "follows": "2026-12-08T06-c27",
+      "storyline_id": null,
+      "published_at": "2026-12-08T11:00:24.000Z",
+      "sources": [
+        {
+          "outlet": "Al Jazeera",
+          "title": "AfD loses first vote to put far-right party in control of German state",
+          "url": "https://www.aljazeera.com/news/2026/12/8/afd-loses-first-vote-to-put-far-right-party-in-control-of-german-state?traffic_source=rss"
+        },
+        {
+          "outlet": "BBC",
+          "title": "German far-right AfD close to power as eastern state MPs hold pivotal vote",
+          "url": "https://www.bbc.co.uk/news/articles/cj5y177legd0o?at_medium=RSS&at_campaign=rss"
+        }
+      ],
+      "has_article": true
+    },
+    {
+      "id": "2026-12-08T11-c03",
+      "drop": "2026-12-08T11",
+      "headline": "Supreme Court hears Arizona proof-of-citizenship voting laws",
+      "summary": "The justices hear arguments Tuesday in RNC v. Mi Familia Vota over Arizona laws requiring proof of citizenship to register and allowing removal of suspected noncitizens near elections. Advocates warn of error-prone purges; supporters say the laws prevent noncitizen voting.",
+      "why_it_matters": "The ruling could change how states maintain voter rolls and register voters for federal elections.",
+      "region": "US",
+      "topics": [
+        "courts",
+        "elections",
+        "policy-regulation"
+      ],
+      "entities": [
+        "Supreme Court",
+        "Arizona",
+        "Republican National Committee"
+      ],
+      "importance": 4,
+      "follows": null,
+      "storyline_id": null,
+      "published_at": "2026-12-08T10:00:00.000Z",
+      "sources": [
+        {
+          "outlet": "The Guardian",
+          "title": "US supreme court to weigh last-minute voter purges of suspected non-citizens",
+          "url": "https://www.theguardian.com/us-news/2026/dec/08/supreme-court-arizona-laws-voter-purges"
+        },
+        {
+          "outlet": "Washington Examiner",
+          "title": "Arizona’s efforts to prevent noncitizen voting face Supreme Court scrutiny",
+          "url": "https://www.washingtonexaminer.com/news/supreme-court/4825414/arizona-noncitizen-voting-supreme-court/"
+        },
+        {
+          "outlet": "NPR",
+          "title": "A Supreme Court case tests the limits of a state's power over voter registration",
+          "url": "https://www.npr.org/2026/12/08/nx-s1-6065568/supreme-court-rnc-mi-familia-vota-republican"
+        }
+      ],
+      "has_article": true
+    },
+    {
+      "id": "2026-12-08T11-c04",
+      "drop": "2026-12-08T11",
+      "headline": "Thune offers two-year SNAP cut delay in bid to avert shutdown",
+      "summary": "Senate Majority Leader John Thune is assembling a package to fund the government by Friday that may fold in defense and farm bills and delay SNAP cuts two years, drawing objections from House conservatives. Axios says disputes over scope and Iran war limits remain.",
+      "why_it_matters": "A lapse in funding would affect federal workers, benefits and military operations just before Democrats take over Congress.",
+      "region": "US",
+      "topics": [
+        "us-politics",
+        "policy-regulation"
+      ],
+      "entities": [
+        "John Thune",
+        "Senate",
+        "SNAP"
+      ],
+      "importance": 4,
+      "follows": null,
+      "storyline_id": "sl-shutdown-dec11",
+      "published_at": "2026-12-08T10:10:06.000Z",
+      "sources": [
+        {
+          "outlet": "The Hill",
+          "title": "Thune offers big concession to Democrats on megabill to prevent shutdown",
+          "url": "https://thehill.com/policy/energy-environment/6264541-senate-thune-government-funding-farm-bill-snap-ndaa/"
+        },
+        {
+          "outlet": "Axios",
+          "title": "Why the shutdown no one wants could still happen",
+          "url": "https://www.axios.com/2026/12/08/government-shutdown-congress-iran-republicans-democrats"
+        }
+      ],
+      "has_article": false
+    },
+    {
+      "id": "2026-12-08T11-c05",
+      "drop": "2026-12-08T11",
+      "headline": "Pentagon prepares to pull Europe troops if government shuts down",
+      "summary": "The BBC reports the Pentagon is preparing to withdraw troops from Europe and halt Ukraine aid if the government shuts down after the Dec. 11 deadline, a move meant to pressure lawmakers into a budget deal.",
+      "why_it_matters": "It would affect NATO allies and Ukraine's war effort; earlier reporting said Pentagon guidance on shutdown effects differed from Trump's claims.",
+      "region": "Europe",
+      "topics": [
+        "defense",
+        "geopolitics",
+        "us-politics"
+      ],
+      "entities": [
+        "Pentagon",
+        "Ukraine",
+        "NATO"
+      ],
+      "importance": 4,
+      "follows": "2026-12-08T06-c01",
+      "storyline_id": "sl-shutdown-dec11",
+      "published_at": "2026-12-08T10:21:37.000Z",
+      "sources": [
+        {
+          "outlet": "BBC",
+          "title": "Pentagon prepares to pull troops from Europe and halt Ukraine aid if US government shuts down",
+          "url": "https://www.bbc.co.uk/news/articles/cmn503dlkgezo?at_medium=RSS&at_campaign=rss"
+        }
+      ],
+      "has_article": true
+    },
+    {
+      "id": "2026-12-08T11-c06",
+      "drop": "2026-12-08T11",
+      "headline": "Nvidia lawyer questioned on 'non-public' agreement with China",
+      "summary": "Nvidia general counsel Tim Teter was questioned by Congress about terms the company agreed to in acquiring an Israeli firm, and the BBC reports he described a non-public agreement with China.",
+      "why_it_matters": "It adds to scrutiny of Nvidia's China dealings and export-control enforcement affecting the US lead in AI chips.",
+      "region": "US",
+      "topics": [
+        "chips",
+        "us-politics",
+        "geopolitics"
+      ],
+      "entities": [
+        "Nvidia",
+        "Tim Teter",
+        "China"
+      ],
+      "importance": 3,
+      "follows": "2026-12-08T06-c02",
+      "storyline_id": "sl-nvidia-huang",
+      "published_at": "2026-12-08T10:17:17.000Z",
+      "sources": [
+        {
+          "outlet": "BBC",
+          "title": "Nvidia made 'non-public' agreement with China, top lawyer tells Congress",
+          "url": "https://www.bbc.co.uk/news/articles/cqpv9xw7dg8zo?at_medium=RSS&at_campaign=rss"
+        }
+      ],
+      "has_article": true
+    },
+    {
+      "id": "2026-12-08T11-c07",
+      "drop": "2026-12-08T11",
+      "headline": "Nvidia races SEC deadline after delaying quarterly report",
+      "summary": "Nvidia is scrambling to file its delayed quarterly report. Research service Citrini finds companies that file late tend to see their stocks struggle afterward.",
+      "why_it_matters": "Nvidia is a large holding in many US retirement and index funds, so a filing problem can move markets.",
+      "region": "US",
+      "topics": [
+        "markets",
+        "chips"
+      ],
+      "entities": [
+        "Nvidia",
+        "Securities and Exchange Commission"
+      ],
+      "importance": 2,
+      "follows": null,
+      "storyline_id": "sl-nvidia-huang",
+      "published_at": "2026-12-08T09:06:00.000Z",
+      "sources": [
+        {
+          "outlet": "MarketWatch",
+          "title": "Nvidia is scrambling to beat an SEC filing deadline. History says late filers see their stocks struggle.",
+          "url": "https://www.marketwatch.com/story/nvidia-is-scrambling-to-beat-an-sec-filing-deadline-history-says-late-filers-see-their-stocks-struggle-fe25f508?mod=mw_rss_topstories"
+        }
+      ],
+      "has_article": false
+    },
+    {
+      "id": "2026-12-08T11-c08",
+      "drop": "2026-12-08T11",
+      "headline": "US tech futures point to modest rebound after Nvidia-led selloff",
+      "summary": "Futures point to a modest Wall Street rebound after the latest bout of volatility in the AI trade. A separate report says JPMorgan cut its target for a market that has lost nearly half its value.",
+      "why_it_matters": "AI shares weigh heavily on US index funds and retirement accounts, so swings in the trade reach many households.",
+      "region": "US",
+      "topics": [
+        "markets",
+        "ai"
+      ],
+      "entities": [
+        "Nvidia",
+        "JPMorgan"
+      ],
+      "importance": 3,
+      "follows": null,
+      "storyline_id": "sl-ai-debt-selloff",
+      "published_at": "2026-12-08T11:12:27.000Z",
+      "sources": [
+        {
+          "outlet": "Financial Times",
+          "title": "US tech stocks set to edge higher after Nvidia sparks sell-off",
+          "url": "https://www.ft.com/content/50dc4c18-37f0-4edd-8f92-aa1c8bceb2be?syn-25a6b1a6=1"
+        }
+      ],
+      "has_article": false
+    },
+    {
+      "id": "2026-12-08T11-c09",
+      "drop": "2026-12-08T11",
+      "headline": "Cybersecurity stocks rise as AI-linked hacks hit other tech",
+      "summary": "Bloomberg says a cybersecurity ETF is up 82% this year as hacks by AI agents and tools raise safety concerns and weigh on many AI-linked stocks.",
+      "why_it_matters": "Investors are betting AI risks create demand for security spending, which matters for retirement portfolios and for companies' costs.",
+      "region": "Global",
+      "topics": [
+        "markets",
+        "cybersecurity",
+        "ai"
+      ],
+      "entities": [],
+      "importance": 2,
+      "follows": null,
+      "storyline_id": null,
+      "published_at": "2026-12-08T10:52:03.000Z",
+      "sources": [
+        {
+          "outlet": "Bloomberg",
+          "title": "Cybersecurity Stocks Are a Rare Haven in Tech Selloff",
+          "url": "https://www.bloomberg.com/news/newsletters/2026-12-08/cybersecurity-stocks-are-a-rare-haven-in-tech-selloff"
+        },
+        {
+          "outlet": "Bloomberg",
+          "title": "Cybersecurity Stocks Are AI Winners as Hacks Expose Safety Risks",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-08/cybersecurity-stocks-are-ai-winners-as-hacks-expose-safety-risks"
+        }
+      ],
+      "has_article": false
+    },
+    {
+      "id": "2026-12-08T11-c10",
+      "drop": "2026-12-08T11",
+      "headline": "Trafigura profit more than triples on Iran war trading boom",
+      "summary": "Commodity trader Trafigura's profits rose 213% to a record as Middle East conflict raised volatility in energy and metals markets. The FT says it will hand $8 billion to traders.",
+      "why_it_matters": "It shows who profits as the Iran war disrupts energy supply that affects fuel prices Americans pay.",
+      "region": "Global",
+      "topics": [
+        "energy",
+        "markets"
+      ],
+      "entities": [
+        "Trafigura"
+      ],
+      "importance": 3,
+      "follows": null,
+      "storyline_id": "sl-us-iran-war",
+      "published_at": "2026-12-08T10:58:24.000Z",
+      "sources": [
+        {
+          "outlet": "Bloomberg",
+          "title": "Trafigura Profits Soared 213% as Iran War Drove Trading Boom",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-08/trafigura-profits-soared-213-as-iran-war-drove-trading-boom"
+        },
+        {
+          "outlet": "Financial Times",
+          "title": "Trafigura to hand $8bn to traders as profits hit record",
+          "url": "https://www.ft.com/content/5dc73712-926c-4341-819f-7ddb9e545711?syn-25a6b1a6=1"
+        }
+      ],
+      "has_article": false
+    },
+    {
+      "id": "2026-12-08T11-c11",
+      "drop": "2026-12-08T11",
+      "headline": "Analyst says oil markets underestimate Hormuz disruption",
+      "summary": "Real Macro's Jeff Currie says oil and gas markets wrongly expect conditions around the Strait of Hormuz to normalize within two to three weeks, noting inventories are still being drawn.",
+      "why_it_matters": "If he is right, fuel and heating costs could stay higher for longer than markets assume.",
+      "region": "Middle East",
+      "topics": [
+        "energy",
+        "markets"
+      ],
+      "entities": [
+        "Jeff Currie",
+        "Strait of Hormuz"
+      ],
+      "importance": 2,
+      "follows": null,
+      "storyline_id": "sl-us-iran-war",
+      "published_at": "2026-12-08T10:14:43.000Z",
+      "sources": [
+        {
+          "outlet": "Bloomberg",
+          "title": "Currie Says Gas, Oil Markets Underestimate Hormuz Risks",
+          "url": "https://www.bloomberg.com/news/videos/2026-12-08/currie-says-gas-oil-markets-underestimate-hormuz-risks-video"
+        }
+      ],
+      "has_article": false
+    },
+    {
+      "id": "2026-12-08T11-c12",
+      "drop": "2026-12-08T11",
+      "headline": "Australia Post says 5 million customers hit by cyber-attack",
+      "summary": "Australia Post said data on more than five million people was compromised in a separate attack, as Woolworths shut online shopping and its rewards program after a second suspected incident.",
+      "why_it_matters": "A cluster of attacks on major Australian firms shows rising retail and infrastructure cyber risk that also touches US-linked customers and companies.",
+      "region": "Asia",
+      "topics": [
+        "cybersecurity"
+      ],
+      "entities": [
+        "Australia Post",
+        "Woolworths"
+      ],
+      "importance": 3,
+      "follows": "2026-12-08T06-c15",
+      "storyline_id": null,
+      "published_at": "2026-12-08T08:38:37.000Z",
+      "sources": [
+        {
+          "outlet": "BBC",
+          "title": "Retail giant Woolworths and Australia Post hit by suspected cyber-attacks",
+          "url": "https://www.bbc.co.uk/news/articles/ckn90q9y3geyo?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "outlet": "The Guardian",
+          "title": "Australia Post reveals 5m customers affected by cyber-attack while Woolworths shuts down online shopping over new incident",
+          "url": "https://www.theguardian.com/business/2026/dec/08/woolworths-online-shopping-shut-down-across-australia-and-new-zealand-after-second-cyberattack"
+        }
+      ],
+      "has_article": true
+    },
+    {
+      "id": "2026-12-08T11-c13",
+      "drop": "2026-12-08T11",
+      "headline": "Congress nears vote on banning Chinese cars from US market",
+      "summary": "The Senate and House are expected to vote this week on bipartisan legislation to bar sales of Chinese vehicles in the US on national security grounds, after years of efforts to keep them out.",
+      "why_it_matters": "A ban would shape US car choices and prices and extend the technology rivalry with China.",
+      "region": "US",
+      "topics": [
+        "autos-transport",
+        "china",
+        "policy-regulation"
+      ],
+      "entities": [
+        "Congress",
+        "China"
+      ],
+      "importance": 3,
+      "follows": null,
+      "storyline_id": null,
+      "published_at": "2026-12-08T10:00:00.000Z",
+      "sources": [
+        {
+          "outlet": "Washington Examiner",
+          "title": "How Congress came to the verge of banning Chinese cars",
+          "url": "https://www.washingtonexaminer.com/policy/energy-and-environment/4825626/congress-verge-banning-chinese-cars/"
+        }
+      ],
+      "has_article": false
+    },
+    {
+      "id": "2026-12-08T11-c14",
+      "drop": "2026-12-08T11",
+      "headline": "UN Security Council plans record 11th poll for new chief",
+      "summary": "The Security Council has less than a month to agree a successor to Antonio Guterres, who leaves office at year-end, and plans a record 11th straw poll.",
+      "why_it_matters": "The next secretary-general will lead a body the US funds heavily, amid wars in Ukraine and the Middle East.",
+      "region": "Global",
+      "topics": [
+        "geopolitics"
+      ],
+      "entities": [
+        "UN Security Council",
+        "Antonio Guterres"
+      ],
+      "importance": 3,
+      "follows": null,
+      "storyline_id": null,
+      "published_at": "2026-12-08T11:11:26.000Z",
+      "sources": [
+        {
+          "outlet": "Al Jazeera",
+          "title": "UN Security Council plans record 11th poll to agree on new UN chief",
+          "url": "https://www.aljazeera.com/news/2026/12/8/un-security-council-plans-record-11th-poll-to-agree-on-new-un-chief?traffic_source=rss"
+        }
+      ],
+      "has_article": true
+    },
+    {
+      "id": "2026-12-08T11-c15",
+      "drop": "2026-12-08T11",
+      "headline": "Kenyan court rules $2.5 billion US health deal unconstitutional",
+      "summary": "A Kenyan court found the government breached public participation and data protection rules in a $2.5 billion health agreement with the US.",
+      "why_it_matters": "The ruling complicates US health aid and data-sharing arrangements in Africa.",
+      "region": "Africa",
+      "topics": [
+        "courts",
+        "health",
+        "africa"
+      ],
+      "entities": [
+        "Kenya",
+        "United States"
+      ],
+      "importance": 3,
+      "follows": null,
+      "storyline_id": null,
+      "published_at": "2026-12-08T09:21:13.000Z",
+      "sources": [
+        {
+          "outlet": "BBC",
+          "title": "Kenya court declares $2.5bn US health deal unconstitutional",
+          "url": "https://www.bbc.co.uk/news/articles/cmdx1p9z4n3ko?at_medium=RSS&at_campaign=rss"
+        }
+      ],
+      "has_article": true
+    },
+    {
+      "id": "2026-12-08T11-c16",
+      "drop": "2026-12-08T11",
+      "headline": "Carney's Liberals gain two seats in byelections, lose Montreal",
+      "summary": "Mark Carney's Liberals won two federal districts in byelections, strengthening their hold on parliament, but lost a seat in Montreal in a result linked to climate policy concerns.",
+      "why_it_matters": "Canada is the largest US trading partner, so the stability of its government affects trade and energy policy.",
+      "region": "Americas",
+      "topics": [
+        "elections",
+        "climate"
+      ],
+      "entities": [
+        "Mark Carney",
+        "Liberal Party of Canada"
+      ],
+      "importance": 2,
+      "follows": null,
+      "storyline_id": null,
+      "published_at": "2026-12-08T10:24:55.000Z",
+      "sources": [
+        {
+          "outlet": "The Guardian",
+          "title": "Carney’s Liberals lose seat over climate crisis amid Canadian byelection gains",
+          "url": "https://www.theguardian.com/world/2026/dec/08/mark-carney-liberals-canadian-byelections"
+        }
+      ],
+      "has_article": true
+    },
+    {
+      "id": "2026-12-08T11-c17",
+      "drop": "2026-12-08T11",
+      "headline": "Indonesia evacuates 3,600 from Papua city after deadly riots",
+      "summary": "More than 3,600 people were evacuated from a riot-hit city in Papua after student protests turned violent last week, killing more than 60 people.",
+      "why_it_matters": "It is one of the deadliest civil unrest episodes in Southeast Asia this year, in a country that is a US security partner.",
+      "region": "Asia",
+      "topics": [
+        "asia",
+        "war-conflict"
+      ],
+      "entities": [
+        "Indonesia",
+        "Papua"
+      ],
+      "importance": 3,
+      "follows": null,
+      "storyline_id": null,
+      "published_at": "2026-12-08T07:51:31.000Z",
+      "sources": [
+        {
+          "outlet": "Al Jazeera",
+          "title": "Indonesia evacuates more than 3,600 from riot-hit city in Papua",
+          "url": "https://www.aljazeera.com/news/2026/12/8/indonesia-evacuates-more-than-3600-from-riot-hit-city-in-papua?traffic_source=rss"
+        }
+      ],
+      "has_article": true
+    },
+    {
+      "id": "2026-12-08T11-c18",
+      "drop": "2026-12-08T11",
+      "headline": "Sen. Chris Murphy leaving rehab after hemorrhagic stroke",
+      "summary": "Connecticut Democrat Chris Murphy said he is leaving a rehabilitation facility as he continues recovering from a hemorrhagic stroke.",
+      "why_it_matters": "Murphy's return affects Senate attendance and votes during a tight legislative stretch before the funding deadline.",
+      "region": "US",
+      "topics": [
+        "us-politics",
+        "health"
+      ],
+      "entities": [
+        "Chris Murphy"
+      ],
+      "importance": 2,
+      "follows": null,
+      "storyline_id": null,
+      "published_at": "2026-12-08T11:29:41.000Z",
+      "sources": [
+        {
+          "outlet": "Fox News",
+          "title": "Sen. Chris Murphy says he is leaving rehabilitation facility amid hemorrhagic stroke recovery",
+          "url": "https://www.foxnews.com/politics/sen-chris-murphy-leaving-rehab-facility-stroke-recovery"
+        }
+      ],
+      "has_article": true
+    },
+    {
+      "id": "2026-12-08T11-c19",
+      "drop": "2026-12-08T11",
+      "headline": "Trump defends using TikTok settlement money for arch",
+      "summary": "Trump said 'we're allowed to use that money' when asked about TikTok settlement funds for a 250-foot arch near Arlington National Cemetery. The project faces legal challenges.",
+      "why_it_matters": "It raises questions about how settlement funds can be spent and who may challenge such uses.",
+      "region": "US",
+      "topics": [
+        "us-politics",
+        "policy-regulation"
+      ],
+      "entities": [
+        "Donald Trump",
+        "TikTok"
+      ],
+      "importance": 2,
+      "follows": "2026-12-08T06-c09",
+      "storyline_id": null,
+      "published_at": "2026-12-08T08:12:17.000Z",
+      "sources": [
+        {
+          "outlet": "Fox News",
+          "title": "Trump defends using funds from TikTok settlement to build triumphal arch: 'We're allowed to use that money'",
+          "url": "https://www.foxnews.com/politics/trump-defends-using-funds-tiktok-settlement-build-triumphal-arch-allowed-use-money"
+        }
+      ],
+      "has_article": true
+    },
+    {
+      "id": "2026-12-08T11-c20",
+      "drop": "2026-12-08T11",
+      "headline": "MAHA school meals plan draws cost concerns from schools",
+      "summary": "A proposal aligned with the Make America Healthy Again agenda would cut added sugar, add protein and redefine ultraprocessed food in school meals, raising questions about cost for already strained schools.",
+      "why_it_matters": "It could change what children eat at school and what districts must pay.",
+      "region": "US",
+      "topics": [
+        "health",
+        "policy-regulation"
+      ],
+      "entities": [
+        "HHS",
+        "USDA"
+      ],
+      "importance": 2,
+      "follows": null,
+      "storyline_id": null,
+      "published_at": "2026-12-08T11:00:00.000Z",
+      "sources": [
+        {
+          "outlet": "The Hill",
+          "title": "MAHA school meals plan comes with a side of sticker shock",
+          "url": "https://thehill.com/homenews/education/6260444-maha-school-meals-plan-hhs-usda-ultraprocessed-foods/"
+        }
+      ],
+      "has_article": false
+    },
+    {
+      "id": "2026-12-08T11-c21",
+      "drop": "2026-12-08T11",
+      "headline": "State epidemiologists adopt new definition of measles death",
+      "summary": "A group of state epidemiologists voted on a definition of measles-related deaths, a step in a disagreement between states and the CDC over what counts.",
+      "why_it_matters": "The definition affects how deaths are counted during measles outbreaks, shaping public health response.",
+      "region": "US",
+      "topics": [
+        "health"
+      ],
+      "entities": [
+        "CDC"
+      ],
+      "importance": 2,
+      "follows": null,
+      "storyline_id": null,
+      "published_at": "2026-12-08T09:45:39.000Z",
+      "sources": [
+        {
+          "outlet": "NPR",
+          "title": "Public health group releases new definition for measles-related death",
+          "url": "https://www.npr.org/2026/12/08/nx-s1-6068167/public-health-group-releases-new-definition-for-measles-related-death"
+        }
+      ],
+      "has_article": false
+    },
+    {
+      "id": "2026-12-08T11-c22",
+      "drop": "2026-12-08T11",
+      "headline": "White House hails US population decline; economists warn of risks",
+      "summary": "The Trump administration is celebrating projected US population decline as a win, while most economists and demographers cited by NPR warn it will have severe consequences for prosperity.",
+      "why_it_matters": "Population trends shape labor supply, Social Security funding and long-run growth.",
+      "region": "US",
+      "topics": [
+        "economy",
+        "us-politics"
+      ],
+      "entities": [
+        "Trump administration"
+      ],
+      "importance": 3,
+      "follows": "2026-12-06T08-c13",
+      "storyline_id": null,
+      "published_at": "2026-12-08T10:00:00.000Z",
+      "sources": [
+        {
+          "outlet": "NPR",
+          "title": "Economists say U.S. population loss threatens prosperity. Why is the White House celebrating?",
+          "url": "https://www.npr.org/2026/12/08/nx-s1-6068029/trump-administration-celebrates-us-population-decline"
+        }
+      ],
+      "has_article": true
+    },
+    {
+      "id": "2026-12-08T11-c23",
+      "drop": "2026-12-08T11",
+      "headline": "Soldier faces first prediction-market insider trading trial",
+      "summary": "A jury will decide whether special forces soldier Gannon Ken Van Dyke broke insider trading laws by betting on military actions on Polymarket, reportedly making $400,000 on the Maduro raid.",
+      "why_it_matters": "The verdict could set limits on betting using government information as prediction markets grow.",
+      "region": "US",
+      "topics": [
+        "crime-justice",
+        "markets"
+      ],
+      "entities": [
+        "Gannon Ken Van Dyke",
+        "Polymarket"
+      ],
+      "importance": 3,
+      "follows": null,
+      "storyline_id": null,
+      "published_at": "2026-12-08T10:30:00.000Z",
+      "sources": [
+        {
+          "outlet": "Wired",
+          "title": "A Soldier Made $400,000 Betting on the Maduro Raid. Now He’s Going on Trial",
+          "url": "https://www.wired.com/story/the-first-prediction-market-insider-trading-trial-starts-today/"
+        }
+      ],
+      "has_article": true
+    },
+    {
+      "id": "2026-12-08T11-c24",
+      "drop": "2026-12-08T11",
+      "headline": "Democrats eye Ocasio-Cortez, El-Sayed as 2028 options",
+      "summary": "After Schumer's retirement announcement, Democrats await Rep. Ocasio-Cortez's choice between a Senate and White House bid, and donors discuss Michigan Sen.-elect Abdul El-Sayed. The Washington Examiner says New York's calendar may delay her decision.",
+      "why_it_matters": "The 2028 contest will shape the Democratic Party's direction and the Senate map.",
+      "region": "US",
+      "topics": [
+        "elections",
+        "us-politics"
+      ],
+      "entities": [
+        "Alexandria Ocasio-Cortez",
+        "Abdul El-Sayed",
+        "Chuck Schumer"
+      ],
+      "importance": 2,
+      "follows": null,
+      "storyline_id": "sl-midterms-2026",
+      "published_at": "2026-12-08T10:00:00.000Z",
+      "sources": [
+        {
+          "outlet": "The Hill",
+          "title": "Ocasio-Cortez under hot spotlight as Democrats wait for her decision",
+          "url": "https://thehill.com/homenews/campaign/6264281-aoc-ny-senate-white-house/"
+        },
+        {
+          "outlet": "Washington Examiner",
+          "title": "AOC may not have to decide between the Senate or the White House in 2028",
+          "url": "https://www.washingtonexaminer.com/news/campaigns/presidential/4825749/aoc-senate-white-house-2028/"
+        },
+        {
+          "outlet": "Axios",
+          "title": "Liberals eye El-Sayed presidential bid",
+          "url": "https://www.axios.com/2026/12/08/abdul-el-sayed-president-aoc-2028"
+        }
+      ],
+      "has_article": false
+    },
+    {
+      "id": "2026-12-08T11-c25",
+      "drop": "2026-12-08T11",
+      "headline": "Poll: Americans of both parties want Congress to tackle affordability",
+      "summary": "A poll conducted for the Guardian finds most Americans across party lines hope the new Congress addresses affordability and government corruption, along with healthcare access.",
+      "why_it_matters": "It shows where voters expect action as Democrats take control of Congress in January.",
+      "region": "US",
+      "topics": [
+        "us-politics",
+        "economy"
+      ],
+      "entities": [
+        "Congress"
+      ],
+      "importance": 2,
+      "follows": null,
+      "storyline_id": null,
+      "published_at": "2026-12-08T11:00:48.000Z",
+      "sources": [
+        {
+          "outlet": "The Guardian",
+          "title": "Americans across party lines hope new Congress will address affordability – poll",
+          "url": "https://www.theguardian.com/business/2026/dec/08/americans-congress-poll-quality-of-life"
+        }
+      ],
+      "has_article": true
+    },
+    {
+      "id": "2026-12-08T11-c26",
+      "drop": "2026-12-08T11",
+      "headline": "Warsh pushes more open Fed debate as meeting nears",
+      "summary": "CNBC's Peterson reports new Fed Chair Kevin Warsh wants to reshape how the central bank debates and communicates, and faces resistance. The Fed decides Wednesday on rates.",
+      "why_it_matters": "How the Fed communicates affects mortgage, loan and savings rates.",
+      "region": "US",
+      "topics": [
+        "fed-rates"
+      ],
+      "entities": [
+        "Federal Reserve",
+        "Kevin Warsh"
+      ],
+      "importance": 3,
+      "follows": null,
+      "storyline_id": "sl-fed-warsh",
+      "published_at": "2026-12-08T10:00:01.000Z",
+      "sources": [
+        {
+          "outlet": "CNBC",
+          "title": "Peterson: Kevin Warsh wants a more open debate behind the Fed's closed doors",
+          "url": "https://www.cnbc.com/2026/12/08/kevin-warsh-fed-transcripts-debate.html"
+        }
+      ],
+      "has_article": true
+    },
+    {
+      "id": "2026-12-08T11-c27",
+      "drop": "2026-12-08T11",
+      "headline": "Bank of Korea chief defends rate rises despite AI boom",
+      "summary": "Korea has raised borrowing costs three times since July as it seeks to spread the chip-driven windfall through the economy, its central bank governor said.",
+      "why_it_matters": "It shows other central banks tightening as the AI boom feeds inflation pressure, a parallel to the Fed's debate.",
+      "region": "Asia",
+      "topics": [
+        "economy",
+        "fed-rates",
+        "asia"
+      ],
+      "entities": [
+        "Bank of Korea"
+      ],
+      "importance": 2,
+      "follows": null,
+      "storyline_id": null,
+      "published_at": "2026-12-08T10:05:45.000Z",
+      "sources": [
+        {
+          "outlet": "Financial Times",
+          "title": "Bank of Korea chief defends rising rates in face of AI boom",
+          "url": "https://www.ft.com/content/2e8575f9-e0d9-42cc-bc8f-2992eb0c1d9f?syn-25a6b1a6=1"
+        }
+      ],
+      "has_article": false
+    },
+    {
+      "id": "2026-12-08T11-c28",
+      "drop": "2026-12-08T11",
+      "headline": "Colorado startup Alta recovers rare earths from e-waste",
+      "summary": "Alta says it can reliably turn electronic waste into materials for magnets used in gadgets and weapons, and now wants to scale up.",
+      "why_it_matters": "The US depends on imports for rare earths; recycling could reduce reliance on China.",
+      "region": "US",
+      "topics": [
+        "science",
+        "startups-vc",
+        "china"
+      ],
+      "entities": [
+        "Alta"
+      ],
+      "importance": 2,
+      "follows": null,
+      "storyline_id": null,
+      "published_at": "2026-12-08T11:30:00.000Z",
+      "sources": [
+        {
+          "outlet": "Wired",
+          "title": "The US Needs Rare Earth Minerals. This Startup Has a Cleaner Way to Get Them",
+          "url": "https://www.wired.com/story/the-us-needs-rare-earth-minerals-this-startup-has-a-cleaner-way-to-get-them/"
+        }
+      ],
+      "has_article": true
+    },
+    {
+      "id": "2026-12-08T11-c29",
+      "drop": "2026-12-08T11",
+      "headline": "Data center trade group requires members to pledge on energy and water",
+      "summary": "A major data center trade group will require members to sign pledges on energy and water use as the industry faces growing public pushback.",
+      "why_it_matters": "Data centers are raising local power and water demand and, in some places, electricity bills.",
+      "region": "US",
+      "topics": [
+        "energy",
+        "big-tech"
+      ],
+      "entities": [],
+      "importance": 2,
+      "follows": null,
+      "storyline_id": null,
+      "published_at": "2026-12-08T11:00:00.000Z",
+      "sources": [
+        {
+          "outlet": "Wired",
+          "title": "The Data Center Industry Promises It’s Going to Do Better",
+          "url": "https://www.wired.com/story/data-center-industry-promises-water-energy/"
+        }
+      ],
+      "has_article": true
+    },
+    {
+      "id": "2026-12-08T11-c30",
+      "drop": "2026-12-08T11",
+      "headline": "Aalo Atomics aims to mass-produce nuclear plants within years",
+      "summary": "Austin-based Aalo Atomics hopes to begin producing small modular nuclear plants in a matter of years, NPR reports.",
+      "why_it_matters": "Cheap, fast reactors are a bet to meet surging electricity demand from AI data centers.",
+      "region": "US",
+      "topics": [
+        "energy",
+        "startups-vc"
+      ],
+      "entities": [
+        "Aalo Atomics"
+      ],
+      "importance": 2,
+      "follows": null,
+      "storyline_id": null,
+      "published_at": "2026-12-08T10:00:00.000Z",
+      "sources": [
+        {
+          "outlet": "NPR",
+          "title": "Inside one company's plans to mass-produce nuclear power",
+          "url": "https://www.npr.org/2026/12/08/nx-s1-5980439/small-modular-reactor-smr-nuclear-power-aalo-trump"
+        }
+      ],
+      "has_article": true
+    },
+    {
+      "id": "2026-12-08T11-c31",
+      "drop": "2026-12-08T11",
+      "headline": "Overshooting 1.5C became climate Plan A in 2026",
+      "summary": "New Scientist says the climate mantra is now 'overshoot, peak, decline' as the world struggles to keep the 1.5C target alive.",
+      "why_it_matters": "It signals warming goals slipping, with consequences for weather extremes, insurance and infrastructure costs.",
+      "region": "Global",
+      "topics": [
+        "climate",
+        "science"
+      ],
+      "entities": [],
+      "importance": 2,
+      "follows": null,
+      "storyline_id": null,
+      "published_at": "2026-12-08T10:00:00.000Z",
+      "sources": [
+        {
+          "outlet": "New Scientist",
+          "title": "2026 was the year overshooting the 1.5°C climate target became Plan A",
+          "url": "https://www.newscientist.com/article/2595047-2026-was-the-year-overshooting-1-5c-became-plan-a/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS"
+        }
+      ],
+      "has_article": true
+    },
+    {
+      "id": "2026-12-08T11-c32",
+      "drop": "2026-12-08T11",
+      "headline": "India-Bangladesh Ganges water treaty lapses this week",
+      "summary": "The 30-year pact on sharing Ganges water expires this week, and the neighbors have not discussed its future amid rising tensions.",
+      "why_it_matters": "The dispute could add instability in South Asia, with water shared by hundreds of millions of people.",
+      "region": "Asia",
+      "topics": [
+        "asia",
+        "geopolitics"
+      ],
+      "entities": [
+        "India",
+        "Bangladesh"
+      ],
+      "importance": 2,
+      "follows": null,
+      "storyline_id": null,
+      "published_at": "2026-12-08T09:43:52.000Z",
+      "sources": [
+        {
+          "outlet": "Al Jazeera",
+          "title": "Bangladesh and India face a Ganges dilemma as water treaty nears expiry",
+          "url": "https://www.aljazeera.com/news/2026/12/8/bangladesh-and-india-face-a-ganges-dilemma-as-water-treaty-nears-expiry?traffic_source=rss"
+        }
+      ],
+      "has_article": true
+    },
+    {
+      "id": "2026-12-08T11-c33",
+      "drop": "2026-12-08T11",
+      "headline": "Brazil proposes tax on Big Tech companies",
+      "summary": "President Lula da Silva's government proposed a tax on large technology companies as part of efforts to raise revenue, cut spending and address fiscal concerns.",
+      "why_it_matters": "It could hit US tech firms and add to trade friction with Washington.",
+      "region": "Americas",
+      "topics": [
+        "latin-america",
+        "big-tech",
+        "policy-regulation"
+      ],
+      "entities": [
+        "Lula da Silva",
+        "Brazil"
+      ],
+      "importance": 2,
+      "follows": null,
+      "storyline_id": null,
+      "published_at": "2026-12-08T08:30:43.000Z",
+      "sources": [
+        {
+          "outlet": "Al Jazeera",
+          "title": "Brazil proposes tax on Big Tech companies",
+          "url": "https://www.aljazeera.com/news/2026/12/8/brazil-proposes-tax-on-big-tech-companies?traffic_source=rss"
+        }
+      ],
+      "has_article": true
+    },
+    {
+      "id": "2026-12-08T11-c34",
+      "drop": "2026-12-08T11",
+      "headline": "Report: over half of EU residents face curbs on speech and protest",
+      "summary": "The Civicus Monitor rates France, Italy and Germany among countries 'obstructed' after a year of crackdowns, saying over half the bloc's population lives where protest, speech and organizing rights are restricted.",
+      "why_it_matters": "It bears on Western democratic standards at a time of unrest across Europe.",
+      "region": "Europe",
+      "topics": [
+        "europe",
+        "policy-regulation"
+      ],
+      "entities": [
+        "Civicus Monitor",
+        "European Union"
+      ],
+      "importance": 2,
+      "follows": null,
+      "storyline_id": null,
+      "published_at": "2026-12-08T05:00:50.000Z",
+      "sources": [
+        {
+          "outlet": "The Guardian",
+          "title": "More than half of EU residents now face curbs on speech and protest, report finds",
+          "url": "https://www.theguardian.com/world/2026/dec/08/more-than-half-of-eu-residents-now-face-curbs-on-speech-and-protest-report-finds"
+        }
+      ],
+      "has_article": true
+    },
+    {
+      "id": "2026-12-08T11-c35",
+      "drop": "2026-12-08T11",
+      "headline": "Scientists place neutrino sensors in Lake Superior",
+      "summary": "Researchers are installing sensors deep in Lake Superior to hunt for neutrinos, so-called ghost particles that are hard to detect.",
+      "why_it_matters": "Neutrino studies probe basic physics and cosmic events, with US universities and labs involved.",
+      "region": "US",
+      "topics": [
+        "science"
+      ],
+      "entities": [],
+      "importance": 1,
+      "follows": null,
+      "storyline_id": null,
+      "published_at": "2026-12-08T09:45:14.000Z",
+      "sources": [
+        {
+          "outlet": "NPR",
+          "title": "Scientists install sensors in Lake Superior to spot and study 'ghost particles'",
+          "url": "https://www.npr.org/2026/12/08/nx-s1-6052466/scientists-install-sensors-in-lake-superior-to-spot-and-study-ghost-particles"
+        }
+      ],
+      "has_article": false
+    },
+    {
+      "id": "2026-12-08T11-c36",
+      "drop": "2026-12-08T11",
+      "headline": "Modi's electoral map plan would enlarge India's parliament",
+      "summary": "A bill to expand parliament and redraw constituencies could have far-reaching effects on India's democracy, according to the Guardian's analysis.",
+      "why_it_matters": "It affects the political balance in the world's most populous democracy, a key US partner.",
+      "region": "Asia",
+      "topics": [
+        "asia",
+        "elections"
+      ],
+      "entities": [
+        "Narendra Modi",
+        "India"
+      ],
+      "importance": 2,
+      "follows": null,
+      "storyline_id": null,
+      "published_at": "2026-12-08T07:30:53.000Z",
+      "sources": [
+        {
+          "outlet": "The Guardian",
+          "title": "What Modi’s divisive new electoral map means for India’s weakened democracy",
+          "url": "https://www.theguardian.com/world/2026/dec/07/this-is-india-narendra-modi-hindu-delimitation-electoral-changes"
+        }
+      ],
+      "has_article": true
+    },
+    {
+      "id": "2026-12-08T11-c37",
+      "drop": "2026-12-08T11",
+      "headline": "Gunmen storm Bolivian hospital to free suspected Brazilian crime boss",
+      "summary": "About 32 gunmen raided a hospital in Bolivia trying to free a suspected Brazilian crime boss. Police repelled the attack; two security guards were injured.",
+      "why_it_matters": "It shows the reach of South American organized crime networks tied to drug trafficking.",
+      "region": "Americas",
+      "topics": [
+        "crime-justice",
+        "latin-america"
+      ],
+      "entities": [
+        "Bolivia",
+        "Brazil"
+      ],
+      "importance": 2,
+      "follows": null,
+      "storyline_id": null,
+      "published_at": "2026-12-08T07:50:11.000Z",
+      "sources": [
+        {
+          "outlet": "Al Jazeera",
+          "title": "Gunmen storm hospital in bid to free suspected Brazilian crime boss",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/8/gunmen-storm-hospital-in-bid-to-free-suspected-brazilian-crime-boss?traffic_source=rss"
+        }
+      ],
+      "has_article": false
     }
   ]
 }

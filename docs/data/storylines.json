@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-08T06:22:02Z",
+  "updated_at": "2026-12-08T11:41:15Z",
   "storylines": [
     {
       "id": "sl-france-unrest",
@@ -180,11 +180,16 @@
     {
       "id": "sl-ai-debt-selloff",
       "title": "AI debt worries and market selloff",
-      "summary": "AI stocks fell again as OpenAI is reportedly behind Q4 revenue targets and annualized revenue stalls near $50 billion. CoreWeave and neocloud shares fell Dec. 7 on a share offering. Nvidia rebounded overnight; Oracle heads for its worst year since 2001.",
+      "summary": "AI stocks fell again as OpenAI is reportedly behind Q4 revenue targets. CoreWeave and neocloud shares fell Dec. 7 on a share offering. Nvidia sparked another selloff, but futures point to a modest rebound Dec. 8; Oracle heads for its worst year since 2001.",
       "status": "active",
       "first_seen": "2026-10-16",
-      "last_updated": "2026-12-07",
+      "last_updated": "2026-12-08",
       "events": [
+        {
+          "date": "2026-12-08",
+          "text": "FT reports US tech futures point to a modest rebound after Nvidia sparked the latest bout of AI-trade volatility.",
+          "url": "https://www.ft.com/content/50dc4c18-37f0-4edd-8f92-aa1c8bceb2be?syn-25a6b1a6=1"
+        },
         {
           "date": "2026-12-07",
           "text": "CoreWeave and other neocloud stocks fall on a planned stock offering and a skeptical revenue report, MarketWatch reports; Nasdaq futures rise overnight.",
@@ -285,11 +290,16 @@
     {
       "id": "sl-fed-warsh",
       "title": "Fed under Warsh weighs further hikes",
-      "summary": "November payrolls fell 6,000 though unemployment slipped to 4.0%. Trump demands an immediate big rate cut, but Kalshi prices a 25bp hike at the Dec. 9 meeting at 98% and an FT poll of economists expects back-to-back hikes.",
+      "summary": "November payrolls fell 6,000 though unemployment slipped to 4.0%. Trump demands an immediate big rate cut, but Kalshi prices a 25bp hike at the Dec. 9 meeting at 98%. Warsh wants more open Fed debate; economists expect back-to-back hikes.",
       "status": "active",
       "first_seen": "2026-10-16",
-      "last_updated": "2026-12-07",
+      "last_updated": "2026-12-08",
       "events": [
+        {
+          "date": "2026-12-08",
+          "text": "CNBC reports Warsh wants to reshape how the Fed debates and communicates, and faces resistance, as the Dec. 9 decision nears.",
+          "url": "https://www.cnbc.com/2026/12/08/kevin-warsh-fed-transcripts-debate.html"
+        },
         {
           "date": "2026-12-07",
           "text": "An FT poll shows economists expect back-to-back Fed rate rises, with policymakers looking past market volatility to persistently high inflation.",
@@ -390,11 +400,16 @@
     {
       "id": "sl-midterms-2026",
       "title": "2026 midterm elections",
-      "summary": "Democrats won the House, Senate and most governorships. Schumer, re-elected leader, will retire in 2028 and on Dec. 7 outlined Senate priorities including taxes, the Iran war and AI. Alaska's Democratic governor was sworn in. Louisiana runoff is Dec. 12.",
+      "summary": "Democrats won the House, Senate and most governorships. Schumer, re-elected leader, will retire in 2028; his decision has Democrats watching Ocasio-Cortez's choice. Schumer outlined Senate priorities on Dec. 7. Louisiana runoff is Dec. 12.",
       "status": "active",
       "first_seen": "2026-10-16",
-      "last_updated": "2026-12-07",
+      "last_updated": "2026-12-08",
       "events": [
+        {
+          "date": "2026-12-08",
+          "text": "Democrats await Ocasio-Cortez's decision on a Senate or White House run after Schumer's retirement; donors discuss El-Sayed, The Hill and Axios report.",
+          "url": "https://thehill.com/homenews/campaign/6264281-aoc-ny-senate-white-house/"
+        },
         {
           "date": "2026-12-07",
           "text": "Schumer outlines Democratic Senate priorities including rewriting the tax code, ending the Iran war and regulating AI; Fox reports filibuster talks.",
@@ -765,11 +780,16 @@
     {
       "id": "sl-nvidia-huang",
       "title": "Nvidia CEO Huang spy scandal",
-      "summary": "Released testimony from Nvidia counsel Tim Teter gives a more cautious account than Huang. Sen. Blumenthal probes a $25 million ballroom donation. DOJ is investigating Alice Huang; Blanche says no evidence Nvidia or Huang broke the law. Huang testifies to House Intelligence; Lutnick Dec. 17.",
+      "summary": "Nvidia counsel Tim Teter was questioned about a non-public agreement with China and says Nvidia blocked Supermicro deals. Sen. Blumenthal probes a $25 million ballroom donation. DOJ is investigating Alice Huang. Huang testifies to House Intelligence; Lutnick Dec. 17.",
       "status": "active",
       "first_seen": "2026-11-08",
-      "last_updated": "2026-12-07",
+      "last_updated": "2026-12-08",
       "events": [
+        {
+          "date": "2026-12-08",
+          "text": "BBC reports Teter was questioned about a 'non-public' agreement with China tied to terms Nvidia accepted in acquiring an Israeli firm.",
+          "url": "https://www.bbc.co.uk/news/articles/cqpv9xw7dg8zo?at_medium=RSS&at_campaign=rss"
+        },
         {
           "date": "2026-12-07",
           "text": "Teter transcript released: he felt 'not good' on learning of the affair and says Nvidia blocked Supermicro deals, per CNBC, BBC and Wired.",
@@ -864,11 +884,6 @@
           "date": "2026-12-02",
           "text": "After about 12 hours of House questioning, Republican chairs say Huang acknowledged chip diversion to China and showed 'willful blindness'; Huang denied sharing secrets.",
           "url": "https://www.bbc.co.uk/news/articles/ckjrej1x8zdno?at_medium=RSS&at_campaign=rss"
-        },
-        {
-          "date": "2026-12-02",
-          "text": "Rep. Ro Khanna says Huang told lawmakers Vice President Vance urged Nvidia's board to reinstate him.",
-          "url": "https://www.axios.com/2026/12/02/vance-huang-nvidia-congress-interview-khanna"
         }
       ]
     },
@@ -980,11 +995,21 @@
     {
       "id": "sl-shutdown-dec11",
       "title": "Dec. 11 government funding deadline",
-      "summary": "Congress faces a Friday deadline to fund the government. Trump says a shutdown would force troop withdrawals and halt aid; a Hegseth memo would suspend Ukraine support, though Axios says Pentagon guidance differs. Democrats weigh Iran war funding limits; a farm bill complicates talks.",
+      "summary": "Congress faces a Friday deadline. Thune is assembling a package that may combine funding, defense and farm bills and delay SNAP cuts two years. The Pentagon is reportedly preparing troop and Ukraine aid moves if a shutdown occurs; Iran war limits remain disputed.",
       "status": "active",
       "first_seen": "2026-12-07",
-      "last_updated": "2026-12-07",
+      "last_updated": "2026-12-08",
       "events": [
+        {
+          "date": "2026-12-08",
+          "text": "Thune offers a two-year delay of SNAP cuts in a funding package, leaving House conservatives fuming, The Hill reports.",
+          "url": "https://thehill.com/policy/energy-environment/6264541-senate-thune-government-funding-farm-bill-snap-ndaa/"
+        },
+        {
+          "date": "2026-12-08",
+          "text": "BBC reports the Pentagon is preparing to pull troops from Europe and halt Ukraine aid if the government shuts down.",
+          "url": "https://www.bbc.co.uk/news/articles/cmn503dlkgezo?at_medium=RSS&at_campaign=rss"
+        },
         {
           "date": "2026-12-07",
           "text": "A bipartisan farm bill deal with year-round E15 sales complicates funding talks ahead of Friday's deadline, the Washington Examiner reports.",
