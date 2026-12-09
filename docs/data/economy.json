@@ -1,7 +1,7 @@
 {
   "version": 2,
-  "updated_at": "2026-12-08T23:56:46Z",
-  "read": "Inflation remains the main concern: the Fed is expected to raise rates a quarter point Wednesday even after November payrolls fell. Unemployment is 4.0%, the 10-year yield is about 5%, and mortgage rates sit above 7%. AI-linked stocks are volatile.",
+  "updated_at": "2026-12-09T04:01:28Z",
+  "read": "The Fed is widely expected to raise its target range by 25 basis points Wednesday amid above-target inflation. Unemployment is 4.0%, but November payrolls fell 6,000. The 10-year yield sits near 5% and mortgage rates are above 7%, while AI-linked stocks are volatile.",
   "indicators": [
     {
       "key": "fedfunds",
@@ -9,8 +9,8 @@
       "value": "3.75–4.00",
       "unit": "%",
       "as_of": "2026-12-08",
-      "change": "up 0.25",
-      "note": "Range raised from 3.50–3.75"
+      "change": "",
+      "note": "Previous range was 3.50–3.75"
     },
     {
       "key": "fedfunds_effective",
@@ -19,7 +19,7 @@
       "unit": "%",
       "as_of": "2026-11-01",
       "change": "unch",
-      "note": "Monthly average reading"
+      "note": "Unchanged from October"
     },
     {
       "key": "unrate",
@@ -27,8 +27,8 @@
       "value": "4.00",
       "unit": "%",
       "as_of": "2026-11-01",
-      "change": "down 0.1",
-      "note": "Despite payrolls falling 6,000"
+      "change": "down 0.10",
+      "note": "Fell despite payroll decline"
     },
     {
       "key": "dgs10",
@@ -37,7 +37,7 @@
       "unit": "%",
       "as_of": "2026-12-07",
       "change": "unch",
-      "note": "Hovering near multi-decade highs"
+      "note": "Holding near 5%"
     },
     {
       "key": "dgs2",
@@ -46,7 +46,7 @@
       "unit": "%",
       "as_of": "2026-12-07",
       "change": "unch",
-      "note": "Pricing in further Fed hikes"
+      "note": "Unchanged from prior reading"
     },
     {
       "key": "mortgage30",
@@ -55,7 +55,7 @@
       "unit": "%",
       "as_of": "2026-12-03",
       "change": "unch",
-      "note": "Weekly average, housing still weak"
+      "note": "Little changed week to week"
     }
   ],
   "fed": {
@@ -82,18 +82,23 @@
         "prob": 0.01
       }
     ],
-    "note": "Hike is priced near certain; focus is on Warsh's 2027 guidance and communication changes."
+    "note": "Markets see a quarter-point hike as near certain; 2027 projections are the focus."
   },
   "week_ahead": [
     {
       "date": "2026-12-09",
       "event": "FOMC rate decision",
-      "why_it_matters": "Expected quarter-point hike; guidance on 2027 path."
+      "why_it_matters": "Sets borrowing costs and signals the 2027 path."
+    },
+    {
+      "date": "2026-12-09",
+      "event": "Nvidia 10-Q filing deadline",
+      "why_it_matters": "Missing it could hurt Nvidia's fundraising and AI stocks."
     },
     {
       "date": "2026-12-11",
       "event": "Government funding deadline",
-      "why_it_matters": "A lapse would halt some federal services and pay."
+      "why_it_matters": "A lapse would trigger a shutdown."
     }
   ]
 }

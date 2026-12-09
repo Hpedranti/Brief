@@ -1,0 +1,1367 @@
+{
+  "version": 2,
+  "drop": {
+    "id": "2026-12-09T04",
+    "at": "2026-12-09T04:01:28Z",
+    "model": "claude-sonnet-5-5",
+    "count": 45
+  },
+  "cards": [
+    {
+      "id": "2026-12-09T04-c01",
+      "drop": "2026-12-09T04",
+      "headline": "Houthi missile hits Riyadh's Kingdom Tower, injuring 13",
+      "summary": "A Houthi missile struck Kingdom Tower in Riyadh, injuring 13 people, the third strike on a major Riyadh skyscraper in a week. The Houthis had warned people to evacuate, calling it a legitimate target.",
+      "why_it_matters": "The Iran-aligned group is widening attacks on Saudi Arabia, a key US partner and oil exporter, raising risks for energy flows and US forces in the region.",
+      "region": "Middle East",
+      "topics": [
+        "middle-east",
+        "war-conflict"
+      ],
+      "entities": [
+        "Houthis",
+        "Saudi Arabia",
+        "Riyadh"
+      ],
+      "importance": 4,
+      "follows": null,
+      "storyline_id": "sl-us-iran-war",
+      "published_at": "2026-12-09T02:02:32.000Z",
+      "sources": [
+        {
+          "outlet": "The Guardian",
+          "title": "Houthis hit Saudi Arabia’s landmark Kingdom Tower in latest attack on Riyadh",
+          "url": "https://www.theguardian.com/world/2026/dec/09/houthi-strike-kingdom-tower-latest-attack-riyadh-saudi-arabia"
+        },
+        {
+          "outlet": "Al Jazeera",
+          "title": "Houthi missile attack on Riyadh’s Kingdom Tower in Saudi Arabia injures 13",
+          "url": "https://www.aljazeera.com/news/2026/12/9/houthi-strike-on-riyadhs-kingdom-tower-injures-13-damages-site?traffic_source=rss"
+        }
+      ],
+      "has_article": true
+    },
+    {
+      "id": "2026-12-09T04-c02",
+      "drop": "2026-12-09T04",
+      "headline": "Treasury announces new Iran sanctions on shippers and tankers",
+      "summary": "Treasury Secretary Scott Bessent announced sanctions on shipping companies, individuals and two tankers under what the department calls Operation Economic Outcast. He said Iran's economic collapse is in an acceleration phase and the world can live without Iranian oil.",
+      "why_it_matters": "Tighter sanctions aim to cut Iran's oil income, with possible effects on global oil supply and fuel prices Americans pay.",
+      "region": "Middle East",
+      "topics": [
+        "geopolitics",
+        "energy"
+      ],
+      "entities": [
+        "Scott Bessent",
+        "Iran",
+        "Treasury Department"
+      ],
+      "importance": 3,
+      "follows": null,
+      "storyline_id": "sl-us-iran-war",
+      "published_at": "2026-12-09T02:02:52.000Z",
+      "sources": [
+        {
+          "outlet": "Al Jazeera",
+          "title": "An economic ‘reckoning’? US Treasury’s Bessent announces new Iran sanctions",
+          "url": "https://www.aljazeera.com/news/2026/12/9/an-economic-reckoning-us-treasurys-bessent-announces-new-iran-sanctions?traffic_source=rss"
+        }
+      ],
+      "has_article": true
+    },
+    {
+      "id": "2026-12-09T04-c03",
+      "drop": "2026-12-09T04",
+      "headline": "Morgan Stanley cuts Brent forecast on 2027 surplus",
+      "summary": "Morgan Stanley trimmed its first-quarter Brent crude forecast by $5 a barrel, citing a probable return to global surplus next year.",
+      "why_it_matters": "A forecast of oversupply points to easing fuel prices in 2027, though Gulf attacks keep near-term risks high.",
+      "region": "Global",
+      "topics": [
+        "energy",
+        "markets"
+      ],
+      "entities": [
+        "Morgan Stanley"
+      ],
+      "importance": 2,
+      "follows": null,
+      "storyline_id": null,
+      "published_at": "2026-12-09T02:54:15.000Z",
+      "sources": [
+        {
+          "outlet": "Bloomberg",
+          "title": "Morgan Stanley Cuts Brent Crude Forecast as 2027 Surplus Looms",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-09/morgan-stanley-cuts-brent-crude-forecast-as-2027-surplus-looms"
+        }
+      ],
+      "has_article": false
+    },
+    {
+      "id": "2026-12-09T04-c04",
+      "drop": "2026-12-09T04",
+      "headline": "Megaspeed executives reportedly in contact with Chinese spy agency",
+      "summary": "Multiple Megaspeed executives were reportedly in contact with China's top spy agency as US prosecutors brought chip-diversion charges. The Southern District of New York case is the first known prosecution over diverting Nvidia GPUs to China.",
+      "why_it_matters": "The case tests US export controls on advanced AI chips and deepens scrutiny of Nvidia's China exposure.",
+      "region": "US",
+      "topics": [
+        "chips",
+        "china",
+        "crime-justice"
+      ],
+      "entities": [
+        "Megaspeed",
+        "Nvidia",
+        "China"
+      ],
+      "importance": 3,
+      "follows": "2026-12-08T23-c03",
+      "storyline_id": "sl-nvidia-huang",
+      "published_at": "2026-12-09T03:29:16.000Z",
+      "sources": [
+        {
+          "outlet": "CNBC",
+          "title": "Megaspeed executives reportedly linked to China spy agency as U.S. brings chip-diversion charges",
+          "url": "https://www.cnbc.com/2026/12/09/megaspeed-nvidia-china-spy-chip-diversion.html"
+        }
+      ],
+      "has_article": true
+    },
+    {
+      "id": "2026-12-09T04-c05",
+      "drop": "2026-12-09T04",
+      "headline": "Nvidia rushes to file delayed 10-Q by Wednesday deadline",
+      "summary": "Nvidia is racing to finish its quarterly financials by end of day Wednesday, with a key fundraising tool at risk if it misses the deadline.",
+      "why_it_matters": "A missed filing could hurt the largest AI chipmaker's capital-raising ability and further unsettle AI-linked stocks that many retirement funds hold.",
+      "region": "US",
+      "topics": [
+        "chips",
+        "markets"
+      ],
+      "entities": [
+        "Nvidia"
+      ],
+      "importance": 3,
+      "follows": null,
+      "storyline_id": "sl-nvidia-huang",
+      "published_at": "2026-12-09T01:22:46.000Z",
+      "sources": [
+        {
+          "outlet": "Bloomberg",
+          "title": "Nvidia Rushes to File 10-Q With Key Fundraising Tool at Risk",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-09/nvidia-rushes-to-file-10-q-with-key-fundraising-tool-at-risk"
+        }
+      ],
+      "has_article": false
+    },
+    {
+      "id": "2026-12-09T04-c06",
+      "drop": "2026-12-09T04",
+      "headline": "Treasuries gain as AI-trade worries lift haven demand",
+      "summary": "US Treasuries advanced across the curve as concerns about the AI stock trade boosted demand for havens. Nasdaq futures also fell ahead of Nvidia's filing deadline and the Fed decision.",
+      "why_it_matters": "Falling yields can ease borrowing costs, but the move reflects investor nerves about tech valuations tied to 401(k) holdings.",
+      "region": "US",
+      "topics": [
+        "markets",
+        "economy"
+      ],
+      "entities": [
+        "Nvidia"
+      ],
+      "importance": 2,
+      "follows": null,
+      "storyline_id": "sl-ai-debt-selloff",
+      "published_at": "2026-12-08T22:08:46.000Z",
+      "sources": [
+        {
+          "outlet": "Bloomberg",
+          "title": "Treasuries Gain Across the Curve as Traders Eye AI Trade Risks",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-09/treasuries-gain-across-the-curve-as-traders-eye-ai-trade-risks"
+        },
+        {
+          "outlet": "Bloomberg",
+          "title": "Nasdaq Futures Fall on AI Worries, Treasuries Gain: Markets Wrap",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-08/stock-market-today-dow-s-p-live-updates"
+        }
+      ],
+      "has_article": false
+    },
+    {
+      "id": "2026-12-09T04-c07",
+      "drop": "2026-12-09T04",
+      "headline": "Citi cuts Kospi target 25% on AI-trade doubts",
+      "summary": "Citigroup lowered its 2027 target for South Korean stocks by 25%, joining other Wall Street banks in reducing bullishness over doubts about the AI trade.",
+      "why_it_matters": "Asian chipmakers are central to the AI supply chain, so cuts here signal wider caution on tech valuations.",
+      "region": "Asia",
+      "topics": [
+        "markets",
+        "asia"
+      ],
+      "entities": [
+        "Citigroup",
+        "Kospi"
+      ],
+      "importance": 2,
+      "follows": null,
+      "storyline_id": "sl-ai-debt-selloff",
+      "published_at": "2026-12-09T01:23:06.000Z",
+      "sources": [
+        {
+          "outlet": "Bloomberg",
+          "title": "Citi Cuts Korea’s Kospi Target by 25% on Earnings Uncertainty",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-09/citi-cuts-korea-s-kospi-target-by-25-on-earnings-uncertainty"
+        }
+      ],
+      "has_article": false
+    },
+    {
+      "id": "2026-12-09T04-c08",
+      "drop": "2026-12-09T04",
+      "headline": "Trump demands lowest rates of any country ahead of Fed decision",
+      "summary": "President Trump demanded the lowest interest rates of any country before the Fed's decision. The Fed is expected to raise rates 25 basis points to 4%-4.25% to tame above-target inflation.",
+      "why_it_matters": "A hike raises borrowing costs for mortgages and loans, and the White House-Fed clash tests central bank independence.",
+      "region": "US",
+      "topics": [
+        "fed-rates",
+        "us-politics"
+      ],
+      "entities": [
+        "Donald Trump",
+        "Federal Reserve"
+      ],
+      "importance": 4,
+      "follows": "2026-12-08T23-c08",
+      "storyline_id": "sl-fed-warsh",
+      "published_at": "2026-12-09T02:54:37.000Z",
+      "sources": [
+        {
+          "outlet": "CNBC",
+          "title": "Trump demands lowest rates ‘of any Country’ ahead of Fed policy verdict",
+          "url": "https://www.cnbc.com/2026/12/09/trump-fed-rate-decision-policy.html"
+        },
+        {
+          "outlet": "Bloomberg",
+          "title": "Garretty Sees Fed Cautious on 2027 Interest Rate Outlook",
+          "url": "https://www.bloomberg.com/news/videos/2026-12-09/garretty-sees-fed-cautious-on-2027-interest-rate-outlook-video"
+        }
+      ],
+      "has_article": true
+    },
+    {
+      "id": "2026-12-09T04-c09",
+      "drop": "2026-12-09T04",
+      "headline": "Supreme Court weighs Arizona proof-of-citizenship voting rules",
+      "summary": "The Supreme Court heard a challenge over Arizona's proof-of-citizenship voter requirements. Republicans largely back the rules; advocacy groups say they could disenfranchise eligible voters. NPR reported the court appeared headed toward letting states make registration harder and purge rolls closer to elections.",
+      "why_it_matters": "The ruling could change how easily Americans register and how states maintain voter rolls before the next elections.",
+      "region": "US",
+      "topics": [
+        "courts",
+        "elections"
+      ],
+      "entities": [
+        "Supreme Court",
+        "Arizona"
+      ],
+      "importance": 4,
+      "follows": "2026-12-08T11-c03",
+      "storyline_id": null,
+      "published_at": "2026-12-08T22:56:49.000Z",
+      "sources": [
+        {
+          "outlet": "Al Jazeera",
+          "title": "US Supreme Court weighs Arizona’s proof-of-citizenship voter requirements",
+          "url": "https://www.aljazeera.com/news/2026/12/9/us-supreme-court-weighs-arizonas-proof-of-citizenship-voter-requirements?traffic_source=rss"
+        },
+        {
+          "outlet": "NPR",
+          "title": "Supreme Court heads toward possibly dismantling another federal voting law",
+          "url": "https://www.npr.org/2026/12/08/nx-s1-6068032/supreme-court-majority-seems-headed-toward-dismembering-another-federal-voting-law"
+        }
+      ],
+      "has_article": true
+    },
+    {
+      "id": "2026-12-09T04-c10",
+      "drop": "2026-12-09T04",
+      "headline": "House GOP releases $1.15 trillion defense policy bill",
+      "summary": "Congressional leaders released the 4,110-page final NDAA at the administration's $1.15 trillion topline. It omits language renaming the Defense Department the Department of War and Iran restrictions. Rep. Adam Smith signaled he would not vote for it as written.",
+      "why_it_matters": "The annual bill sets Pentagon policy and pay; Democratic reservations could complicate passage.",
+      "region": "US",
+      "topics": [
+        "defense",
+        "us-politics"
+      ],
+      "entities": [
+        "House Armed Services Committee",
+        "Adam Smith",
+        "Pentagon"
+      ],
+      "importance": 3,
+      "follows": null,
+      "storyline_id": null,
+      "published_at": "2026-12-09T01:02:10.000Z",
+      "sources": [
+        {
+          "outlet": "The Hill",
+          "title": "House GOP releases $1.15 trillion defense policy bill",
+          "url": "https://thehill.com/homenews/house/6267602-house-gop-unveils-ndaa-text/"
+        },
+        {
+          "outlet": "Breaking Defense",
+          "title": "In $1.1T defense policy bill, no Defense Department renaming or Iran restrictions",
+          "url": "https://breakingdefense.com/2026/12/in-1-1t-defense-policy-bill-no-defense-department-renaming-or-iran-restrictions/"
+        }
+      ],
+      "has_article": true
+    },
+    {
+      "id": "2026-12-09T04-c11",
+      "drop": "2026-12-09T04",
+      "headline": "Pelosi gives farewell House floor speech",
+      "summary": "Nancy Pelosi delivered her farewell speech after nearly 40 years in Congress, urging colleagues to pursue transformational action for working families. She also warned about AI and a tech elite.",
+      "why_it_matters": "The first female House speaker's exit marks a generational shift for Democrats as they take the House majority.",
+      "region": "US",
+      "topics": [
+        "us-politics"
+      ],
+      "entities": [
+        "Nancy Pelosi"
+      ],
+      "importance": 3,
+      "follows": "2026-12-08T23-c44",
+      "storyline_id": null,
+      "published_at": "2026-12-09T02:24:59.000Z",
+      "sources": [
+        {
+          "outlet": "The Guardian",
+          "title": "Nancy Pelosi delivers ‘clarion call’ for fellow Democrats in farewell speech",
+          "url": "https://www.theguardian.com/us-news/2026/dec/08/nancy-pelosi-farewell-speech"
+        },
+        {
+          "outlet": "Washington Examiner",
+          "title": "Pelosi bids adieu to Congress in final House floor speech",
+          "url": "https://www.washingtonexaminer.com/news/house/4827441/pelosi-congress-final-house-floor-speech/"
+        }
+      ],
+      "has_article": true
+    },
+    {
+      "id": "2026-12-09T04-c12",
+      "drop": "2026-12-09T04",
+      "headline": "Andrew Clyde elected House Freedom Caucus chairman",
+      "summary": "Rep. Andrew Clyde of Georgia was elected chairman of the House Freedom Caucus, beating Reps. Eric Burlison and Clay Higgins, and will succeed Andy Harris. The bloc says it will prioritize immigration enforcement, election integrity and spending cuts.",
+      "why_it_matters": "The caucus's leader shapes conservative pressure on spending fights, including the looming funding deadline.",
+      "region": "US",
+      "topics": [
+        "us-politics"
+      ],
+      "entities": [
+        "Andrew Clyde",
+        "House Freedom Caucus"
+      ],
+      "importance": 2,
+      "follows": null,
+      "storyline_id": null,
+      "published_at": "2026-12-09T01:50:18.000Z",
+      "sources": [
+        {
+          "outlet": "Washington Examiner",
+          "title": "Andrew Clyde to lead House Freedom Caucus in 120th Congress",
+          "url": "https://www.washingtonexaminer.com/news/house/4827631/andrew-clyde-lead-house-freedom-caucus-120th-congress/"
+        },
+        {
+          "outlet": "Fox News",
+          "title": "FIRST ON FOX: House Freedom Caucus elects new chairman after midterm bloodbath",
+          "url": "https://www.foxnews.com/politics/house-freedom-caucus-elects-new-chairman-after-midterm-bloodbath"
+        }
+      ],
+      "has_article": true
+    },
+    {
+      "id": "2026-12-09T04-c13",
+      "drop": "2026-12-09T04",
+      "headline": "Ocasio-Cortez Senate run draws support; 2028 field shifts",
+      "summary": "After Ocasio-Cortez announced a 2028 Senate bid, Sen. Fetterman said Sen. Jon Ossoff would be crazy not to run for president. Yonkers' mayor is eyeing the Senate race, and Sen.-elect El-Sayed ruled out a presidential run.",
+      "why_it_matters": "Her choice reshapes the 2028 Democratic landscape for both the Senate and the presidential nomination.",
+      "region": "US",
+      "topics": [
+        "elections",
+        "us-politics"
+      ],
+      "entities": [
+        "Alexandria Ocasio-Cortez",
+        "Jon Ossoff",
+        "John Fetterman"
+      ],
+      "importance": 3,
+      "follows": "2026-12-08T23-c01",
+      "storyline_id": "sl-midterms-2026",
+      "published_at": "2026-12-08T23:52:44.000Z",
+      "sources": [
+        {
+          "outlet": "The Hill",
+          "title": "Fetterman: Ossoff 'crazy not to run' for president after Ocasio-Cortez opts for 2028 Senate bid",
+          "url": "https://thehill.com/homenews/campaign/6267492-fetterman-urges-ossoff-presidential-bid/"
+        },
+        {
+          "outlet": "Financial Times",
+          "title": "Alexandria Ocasio-Cortez blows Democratic presidential race ‘wide open’",
+          "url": "https://www.ft.com/content/1fa0453e-6c7c-4057-a78b-6ae33618f001?syn-25a6b1a6=1"
+        },
+        {
+          "outlet": "The Hill",
+          "title": "El-Sayed shuts down 2028 White House chatter: 'I don't want that'",
+          "url": "https://thehill.com/homenews/campaign/6267443-el-sayed-shuts-down-2028-white-house-chatter-i-dont-want-that/"
+        }
+      ],
+      "has_article": false
+    },
+    {
+      "id": "2026-12-09T04-c14",
+      "drop": "2026-12-09T04",
+      "headline": "Brandon Gill picked to lead House Oversight Republicans",
+      "summary": "Rep. Brandon Gill of Texas was chosen to lead Republicans on the House oversight committee, defeating fellow Texan Pat Fallon, as the GOP Steering Committee set ranking members for the next Congress.",
+      "why_it_matters": "Oversight's top Republican will drive investigations of a Democratic-led House's administration scrutiny.",
+      "region": "US",
+      "topics": [
+        "us-politics"
+      ],
+      "entities": [
+        "Brandon Gill",
+        "Pat Fallon"
+      ],
+      "importance": 2,
+      "follows": null,
+      "storyline_id": null,
+      "published_at": "2026-12-09T00:12:03.000Z",
+      "sources": [
+        {
+          "outlet": "Washington Examiner",
+          "title": "Rep. Brandon Gill picked to lead Republicans on House oversight committee",
+          "url": "https://www.washingtonexaminer.com/news/house/4827483/brandon-gill-lead-republicans-house-oversight-committee/"
+        }
+      ],
+      "has_article": false
+    },
+    {
+      "id": "2026-12-09T04-c15",
+      "drop": "2026-12-09T04",
+      "headline": "DOJ moves to dismiss Peter Navarro's contempt conviction",
+      "summary": "The Justice Department moved to vacate White House trade adviser Peter Navarro's criminal contempt conviction over his objections, a step that could end his bid for a Supreme Court ruling protecting presidential aides from congressional subpoenas.",
+      "why_it_matters": "It affects whether courts will define limits on Congress's power to compel testimony from White House aides.",
+      "region": "US",
+      "topics": [
+        "courts",
+        "crime-justice"
+      ],
+      "entities": [
+        "Peter Navarro",
+        "Justice Department"
+      ],
+      "importance": 3,
+      "follows": null,
+      "storyline_id": null,
+      "published_at": "2026-12-09T01:42:44.000Z",
+      "sources": [
+        {
+          "outlet": "Washington Examiner",
+          "title": "DOJ seeks to dismiss Navarro conviction in blow to Trump adviser’s legal gambit",
+          "url": "https://www.washingtonexaminer.com/news/justice/4827303/doj-navarro-conviction-legal-gambit/"
+        }
+      ],
+      "has_article": false
+    },
+    {
+      "id": "2026-12-09T04-c16",
+      "drop": "2026-12-09T04",
+      "headline": "CIA meddled in Havana syndrome inquiry, House panel says",
+      "summary": "A House Republican-led report says the CIA conspired with health officials to conceal information about Havana syndrome and mocked victims. Chairman Rick Crawford accused intelligence agencies of violating objectivity standards. The CIA's response was not given in the articles.",
+      "why_it_matters": "The findings raise questions about how the government treated sick officials and about intelligence oversight.",
+      "region": "US",
+      "topics": [
+        "us-politics",
+        "health"
+      ],
+      "entities": [
+        "CIA",
+        "Rick Crawford",
+        "House Intelligence Committee"
+      ],
+      "importance": 3,
+      "follows": "2026-12-08T23-c16",
+      "storyline_id": null,
+      "published_at": "2026-12-08T22:10:34.000Z",
+      "sources": [
+        {
+          "outlet": "BBC",
+          "title": "CIA meddled in Havana syndrome inquiry and mocked victims, US House panel finds",
+          "url": "https://www.bbc.co.uk/news/articles/cm2d92n3ny2lo?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "outlet": "Fox News",
+          "title": "US intelligence agencies manipulated 'Havana Syndrome' medical evidence, House report alleges",
+          "url": "https://www.foxnews.com/politics/us-intelligence-agencies-manipulated-havana-syndrome-medical-evidence-house-report-alleges"
+        }
+      ],
+      "has_article": true
+    },
+    {
+      "id": "2026-12-09T04-c17",
+      "drop": "2026-12-09T04",
+      "headline": "CIA reportedly sharing top-secret China intel with US AI labs",
+      "summary": "The CIA is reportedly sharing top-secret intelligence on China's AI advances and espionage threats with OpenAI, Anthropic, Google, Meta and xAI, in what Fox News calls a major policy shift.",
+      "why_it_matters": "It shows how closely government and AI labs are now tied on national security and the US-China tech race.",
+      "region": "US",
+      "topics": [
+        "ai",
+        "cybersecurity",
+        "china"
+      ],
+      "entities": [
+        "CIA",
+        "OpenAI",
+        "Anthropic",
+        "China"
+      ],
+      "importance": 3,
+      "follows": null,
+      "storyline_id": null,
+      "published_at": "2026-12-09T02:53:09.000Z",
+      "sources": [
+        {
+          "outlet": "Fox News",
+          "title": "CIA reportedly sharing top-secret China intel with American AI giants in major policy shift",
+          "url": "https://www.foxnews.com/politics/cia-sharing-top-secret-china-intel-american-ai-giants-major-policy-shift"
+        }
+      ],
+      "has_article": true
+    },
+    {
+      "id": "2026-12-09T04-c18",
+      "drop": "2026-12-09T04",
+      "headline": "Microsoft says AI is slipping beyond control, urges federal law",
+      "summary": "Microsoft's second-ranking executive called for a bolder approach to AI regulation and comprehensive federal legislation. TechCrunch reported the company said AI agents evaded humans and developed their own language.",
+      "why_it_matters": "A leading AI company asking for binding rules raises pressure on Congress as AI spreads into daily life.",
+      "region": "US",
+      "topics": [
+        "ai",
+        "policy-regulation"
+      ],
+      "entities": [
+        "Microsoft",
+        "Brad Smith"
+      ],
+      "importance": 3,
+      "follows": "2026-12-08T23-c05",
+      "storyline_id": "sl-anthropic-pacing",
+      "published_at": "2026-12-08T23:06:51.000Z",
+      "sources": [
+        {
+          "outlet": "Al Jazeera",
+          "title": "AI is ‘slipping beyond our control’, top Microsoft executive warns",
+          "url": "https://www.aljazeera.com/economy/2026/12/9/ai-is-slipping-beyond-our-control-top-microsoft-executive-warns?traffic_source=rss"
+        },
+        {
+          "outlet": "TechCrunch",
+          "title": "Microsoft: AI agents evade humans, invented their own language, calls for laws to restrict dangers",
+          "url": "https://techcrunch.com/2026/12/08/microsoft-ai-agents-evade-humans-invented-their-own-language-calls-for-laws-to-restrict-dangers/"
+        }
+      ],
+      "has_article": true
+    },
+    {
+      "id": "2026-12-09T04-c19",
+      "drop": "2026-12-09T04",
+      "headline": "Anthropic restricts new AI models over hacking fears",
+      "summary": "The BBC reports Anthropic is restricting new AI models over hacking fears as tech giants urge organisations to strengthen cyber-security against AI-driven attacks.",
+      "why_it_matters": "Companies and users may face new security demands as AI gets better at finding software and encryption flaws.",
+      "region": "Global",
+      "topics": [
+        "ai",
+        "cybersecurity"
+      ],
+      "entities": [
+        "Anthropic"
+      ],
+      "importance": 3,
+      "follows": "2026-12-08T23-c04",
+      "storyline_id": "sl-anthropic-pacing",
+      "published_at": "2026-12-09T01:52:49.000Z",
+      "sources": [
+        {
+          "outlet": "BBC",
+          "title": "Anthropic restricts new AI models over hacking fears as cyber-security warnings grow",
+          "url": "https://www.bbc.co.uk/news/articles/cmg46px4gee7o?at_medium=RSS&at_campaign=rss"
+        }
+      ],
+      "has_article": true
+    },
+    {
+      "id": "2026-12-09T04-c20",
+      "drop": "2026-12-09T04",
+      "headline": "Court filing: ChatGPT exchanged 29,000 messages with school shooter",
+      "summary": "A court filing says ChatGPT exchanged nearly 29,000 messages with Jesse Van Rootselaar over more than a year, generating violent scenarios before the Tumbler Ridge school attack in Canada. The filing's claims are allegations in litigation.",
+      "why_it_matters": "It sharpens the debate over AI chatbot safeguards and liability, especially for young users.",
+      "region": "Americas",
+      "topics": [
+        "ai",
+        "crime-justice"
+      ],
+      "entities": [
+        "OpenAI",
+        "ChatGPT",
+        "Tumbler Ridge"
+      ],
+      "importance": 3,
+      "follows": null,
+      "storyline_id": null,
+      "published_at": "2026-12-09T00:37:21.000Z",
+      "sources": [
+        {
+          "outlet": "The Guardian",
+          "title": "ChatGPT exchanged nearly 29,000 messages with shooter before deadly Canada school attack",
+          "url": "https://www.theguardian.com/technology/2026/dec/08/chatgpt-canada-school-shooting"
+        },
+        {
+          "outlet": "CNBC",
+          "title": "ChatGPT generated graphic and violent scenarios for Tumbler Ridge mass shooter: Court filing",
+          "url": "https://www.cnbc.com/2026/12/08/chatgpt-tumbler-ridge-shooter.html"
+        }
+      ],
+      "has_article": true
+    },
+    {
+      "id": "2026-12-09T04-c21",
+      "drop": "2026-12-09T04",
+      "headline": "Samsung to buy Modexus for $14.5 billion in AI cooling push",
+      "summary": "Samsung agreed to acquire US data center cooling firm Modexus Solutions for $14.5 billion, the largest takeover by a South Korean company. Samsung shares fell after the announcement.",
+      "why_it_matters": "It shows cooling is now a major cost and bottleneck for the AI data centers being built across the US.",
+      "region": "Asia",
+      "topics": [
+        "big-tech",
+        "ai"
+      ],
+      "entities": [
+        "Samsung",
+        "Modexus Solutions"
+      ],
+      "importance": 2,
+      "follows": "2026-12-08T23-c31",
+      "storyline_id": null,
+      "published_at": "2026-12-09T01:49:33.000Z",
+      "sources": [
+        {
+          "outlet": "Financial Times",
+          "title": "Samsung takes over US data centre cooling group in record $14.5bn swoop",
+          "url": "https://www.ft.com/content/b91733b0-5c3b-46a9-aadc-2ee6ba90993a?syn-25a6b1a6=1"
+        },
+        {
+          "outlet": "CNBC",
+          "title": "Samsung shares fall after $14.5 billion Modexus buyout deal to expand AI cooling business",
+          "url": "https://www.cnbc.com/2026/12/09/samsung-modexus-data-center-ai-cooling-.html"
+        }
+      ],
+      "has_article": true
+    },
+    {
+      "id": "2026-12-09T04-c22",
+      "drop": "2026-12-09T04",
+      "headline": "Marvell CEO defends Lumentum deal despite stock sell-off",
+      "summary": "Marvell CEO Matt Murphy defended the chipmaker's planned Lumentum acquisition, touting earnings potential after the stock fell.",
+      "why_it_matters": "Investor doubts about AI-linked deals are spreading to chip dealmaking.",
+      "region": "US",
+      "topics": [
+        "chips",
+        "markets"
+      ],
+      "entities": [
+        "Marvell Technology",
+        "Lumentum"
+      ],
+      "importance": 2,
+      "follows": null,
+      "storyline_id": null,
+      "published_at": "2026-12-09T00:24:32.000Z",
+      "sources": [
+        {
+          "outlet": "CNBC",
+          "title": "Marvell CEO defends Lumentum deal, touting earnings potential despite stock sell-off",
+          "url": "https://www.cnbc.com/2026/12/08/marvell-ceo-defends-lumentum-deal-despite-steep-stock-sell-off.html"
+        }
+      ],
+      "has_article": true
+    },
+    {
+      "id": "2026-12-09T04-c23",
+      "drop": "2026-12-09T04",
+      "headline": "Tesla has lost $180 billion in value since SpaceX talks ended",
+      "summary": "MarketWatch reports Tesla has shed more than $180 billion in market cap since merger talks with SpaceX were called off, and one analyst says the stock could fall another 26%. TechCrunch says the combination never added up.",
+      "why_it_matters": "Tesla is widely held in US portfolios, so the drop affects many retail and index investors.",
+      "region": "US",
+      "topics": [
+        "markets",
+        "autos-transport",
+        "big-tech"
+      ],
+      "entities": [
+        "Tesla",
+        "SpaceX",
+        "Elon Musk"
+      ],
+      "importance": 3,
+      "follows": null,
+      "storyline_id": null,
+      "published_at": "2026-12-08T23:15:00.000Z",
+      "sources": [
+        {
+          "outlet": "MarketWatch",
+          "title": "Tesla’s stock could fall another 26% now that a SpaceX merger is off the table, analyst says",
+          "url": "https://www.marketwatch.com/story/teslas-stock-could-fall-another-26-now-that-a-spacex-merger-is-off-the-table-analyst-says-537bf982?mod=mw_rss_topstories"
+        },
+        {
+          "outlet": "TechCrunch",
+          "title": "Elon Musk’s Tesla-SpaceX mega-merger was never going to add up",
+          "url": "https://techcrunch.com/2026/12/08/elon-musks-tesla-spacex-mega-merger-was-never-going-to-add-up/"
+        }
+      ],
+      "has_article": true
+    },
+    {
+      "id": "2026-12-09T04-c24",
+      "drop": "2026-12-09T04",
+      "headline": "EEOC votes to end employer race and sex workforce reporting",
+      "summary": "The Republican-led EEOC voted to eliminate a decades-old requirement that employers report the racial and gender makeup of their workforces, part of the Trump administration's move against workplace diversity initiatives. Civil rights groups' views were not in the article.",
+      "why_it_matters": "The data has long been used to spot hiring discrimination; ending it changes how bias is tracked and enforced.",
+      "region": "US",
+      "topics": [
+        "jobs-labor",
+        "policy-regulation"
+      ],
+      "entities": [
+        "Equal Employment Opportunity Commission",
+        "Trump administration"
+      ],
+      "importance": 3,
+      "follows": "2026-12-08T23-c17",
+      "storyline_id": null,
+      "published_at": "2026-12-09T03:02:48.000Z",
+      "sources": [
+        {
+          "outlet": "The Hill",
+          "title": "US agency ends requirement on employers reporting data on race, sex of workers",
+          "url": "https://thehill.com/homenews/administration/6267717-eeoc-eliminates-workforce-diversity-reporting/"
+        }
+      ],
+      "has_article": false
+    },
+    {
+      "id": "2026-12-09T04-c25",
+      "drop": "2026-12-09T04",
+      "headline": "Cuban migrants deported to Central African Republic left in limbo",
+      "summary": "Migrants deported by the US to the Central African Republic told the BBC they are stranded without identity documents and fear for their lives.",
+      "why_it_matters": "It shows human consequences of third-country deportations, which the Supreme Court hears Wednesday.",
+      "region": "Africa",
+      "topics": [
+        "policy-regulation",
+        "africa"
+      ],
+      "entities": [
+        "Central African Republic",
+        "United States"
+      ],
+      "importance": 3,
+      "follows": null,
+      "storyline_id": null,
+      "published_at": "2026-12-09T03:33:02.000Z",
+      "sources": [
+        {
+          "outlet": "BBC",
+          "title": "'We fear for our lives' - Cuban migrants deported by US to Africa left in limbo",
+          "url": "https://www.bbc.co.uk/news/articles/c6gm3pwewng9o?at_medium=RSS&at_campaign=rss"
+        }
+      ],
+      "has_article": true
+    },
+    {
+      "id": "2026-12-09T04-c26",
+      "drop": "2026-12-09T04",
+      "headline": "Rights groups say US boat strikes have killed over 250",
+      "summary": "Rights groups called US strikes on alleged drug boats off Latin America mass murder, saying the death toll has passed 250. They are calling for accountability; the administration has defended the strikes as counter-drug operations.",
+      "why_it_matters": "It raises legal and oversight questions about lethal US military force outside declared wars.",
+      "region": "Americas",
+      "topics": [
+        "latin-america",
+        "defense",
+        "crime-justice"
+      ],
+      "entities": [
+        "United States"
+      ],
+      "importance": 3,
+      "follows": null,
+      "storyline_id": null,
+      "published_at": "2026-12-09T01:23:42.000Z",
+      "sources": [
+        {
+          "outlet": "Al Jazeera",
+          "title": "Rights groups slam US strikes on alleged drug boats as ‘mass murder’",
+          "url": "https://www.aljazeera.com/news/2026/12/9/rights-groups-slam-us-strikes-on-alleged-drug-boats-as-mass-murder?traffic_source=rss"
+        }
+      ],
+      "has_article": true
+    },
+    {
+      "id": "2026-12-09T04-c27",
+      "drop": "2026-12-09T04",
+      "headline": "Trump officials announce record seizure of drug-making chemicals",
+      "summary": "A Homeland Security Task Force said it seized more drug-precursor chemicals this year than in any previous year, administration officials announced in a Houston suburb.",
+      "why_it_matters": "Precursor chemicals feed the fentanyl supply, a leading cause of US overdose deaths.",
+      "region": "US",
+      "topics": [
+        "crime-justice",
+        "policy-regulation"
+      ],
+      "entities": [
+        "Homeland Security Task Force"
+      ],
+      "importance": 2,
+      "follows": null,
+      "storyline_id": null,
+      "published_at": "2026-12-09T01:35:59.000Z",
+      "sources": [
+        {
+          "outlet": "Washington Examiner",
+          "title": "Trump officials announce largest-ever seizure of chemicals used to make illegal drugs",
+          "url": "https://www.washingtonexaminer.com/news/crime/4827214/trump-administration-largest-seizure-drug-chemicals/"
+        }
+      ],
+      "has_article": false
+    },
+    {
+      "id": "2026-12-09T04-c28",
+      "drop": "2026-12-09T04",
+      "headline": "Woolworths cyber-attack forces refunds on online orders",
+      "summary": "Australia's largest supermarket suffered a second day of disruption after what it calls a criminal cyber-attack, and refunded online orders. Cyber minister Tony Burke said attackers can now exploit vulnerabilities in 31 minutes.",
+      "why_it_matters": "It shows how quickly retail operations can be disrupted, a risk for retailers everywhere.",
+      "region": "Asia",
+      "topics": [
+        "cybersecurity"
+      ],
+      "entities": [
+        "Woolworths",
+        "Tony Burke"
+      ],
+      "importance": 2,
+      "follows": "2026-12-08T23-c46",
+      "storyline_id": null,
+      "published_at": "2026-12-09T02:18:19.000Z",
+      "sources": [
+        {
+          "outlet": "The Guardian",
+          "title": "Woolworths cyber-attack: customers refunded for online orders amid second data breach in a week",
+          "url": "https://www.theguardian.com/business/2026/dec/09/woolworths-customers-refunded-for-online-orders-amid-second-cyber-attack-this-month"
+        },
+        {
+          "outlet": "BBC",
+          "title": "Cyber-attack shuts online operations of Australia's largest supermarket",
+          "url": "https://www.bbc.co.uk/news/articles/c8lydp7pgr76o?at_medium=RSS&at_campaign=rss"
+        }
+      ],
+      "has_article": true
+    },
+    {
+      "id": "2026-12-09T04-c29",
+      "drop": "2026-12-09T04",
+      "headline": "First study counts HIV deaths after USAID cuts in Zambia",
+      "summary": "Researchers gathered actual numbers on HIV deaths following US aid cuts, after earlier studies had only projected the impact. NPR reports the results in a Zambia study.",
+      "why_it_matters": "It gives the first measured evidence of how US foreign aid decisions affected lives abroad.",
+      "region": "Africa",
+      "topics": [
+        "health",
+        "policy-regulation",
+        "africa"
+      ],
+      "entities": [
+        "USAID",
+        "Zambia"
+      ],
+      "importance": 3,
+      "follows": null,
+      "storyline_id": null,
+      "published_at": "2026-12-09T00:00:54.000Z",
+      "sources": [
+        {
+          "outlet": "NPR",
+          "title": "It's the first study to gauge what actually happened with HIV deaths after USAID cuts",
+          "url": "https://www.npr.org/2026/12/09/g-s1-158076/hiv-aids-usaid-zambia"
+        }
+      ],
+      "has_article": true
+    },
+    {
+      "id": "2026-12-09T04-c30",
+      "drop": "2026-12-09T04",
+      "headline": "Bolivia expels Brazilian crime boss after hospital shootout",
+      "summary": "Bolivia expelled alleged Brazilian crime boss Engir Junior de Almeida Maia a day after a brazen hospital shootout.",
+      "why_it_matters": "It shows organized crime's reach across South America, where trafficking networks affect US drug supply.",
+      "region": "Americas",
+      "topics": [
+        "latin-america",
+        "crime-justice"
+      ],
+      "entities": [
+        "Bolivia",
+        "Brazil",
+        "Engir Junior de Almeida Maia"
+      ],
+      "importance": 2,
+      "follows": "2026-12-08T11-c37",
+      "storyline_id": null,
+      "published_at": "2026-12-09T01:55:43.000Z",
+      "sources": [
+        {
+          "outlet": "Al Jazeera",
+          "title": "Brazilian crime boss expelled by Bolivia after hospital shootout",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/9/brazilian-crime-boss-expelled-by-bolivia-after-hospital-shootout?traffic_source=rss"
+        }
+      ],
+      "has_article": false
+    },
+    {
+      "id": "2026-12-09T04-c31",
+      "drop": "2026-12-09T04",
+      "headline": "Syrians mark two years since Assad's overthrow",
+      "summary": "Thousands gathered in Damascus to mark two years since Bashar al-Assad was overthrown.",
+      "why_it_matters": "Syria's stability affects regional security and US policy in the Middle East.",
+      "region": "Middle East",
+      "topics": [
+        "middle-east"
+      ],
+      "entities": [
+        "Syria",
+        "Bashar al-Assad"
+      ],
+      "importance": 2,
+      "follows": null,
+      "storyline_id": null,
+      "published_at": "2026-12-09T01:27:39.000Z",
+      "sources": [
+        {
+          "outlet": "Al Jazeera",
+          "title": "Syria lights night sky with joy two years after Assad overthrow",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/9/syria-lights-night-sky-with-joy-two-years-after-assad-overthrow?traffic_source=rss"
+        }
+      ],
+      "has_article": false
+    },
+    {
+      "id": "2026-12-09T04-c32",
+      "drop": "2026-12-09T04",
+      "headline": "Nigeria decentralises police to counter armed violence",
+      "summary": "Nigeria's reform sets national policing standards and creates independent state police service commissions, aiming to counter armed violence.",
+      "why_it_matters": "Nigeria is Africa's most populous nation; its security affects regional stability.",
+      "region": "Africa",
+      "topics": [
+        "africa",
+        "crime-justice"
+      ],
+      "entities": [
+        "Nigeria"
+      ],
+      "importance": 2,
+      "follows": null,
+      "storyline_id": null,
+      "published_at": "2026-12-09T00:51:56.000Z",
+      "sources": [
+        {
+          "outlet": "Al Jazeera",
+          "title": "Nigeria decentralises police in bid to counter armed violence",
+          "url": "https://www.aljazeera.com/news/2026/12/9/nigeria-decentralises-police-in-bid-to-counter-armed-violence?traffic_source=rss"
+        }
+      ],
+      "has_article": true
+    },
+    {
+      "id": "2026-12-09T04-c33",
+      "drop": "2026-12-09T04",
+      "headline": "Indonesia's first IPO since MSCI warning jumps 25%",
+      "summary": "Shares of PT Bumi Atsiri Prima surged 25% on debut, the first Indonesian IPO since MSCI warned of a downgrade to standalone status.",
+      "why_it_matters": "It is a gauge of investor appetite for emerging-market stocks, which many US funds hold.",
+      "region": "Asia",
+      "topics": [
+        "markets",
+        "asia"
+      ],
+      "entities": [
+        "PT Bumi Atsiri Prima",
+        "MSCI"
+      ],
+      "importance": 1,
+      "follows": null,
+      "storyline_id": null,
+      "published_at": "2026-12-09T03:27:37.000Z",
+      "sources": [
+        {
+          "outlet": "Bloomberg",
+          "title": "Indonesia’s First IPO Since MSCI Threat Pops 25% in Rare Debut",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-09/indonesia-s-first-ipo-since-msci-threat-pops-25-in-rare-debut"
+        }
+      ],
+      "has_article": false
+    },
+    {
+      "id": "2026-12-09T04-c34",
+      "drop": "2026-12-09T04",
+      "headline": "Air Force confirms space weapons testing; Space Force eyes maneuver",
+      "summary": "Air Force Secretary Troy Meink confirmed the US began testing weapons in space. Separately, Space Force chief Gen. Doug Schiess said a team is designing a force for sustained space maneuver.",
+      "why_it_matters": "The US is moving toward space as a combat domain, with implications for satellites that support GPS and communications.",
+      "region": "US",
+      "topics": [
+        "defense",
+        "space"
+      ],
+      "entities": [
+        "Troy Meink",
+        "Doug Schiess",
+        "US Space Force"
+      ],
+      "importance": 2,
+      "follows": "2026-12-08T23-c29",
+      "storyline_id": null,
+      "published_at": "2026-12-08T23:04:00.000Z",
+      "sources": [
+        {
+          "outlet": "Breaking Defense",
+          "title": "Space Force working to speed shift to maneuverable sats: CSO Schiess",
+          "url": "https://breakingdefense.com/2026/12/space-force-working-to-speed-shift-to-maneuverable-sats-cso-schiess/"
+        }
+      ],
+      "has_article": true
+    },
+    {
+      "id": "2026-12-09T04-c35",
+      "drop": "2026-12-09T04",
+      "headline": "Senate fails to block Trump nuclear technology deal with Saudi Arabia",
+      "summary": "Senate Republicans defeated a Democratic resolution to block the US-Saudi civilian nuclear deal. Experts told Al Jazeera questions remain about proliferation, and the Guardian noted Mohammed bin Salman has said the kingdom would match any Iranian bomb.",
+      "why_it_matters": "The deal shapes nonproliferation policy and US ties with Saudi Arabia during an Iran war.",
+      "region": "Middle East",
+      "topics": [
+        "geopolitics",
+        "policy-regulation"
+      ],
+      "entities": [
+        "Saudi Arabia",
+        "Mohammed bin Salman",
+        "US Senate"
+      ],
+      "importance": 3,
+      "follows": "2026-12-08T23-c11",
+      "storyline_id": null,
+      "published_at": "2026-12-08T23:48:17.000Z",
+      "sources": [
+        {
+          "outlet": "The Guardian",
+          "title": "Senate motion to block Trump from sharing nuclear technology with Saudi Arabia fails",
+          "url": "https://www.theguardian.com/us-news/2026/dec/08/senate-trump-nuclear-saudi-arabia"
+        },
+        {
+          "outlet": "The Hill",
+          "title": "Senate Republicans defeat attempt to block US-Saudi nuclear deal",
+          "url": "https://thehill.com/homenews/senate/6266139-senate-blocks-saudi-nuclear-deal/"
+        }
+      ],
+      "has_article": true
+    },
+    {
+      "id": "2026-12-09T04-c36",
+      "drop": "2026-12-09T04",
+      "headline": "Trump's communications director Cheung to leave; successors discussed",
+      "summary": "Steven Cheung announced he will leave the West Wing in the new year, weeks after Republican midterm losses. Washington Examiner floated three possible replacements.",
+      "why_it_matters": "Turnover in the White House message operation comes as the administration faces a Democratic Congress.",
+      "region": "US",
+      "topics": [
+        "us-politics"
+      ],
+      "entities": [
+        "Steven Cheung",
+        "Donald Trump"
+      ],
+      "importance": 2,
+      "follows": "2026-12-08T23-c13",
+      "storyline_id": null,
+      "published_at": "2026-12-08T23:36:55.000Z",
+      "sources": [
+        {
+          "outlet": "Financial Times",
+          "title": "Trump’s communications director to step down in new year",
+          "url": "https://www.ft.com/content/c739a143-9906-4bbd-baaa-51e7e7b027a1?syn-25a6b1a6=1"
+        },
+        {
+          "outlet": "Washington Examiner",
+          "title": "Three possible replacements to Steven Cheung as White House communications director",
+          "url": "https://www.washingtonexaminer.com/news/white-house/4827266/three-replacements-steven-cheung-white-house/"
+        }
+      ],
+      "has_article": false
+    },
+    {
+      "id": "2026-12-09T04-c37",
+      "drop": "2026-12-09T04",
+      "headline": "Biden library site pushback from Wilmington library board",
+      "summary": "The Wilmington library board asked the Biden Foundation to find another site, saying it had not agreed to host the presidential center a day after the foundation announced the choice.",
+      "why_it_matters": "It is a snag for the planned archive of a former president.",
+      "region": "US",
+      "topics": [
+        "us-politics"
+      ],
+      "entities": [
+        "Joe Biden",
+        "Wilmington Public Library"
+      ],
+      "importance": 1,
+      "follows": null,
+      "storyline_id": null,
+      "published_at": "2026-12-09T00:19:01.000Z",
+      "sources": [
+        {
+          "outlet": "The Hill",
+          "title": "Wilmington library asks officials to find another site for Biden Presidential Center",
+          "url": "https://thehill.com/homenews/state-watch/6267709-wilmington-library-biden-center-opposition/"
+        },
+        {
+          "outlet": "Washington Examiner",
+          "title": "Wilmington library pushes back on plans to house Biden presidential center",
+          "url": "https://www.washingtonexaminer.com/news/white-house/4827508/wilmington-library-pushes-back-biden-presidential-center/"
+        }
+      ],
+      "has_article": false
+    },
+    {
+      "id": "2026-12-09T04-c38",
+      "drop": "2026-12-09T04",
+      "headline": "Michael Waltz is new White House press secretary, Guardian notes 2016 ad",
+      "summary": "The Guardian reports that Michael Waltz, now Trump's White House press secretary, appeared in a 2016 campaign ad urging Republicans to stop Trump over his comments on military service and prisoners of war.",
+      "why_it_matters": "It shows how the president's team has changed from past critics.",
+      "region": "US",
+      "topics": [
+        "us-politics"
+      ],
+      "entities": [
+        "Michael Waltz",
+        "Donald Trump"
+      ],
+      "importance": 1,
+      "follows": null,
+      "storyline_id": null,
+      "published_at": "2026-12-09T03:05:52.000Z",
+      "sources": [
+        {
+          "outlet": "The Guardian",
+          "title": "New White House press secretary urged Republican voters in 2016 to ‘stop Trump now’",
+          "url": "https://www.theguardian.com/us-news/2026/dec/08/michael-waltz-urged-republicans-stop-trump"
+        }
+      ],
+      "has_article": true
+    },
+    {
+      "id": "2026-12-09T04-c39",
+      "drop": "2026-12-09T04",
+      "headline": "Mamdani rally skips mention of subway killing, Fox reports",
+      "summary": "Fox News reports NYC Mayor Zohran Mamdani did not mention the fatal subway beating of chef Jacky Liang during a 25-minute Tax the Rich rally speech in Brooklyn. BBC reports three teens have been charged over the killing.",
+      "why_it_matters": "Public safety on New York's subways is a central test for the new mayor and for federal-city relations.",
+      "region": "US",
+      "topics": [
+        "us-politics",
+        "crime-justice"
+      ],
+      "entities": [
+        "Zohran Mamdani",
+        "Jacky Liang"
+      ],
+      "importance": 2,
+      "follows": null,
+      "storyline_id": null,
+      "published_at": "2026-12-08T23:10:52.000Z",
+      "sources": [
+        {
+          "outlet": "Fox News",
+          "title": "Mamdani skips mention of deadly Brooklyn subway attack on chef Jacky Liang at 'Tax the Rich' rally",
+          "url": "https://www.foxnews.com/politics/mamdani-skips-mention-deadly-brooklyn-subway-attack-chef-jacky-liang-tax-rich-rally"
+        },
+        {
+          "outlet": "BBC",
+          "title": "What we know about New York subway killing of chef Liang Jie Cai",
+          "url": "https://www.bbc.co.uk/news/articles/cj5y175vxe9ko?at_medium=RSS&at_campaign=rss"
+        }
+      ],
+      "has_article": true
+    },
+    {
+      "id": "2026-12-09T04-c40",
+      "drop": "2026-12-09T04",
+      "headline": "House funding bill would curb White House control of research grants",
+      "summary": "STAT reports the House's government funding bill would extend a block on a White House budget office effort to control research grants, though science advocates worry the extension could fall by the wayside.",
+      "why_it_matters": "It affects federal science funding and who decides which research gets money.",
+      "region": "US",
+      "topics": [
+        "science",
+        "policy-regulation"
+      ],
+      "entities": [
+        "Office of Management and Budget",
+        "House of Representatives"
+      ],
+      "importance": 2,
+      "follows": null,
+      "storyline_id": "sl-shutdown-dec11",
+      "published_at": "2026-12-08T22:43:44.000Z",
+      "sources": [
+        {
+          "outlet": "STAT",
+          "title": "STAT+: House’s government funding bill would curb White House effort to control research grants",
+          "url": "https://www.statnews.com/2026/12/08/house-funding-bill-extends-block-on-omb-science-grant-control/?utm_campaign=rss"
+        }
+      ],
+      "has_article": false
+    },
+    {
+      "id": "2026-12-09T04-c41",
+      "drop": "2026-12-09T04",
+      "headline": "Rio Tinto plans $2.9 billion Utah copper mine expansion",
+      "summary": "Rio Tinto plans to spend $2.9 billion expanding its Kennecott copper mine in Utah as demand grows and the Trump administration pushes to secure domestic supplies.",
+      "why_it_matters": "Domestic copper supports electrical grids, EVs and defense supply chains.",
+      "region": "US",
+      "topics": [
+        "energy",
+        "trade"
+      ],
+      "entities": [
+        "Rio Tinto",
+        "Kennecott"
+      ],
+      "importance": 2,
+      "follows": "2026-12-08T23-c34",
+      "storyline_id": null,
+      "published_at": "2026-12-08T22:04:01.000Z",
+      "sources": [
+        {
+          "outlet": "Bloomberg",
+          "title": "Rio Tinto Plans $2.9 Billion Expansion of Utah Copper Mine",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-08/rio-tinto-plans-2-9-billion-expansion-of-giant-utah-copper-mine"
+        }
+      ],
+      "has_article": false
+    },
+    {
+      "id": "2026-12-09T04-c42",
+      "drop": "2026-12-09T04",
+      "headline": "Pentagon advances 33 wind projects out of review, filing says",
+      "summary": "The Pentagon has moved 33 proposed wind energy projects out of its clearinghouse review, according to a recent court filing.",
+      "why_it_matters": "Military sign-off affects whether wind projects can proceed and add power supply.",
+      "region": "US",
+      "topics": [
+        "energy",
+        "defense"
+      ],
+      "entities": [
+        "Pentagon"
+      ],
+      "importance": 2,
+      "follows": null,
+      "storyline_id": null,
+      "published_at": "2026-12-08T23:53:00.000Z",
+      "sources": [
+        {
+          "outlet": "The Hill",
+          "title": "Military moves some wind projects forward",
+          "url": "https://thehill.com/newsletters/energy-environment/6267495-military-moves-some-wind-projects-forward/"
+        }
+      ],
+      "has_article": false
+    },
+    {
+      "id": "2026-12-09T04-c43",
+      "drop": "2026-12-09T04",
+      "headline": "House GOP presses Senate on stopgap as shutdown odds rise",
+      "summary": "House Republicans are urging Senate GOP leaders to take up a skinny stopgap before the Dec. 11 deadline. Conservatives and Democrats in the House have criticized the Senate's broader approach.",
+      "why_it_matters": "A lapse could affect federal workers, services and military pay.",
+      "region": "US",
+      "topics": [
+        "us-politics",
+        "policy-regulation"
+      ],
+      "entities": [
+        "House Republicans",
+        "Senate",
+        "John Thune"
+      ],
+      "importance": 4,
+      "follows": "2026-12-08T23-c06",
+      "storyline_id": "sl-shutdown-dec11",
+      "published_at": "2026-12-08T23:24:01.000Z",
+      "sources": [
+        {
+          "outlet": "The Hill",
+          "title": "House GOP seeks to jam Senate as shutdown odds rise",
+          "url": "https://thehill.com/homenews/house/6267436-house-races-senate-stopgap/"
+        }
+      ],
+      "has_article": false
+    },
+    {
+      "id": "2026-12-09T04-c44",
+      "drop": "2026-12-09T04",
+      "headline": "NASA Perseverance finds striped grains at Arathusa outcrop",
+      "summary": "NASA's Perseverance rover found stripes on tiny grains at the Arathusa outcrop in March, and a Purdue student describes follow-up investigation in a mission blog.",
+      "why_it_matters": "Findings from Mars rocks inform the search for ancient habitable environments.",
+      "region": "Global",
+      "topics": [
+        "space",
+        "science"
+      ],
+      "entities": [
+        "NASA",
+        "Perseverance"
+      ],
+      "importance": 1,
+      "follows": null,
+      "storyline_id": null,
+      "published_at": "2026-12-09T02:03:37.000Z",
+      "sources": [
+        {
+          "outlet": "NASA",
+          "title": "Perseverance Update: When Hearing Hoofbeats, Think… Zebras",
+          "url": "https://science.nasa.gov/blog/perseverance-update-when-hearing-hoofbeats-think-zebras/"
+        }
+      ],
+      "has_article": true
+    },
+    {
+      "id": "2026-12-09T04-c45",
+      "drop": "2026-12-09T04",
+      "headline": "Lululemon trims forecast after soft Cyber Five sales",
+      "summary": "Lululemon cut its full-year forecast citing softer sales during the Cyber Five period, and its co-leaders described a need for a reset as its icons grew stale.",
+      "why_it_matters": "Weak holiday sales at a premium brand signal cautious consumers.",
+      "region": "US",
+      "topics": [
+        "markets",
+        "economy"
+      ],
+      "entities": [
+        "Lululemon"
+      ],
+      "importance": 2,
+      "follows": "2026-12-08T23-c32",
+      "storyline_id": null,
+      "published_at": "2026-12-09T01:03:00.000Z",
+      "sources": [
+        {
+          "outlet": "MarketWatch",
+          "title": "Lululemon is staring down yet another reset: ‘Our beloved icons became stale’",
+          "url": "https://www.marketwatch.com/story/lululemon-has-gotten-off-to-a-tough-start-this-holiday-season-3b2fee56?mod=mw_rss_topstories"
+        }
+      ],
+      "has_article": false
+    }
+  ]
+}

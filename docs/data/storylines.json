@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-08T23:56:46Z",
+  "updated_at": "2026-12-09T04:01:28Z",
   "storylines": [
     {
       "id": "sl-france-unrest",
@@ -110,11 +110,16 @@
     {
       "id": "sl-ai-debt-selloff",
       "title": "AI debt worries and market selloff",
-      "summary": "AI stocks fell on reports OpenAI is behind Q4 revenue targets and on Nvidia's scandal. Stocks rose Dec. 8 but look tentative; excluding tech, the S&P 500 is holding up. State leaders seek to delay Anthropic's index entry.",
+      "summary": "AI stocks fell on reports OpenAI is behind Q4 revenue targets and on Nvidia's scandal. Stocks rose Dec. 8 but look tentative; Nasdaq futures and Treasuries pointed to renewed AI worries ahead of Nvidia's filing deadline.",
       "status": "active",
       "first_seen": "2026-10-16",
       "last_updated": "2026-12-08",
       "events": [
+        {
+          "date": "2026-12-08",
+          "text": "Bloomberg reports Nasdaq futures fell and Treasuries gained on AI worries ahead of Nvidia's delayed filing deadline and the Fed decision.",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-08/stock-market-today-dow-s-p-live-updates"
+        },
         {
           "date": "2026-12-08",
           "text": "Bloomberg reports five Democratic state leaders want to delay Anthropic's inclusion in major stock indexes; MarketWatch says the stock bounce looks tentative.",
@@ -160,11 +165,16 @@
     {
       "id": "sl-fed-warsh",
       "title": "Fed under Warsh weighs further hikes",
-      "summary": "November payrolls fell 6,000 though unemployment slipped to 4.0%. Markets price a 25bp hike at the Dec. 9 meeting at about 99%. Warsh wants more open Fed debate; a survey points to another hike by spring.",
+      "summary": "November payrolls fell 6,000 though unemployment slipped to 4.0%. Markets price a 25bp hike at the Dec. 9 meeting at about 99%. Trump demands the lowest rates of any country; a survey points to another hike by spring.",
       "status": "active",
       "first_seen": "2026-10-16",
       "last_updated": "2026-12-08",
       "events": [
+        {
+          "date": "2026-12-08",
+          "text": "CNBC reports Trump demands the lowest rates of any country as the Fed is expected to raise rates 25 basis points Wednesday.",
+          "url": "https://www.cnbc.com/2026/12/09/trump-fed-rate-decision-policy.html"
+        },
         {
           "date": "2026-12-08",
           "text": "CNBC survey: after a December hike, inflation worries point to another by spring; Axios previews Wednesday's decision as fully baked.",
@@ -205,11 +215,16 @@
     {
       "id": "sl-midterms-2026",
       "title": "2026 midterm elections",
-      "summary": "Democrats won the House, Senate and most governorships. Schumer will retire in 2028; on Dec. 8 Ocasio-Cortez announced a Senate run for his seat, not the presidency. Jeffries backs committee term limits. Louisiana runoff is Dec. 12.",
+      "summary": "Democrats won the House, Senate and most governorships. Schumer will retire in 2028; Ocasio-Cortez announced a Senate run for his seat, prompting talk of Ossoff and others for president. Louisiana runoff is Dec. 12.",
       "status": "active",
       "first_seen": "2026-10-16",
       "last_updated": "2026-12-08",
       "events": [
+        {
+          "date": "2026-12-08",
+          "text": "After Ocasio-Cortez's Senate announcement, Fetterman says Ossoff would be crazy not to run for president; El-Sayed rules out a 2028 White House bid.",
+          "url": "https://thehill.com/homenews/campaign/6267492-fetterman-urges-ossoff-presidential-bid/"
+        },
         {
           "date": "2026-12-08",
           "text": "Ocasio-Cortez announces a 2028 Senate run for Schumer's seat; Schumer praises her but does not endorse.",
@@ -255,11 +270,21 @@
     {
       "id": "sl-us-iran-war",
       "title": "US-Iran war and oil prices",
-      "summary": "Attacks on tankers continue near Hormuz and oil steadied Dec. 8 after a three-day fall. Iran hit a Qatari LNG carrier; the US invited oil traders to London. The Pentagon confirmed 14 sailor suicides during deployments.",
+      "summary": "Houthis hit Riyadh's Kingdom Tower, injuring 13, and Treasury announced new Iran sanctions. Oil steadied Dec. 8 after a three-day fall; the US invited oil traders to London. The Pentagon confirmed 14 sailor suicides.",
       "status": "active",
       "first_seen": "2026-10-16",
       "last_updated": "2026-12-08",
       "events": [
+        {
+          "date": "2026-12-08",
+          "text": "Treasury's Bessent announces new Iran sanctions on shipping firms and two tankers, saying Iran's economic collapse is accelerating, Al Jazeera reports.",
+          "url": "https://www.aljazeera.com/news/2026/12/9/an-economic-reckoning-us-treasurys-bessent-announces-new-iran-sanctions?traffic_source=rss"
+        },
+        {
+          "date": "2026-12-08",
+          "text": "A Houthi missile hits Riyadh's Kingdom Tower, injuring 13, the third skyscraper strike in a week, the Guardian reports.",
+          "url": "https://www.theguardian.com/world/2026/dec/09/houthi-strike-kingdom-tower-latest-attack-riyadh-saudi-arabia"
+        },
         {
           "date": "2026-12-08",
           "text": "Oil steadies after first gain in four sessions on tanker attacks; the US invites traders and Gulf producers to London to discuss energy flows, Bloomberg reports.",
@@ -294,11 +319,6 @@
           "date": "2026-12-06",
           "text": "Centcom says the downed F-16 near Hormuz was struck through incorrect targeting by another US aircraft; the pilot was rescued.",
           "url": "https://thehill.com/policy/defense/6262469-centcom-confirms-us-f16-friendly-fire/"
-        },
-        {
-          "date": "2026-12-06",
-          "text": "CIA Director Ratcliffe says Iran will have no oil revenue by year-end, Bloomberg reports.",
-          "url": "https://www.bloomberg.com/news/articles/2026-12-06/iran-to-lose-all-oil-revenue-by-end-of-year-cia-chief-says"
         }
       ]
     },
@@ -375,11 +395,21 @@
     {
       "id": "sl-nvidia-huang",
       "title": "Nvidia CEO Huang spy scandal",
-      "summary": "DOJ indicted three people tied to Megaspeed, including executive Shuwei Shao, for diverting Nvidia servers to China, the first known prosecution of its kind. Blumenthal probes a ballroom donation; Lutnick testifies Dec. 17.",
+      "summary": "DOJ indicted three people tied to Megaspeed, including executive Shuwei Shao, for diverting Nvidia servers to China. Megaspeed executives were reportedly in touch with China's spy agency. Nvidia races to file its delayed 10-Q; Lutnick testifies Dec. 17.",
       "status": "active",
       "first_seen": "2026-11-08",
       "last_updated": "2026-12-08",
       "events": [
+        {
+          "date": "2026-12-08",
+          "text": "CNBC reports Megaspeed executives were reportedly in contact with China's top spy agency as charges were brought.",
+          "url": "https://www.cnbc.com/2026/12/09/megaspeed-nvidia-china-spy-chip-diversion.html"
+        },
+        {
+          "date": "2026-12-08",
+          "text": "Bloomberg reports Nvidia is rushing to file its delayed 10-Q by Wednesday, with a key fundraising tool at risk.",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-09/nvidia-rushes-to-file-10-q-with-key-fundraising-tool-at-risk"
+        },
         {
           "date": "2026-12-08",
           "text": "DOJ charges three people, including Chinese executive Shuwei Shao tied to Megaspeed, with conspiring to divert Nvidia servers to China, CNBC reports.",
@@ -420,20 +450,25 @@
     {
       "id": "sl-anthropic-pacing",
       "title": "Anthropic delays model, urges AI limits",
-      "summary": "After AI labs found encryption weaknesses, Anthropic banned using Claude to research breaking cryptography on Dec. 8. Microsoft's Brad Smith said humanity has lost control of AI and urged legislation. The NSA says it is working with labs against foreign threats.",
+      "summary": "After AI labs found encryption weaknesses, Anthropic banned using Claude to research breaking cryptography and restricted new models over hacking fears. Microsoft's Brad Smith said AI is slipping beyond control and urged federal legislation.",
       "status": "active",
       "first_seen": "2026-11-30",
       "last_updated": "2026-12-08",
       "events": [
         {
           "date": "2026-12-08",
-          "text": "Anthropic bans using Claude to research breaking widely used encryption, The Verge and CNBC report.",
-          "url": "https://www.theverge.com/ai-artificial-intelligence/1052360/anthropic-claude-cryptography-encryption-research"
+          "text": "BBC reports Anthropic is restricting new AI models over hacking fears as tech giants urge stronger cyber-security.",
+          "url": "https://www.bbc.co.uk/news/articles/cmg46px4gee7o?at_medium=RSS&at_campaign=rss"
         },
         {
           "date": "2026-12-08",
-          "text": "Microsoft president Brad Smith says humanity has lost control of AI and urges Congress to pass safety legislation in 2027, CNBC reports.",
-          "url": "https://www.cnbc.com/2026/12/08/microsoft-president-asks-congress-to-pass-ai-safety-regulation-in-2027.html"
+          "text": "Microsoft says AI is slipping beyond control and calls for comprehensive federal legislation, Al Jazeera and TechCrunch report.",
+          "url": "https://www.aljazeera.com/economy/2026/12/9/ai-is-slipping-beyond-our-control-top-microsoft-executive-warns?traffic_source=rss"
+        },
+        {
+          "date": "2026-12-08",
+          "text": "Anthropic bans using Claude to research breaking widely used encryption, The Verge and CNBC report.",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1052360/anthropic-claude-cryptography-encryption-research"
         },
         {
           "date": "2026-12-08",
@@ -475,6 +510,11 @@
       "first_seen": "2026-12-07",
       "last_updated": "2026-12-08",
       "events": [
+        {
+          "date": "2026-12-08",
+          "text": "The Hill reports House Republicans press Senate GOP leaders to take up a skinny stopgap before the Dec. 11 deadline as shutdown odds rise.",
+          "url": "https://thehill.com/homenews/house/6267436-house-races-senate-stopgap/"
+        },
         {
           "date": "2026-12-08",
           "text": "House Republicans unveil a stopgap through March 19, 2027 and press the Senate to take it up, The Hill reports.",
