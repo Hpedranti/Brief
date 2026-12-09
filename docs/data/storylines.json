@@ -1,15 +1,20 @@
 {
   "version": 1,
-  "updated_at": "2026-12-08T11:41:15Z",
+  "updated_at": "2026-12-08T23:56:46Z",
   "storylines": [
     {
       "id": "sl-france-unrest",
       "title": "France riots and European unrest",
-      "summary": "French cost-of-living protests continue into a sixth week: over 140,000 rallied Saturday, with tear gas in Paris and Lyon and arrests of Yellow Vests who defied a ban. Budget talks are deadlocked; Thursday's strike drew about 600,000, per the interior ministry.",
-      "status": "dormant",
+      "summary": "French cost-of-living protests ran for weeks with curfews and bans. Budget talks stayed deadlocked, and on Dec. 8 the government faced a no-confidence vote over a budget provision.",
+      "status": "active",
       "first_seen": "2026-10-20",
-      "last_updated": "2026-11-07",
+      "last_updated": "2026-12-08",
       "events": [
+        {
+          "date": "2026-12-08",
+          "text": "Al Jazeera reports the French government faces a no-confidence vote over a budget provision, the first of several expected before year-end.",
+          "url": "https://www.aljazeera.com/news/2026/12/8/french-government-faces-no-confidence-vote-over-budget-provision?traffic_source=rss"
+        },
         {
           "date": "2026-11-07",
           "text": "More than 140,000 rally across France; tear gas is fired in Paris and Lyon and Yellow Vests defying a ban are arrested.",
@@ -26,21 +31,6 @@
           "url": "https://www.theguardian.com/world/2026/nov/05/protesters-france-march-strikes-education-cost-of-living"
         },
         {
-          "date": "2026-11-01",
-          "text": "France opens an attempted-murder investigation after petrol bombs are thrown at riot police at Saturday's protests; no arrests reported.",
-          "url": "https://www.theguardian.com/world/2026/nov/01/petrol-bomb-thrown-at-french-riot-police"
-        },
-        {
-          "date": "2026-11-01",
-          "text": "Germany's cost-of-living protests turn violent in Berlin, Hamburg and Frankfurt, with shops looted, the same day hundreds of thousands protest in France.",
-          "url": "https://www.bbc.co.uk/news/articles/cqj34gnd3n30o?at_medium=RSS&at_campaign=rss"
-        },
-        {
-          "date": "2026-11-01",
-          "text": "Police clash with masked rioters in Paris, Marseille and other cities after largely peaceful third-wave marches across France.",
-          "url": "https://www.theguardian.com/world/2026/oct/31/police-clash-rioters-after-largely-peaceful-protests-across-france"
-        },
-        {
           "date": "2026-10-22",
           "text": "Macron bans 'illegitimate' protests; total ban in Marseille and Lyon, union-organised marches only elsewhere, museums closed Saturday.",
           "url": "https://www.bbc.co.uk/news/articles/cvde8g40xx42o?at_medium=RSS&at_campaign=rss"
@@ -51,35 +41,30 @@
           "url": "https://www.ft.com/content/76f076e4-9db2-4971-8ac9-73d9f39e4876?syn-25a6b1a6=1"
         },
         {
-          "date": "2026-10-21",
-          "text": "Macron accuses Trump and other foreign leaders of 'stupid comments' about the unrest as France readies for more protests this weekend.",
-          "url": "https://www.theguardian.com/world/2026/oct/21/macron-trump-foreign-leaders-stupid-comments-france-unrest"
-        },
-        {
           "date": "2026-10-20",
           "text": "France announces nightly curfews in Paris, Lyon and other cities for as long as necessary after the first quiet night.",
           "url": "https://www.npr.org/2026/10/21/nx-s-6010344/france-nightly-curfews"
-        },
-        {
-          "date": "2026-10-20",
-          "text": "EU regulators probe pro-Kremlin disinformation and the role of social platforms around the French riots, the FT reports.",
-          "url": "https://www.ft.com/content/d95609cd-1bb9-4995-937b-875277de3a42?syn-25a6b1a6=1"
-        },
-        {
-          "date": "2026-10-20",
-          "text": "Italy approves sending 500 troops to Milan after clashes and protests.",
-          "url": "https://www.aljazeera.com/news/2026/10/21/italy-approves-sweeping-security-measures-in-response-to-protests?traffic_source=rss"
         }
       ]
     },
     {
       "id": "sl-ukraine-us-rift",
       "title": "US-Ukraine rift over Starlink and strikes",
-      "summary": "A Hegseth memo would suspend all Pentagon Ukraine support if the government shuts down Friday. Zelenskyy warns Russia will escalate hybrid attacks, and questions Ukraine's exclusion from next week's G20. CIA chief Ratcliffe says Putin is unlikely to consider peace before spring.",
+      "summary": "A Hegseth memo would suspend Pentagon Ukraine support if the government shuts down Friday; senators of both parties criticized it. Zelenskyy urges the US to keep troops in Europe. Russia uses faster drones and missiles on Kyiv.",
       "status": "active",
       "first_seen": "2026-10-16",
-      "last_updated": "2026-12-07",
+      "last_updated": "2026-12-08",
       "events": [
+        {
+          "date": "2026-12-08",
+          "text": "Senators in both parties criticize Hegseth's memo suspending Ukraine aid in a shutdown; Zelenskyy urges the US not to withdraw troops from Europe.",
+          "url": "https://thehill.com/policy/defense/6267347-senators-slam-ukraine-aid-cuts/"
+        },
+        {
+          "date": "2026-12-08",
+          "text": "NPR reports Russia's jet-powered drones and missiles now hit Kyiv day and night.",
+          "url": "https://www.npr.org/2026/12/08/nx-s1-6061951/new-russian-tactics-have-killed-ukrainians-damaged-buildings-and-changed-life-in-kyiv"
+        },
         {
           "date": "2026-12-07",
           "text": "The Hill obtains a Hegseth memo that would suspend all Pentagon activities supporting Ukraine if the government shuts down Friday.",
@@ -97,7 +82,7 @@
         },
         {
           "date": "2026-12-06",
-          "text": "CIA Director Ratcliffe says Putin is unlikely to consider a diplomatic end to the war until at least spring and plans to break Kyiv this winter, the Guardian reports.",
+          "text": "CIA Director Ratcliffe says Putin is unlikely to consider a diplomatic end to the war until at least spring, the Guardian reports.",
           "url": "https://www.theguardian.com/world/2026/dec/06/putin-unlikely-to-consider-ukraine-peace-deal-until-at-least-end-of-winter-says-cia-chief"
         },
         {
@@ -107,43 +92,8 @@
         },
         {
           "date": "2026-12-04",
-          "text": "Foreign Policy reports experts believe the Burnham-Macron call Russia cited to bar Europe from peace talks was likely fabricated.",
-          "url": "https://foreignpolicy.com/2026/12/04/burnham-macron-fake-phone-call-ukraine-russia-peace-talks/"
-        },
-        {
-          "date": "2026-12-04",
           "text": "Ukraine's Western allies vow stricter inspections, sanctions and interdictions of Russia's shadow fleet tankers after a Paris meeting, Al Jazeera reports.",
           "url": "https://www.aljazeera.com/news/2026/12/4/ukraines-western-allies-vow-tougher-clampdown-on-russias-shadow-fleet?traffic_source=rss"
-        },
-        {
-          "date": "2026-12-03",
-          "text": "Zelenskyy pushes for interceptors as attacks intensify; Rubio says the US is seeking European help to supply Ukraine amid an interceptor shortage, Al Jazeera reports.",
-          "url": "https://www.aljazeera.com/news/2026/12/3/zelenskyy-pushes-for-interceptors-as-russian-attacks-intensify?traffic_source=rss"
-        },
-        {
-          "date": "2026-12-02",
-          "text": "Officials say 25 people were killed in Russian attacks across Ukraine; a drone damaged the German embassy in Kyiv, BBC reports.",
-          "url": "https://www.bbc.co.uk/news/articles/cx7v2m90p87qo?at_medium=RSS&at_campaign=rss"
-        },
-        {
-          "date": "2026-12-02",
-          "text": "A Russian strike on a Kharkiv bus station kills at least six; Ukraine says a Russian drone struck near the German embassy in Kyiv.",
-          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/2/several-people-killed-in-russian-strike-on-ukraine-bus-station?traffic_source=rss"
-        },
-        {
-          "date": "2026-12-02",
-          "text": "Rubio warns at NATO talks that the war risks spreading; Germany rejects Poland's call to shoot down Russian missiles over Ukraine.",
-          "url": "https://www.theguardian.com/world/2026/dec/02/germany-rejects-call-nato-shoot-down-russian-missiles-over-ukraine"
-        },
-        {
-          "date": "2026-12-02",
-          "text": "Russia says it shot down more than 850 drones in a massive Ukrainian attack; at least three died.",
-          "url": "https://www.aljazeera.com/news/2026/12/2/russia-says-more-than-850-drones-shot-down-in-massive-ukrainian-attack?traffic_source=rss"
-        },
-        {
-          "date": "2026-12-01",
-          "text": "Russia hits a key bridge in a major daytime missile attack, killing five in Kyiv; the UK ambassador's residence is damaged, BBC and Guardian report.",
-          "url": "https://www.bbc.co.uk/news/articles/cxj0514zge6yo?at_medium=RSS&at_campaign=rss"
         },
         {
           "date": "2026-12-01",
@@ -151,40 +101,25 @@
           "url": "https://www.defensenews.com/pentagon/2026/12/01/delivery-of-patriot-missiles-to-ukraine-depends-solely-on-hegseth-zelenskyy-says/"
         },
         {
-          "date": "2026-11-30",
-          "text": "Russian missiles hit Poland as the Ukraine coalition's first major postwar force drill ends; Poland calls it a provocation, Defense News reports.",
-          "url": "https://www.defensenews.com/global/europe/2026/11/30/not-an-accident-russian-missiles-hit-poland-as-ukraines-allies-wrap-first-major-postwar-force-drill/"
-        },
-        {
           "date": "2026-11-10",
-          "text": "First day of Abu Dhabi talks lasts nearly four hours; Zelensky calls it constructive and talks are expected to resume Wednesday, BBC and NPR report.",
+          "text": "First day of Abu Dhabi talks lasts nearly four hours; Zelensky calls it constructive, BBC and NPR report.",
           "url": "https://www.bbc.co.uk/news/articles/cqpvgvrpjvv8o?at_medium=RSS&at_campaign=rss"
-        },
-        {
-          "date": "2026-11-10",
-          "text": "US officials say they will seek a 'final end' to the war at Abu Dhabi talks, including a security-architecture proposal; the FT says expectations are low.",
-          "url": "https://www.theguardian.com/world/2026/nov/10/us-officials-russia-ukraine-war-abu-dhabi-talks"
-        },
-        {
-          "date": "2026-11-09",
-          "text": "BBC: Kyiv, Washington and Moscow send delegations to the UAE; US officials cite 'some flexibility' by both sides.",
-          "url": "https://www.bbc.co.uk/news/articles/cqpvgvrpjvv8o?at_medium=RSS&at_campaign=rss"
-        },
-        {
-          "date": "2026-11-09",
-          "text": "Zelenskyy warns Russian strikes on Dnipro bridges aim to cut Ukraine in half, the FT reports.",
-          "url": "https://www.ft.com/content/efc3048c-c614-4d71-bf1b-e8cdce40722f?syn-25a6b1a6=1"
         }
       ]
     },
     {
       "id": "sl-ai-debt-selloff",
       "title": "AI debt worries and market selloff",
-      "summary": "AI stocks fell again as OpenAI is reportedly behind Q4 revenue targets. CoreWeave and neocloud shares fell Dec. 7 on a share offering. Nvidia sparked another selloff, but futures point to a modest rebound Dec. 8; Oracle heads for its worst year since 2001.",
+      "summary": "AI stocks fell on reports OpenAI is behind Q4 revenue targets and on Nvidia's scandal. Stocks rose Dec. 8 but look tentative; excluding tech, the S&P 500 is holding up. State leaders seek to delay Anthropic's index entry.",
       "status": "active",
       "first_seen": "2026-10-16",
       "last_updated": "2026-12-08",
       "events": [
+        {
+          "date": "2026-12-08",
+          "text": "Bloomberg reports five Democratic state leaders want to delay Anthropic's inclusion in major stock indexes; MarketWatch says the stock bounce looks tentative.",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-08/anthropic-s-quick-entry-into-major-indexes-faces-state-pushback"
+        },
         {
           "date": "2026-12-08",
           "text": "FT reports US tech futures point to a modest rebound after Nvidia sparked the latest bout of AI-trade volatility.",
@@ -192,33 +127,23 @@
         },
         {
           "date": "2026-12-07",
-          "text": "CoreWeave and other neocloud stocks fall on a planned stock offering and a skeptical revenue report, MarketWatch reports; Nasdaq futures rise overnight.",
+          "text": "CoreWeave and other neocloud stocks fall on a planned stock offering and a skeptical revenue report, MarketWatch reports.",
           "url": "https://www.marketwatch.com/story/two-reasons-coreweave-and-other-neocloud-stocks-are-falling-on-monday-09b6f642?mod=mw_rss_topstories"
         },
         {
           "date": "2026-12-06",
-          "text": "Bloomberg reports hedge funds are building longer-term option bets on wider AI turmoil, gearing up for a bumpier 2027 even as volatility eases.",
+          "text": "Bloomberg reports hedge funds are building longer-term option bets on wider AI turmoil.",
           "url": "https://www.bloomberg.com/news/articles/2026-12-06/hedge-funds-build-longer-term-option-bets-on-wider-ai-turmoil"
         },
         {
-          "date": "2026-12-05",
-          "text": "Bloomberg reports Big Tech may ease off the biggest corporate bond market after a rush of AI-related borrowing, offering relief to US bond investors.",
-          "url": "https://www.bloomberg.com/news/articles/2026-12-05/in-ai-tug-of-war-us-bond-investors-gain-ground-credit-weekly"
-        },
-        {
           "date": "2026-12-04",
-          "text": "TechCrunch reports OpenAI's annualized revenue is reportedly stagnant near $50 billion for the quarter, citing a billing issue with two new models.",
+          "text": "TechCrunch reports OpenAI's annualized revenue is reportedly stagnant near $50 billion for the quarter.",
           "url": "https://techcrunch.com/2026/12/04/openais-annualized-revenue-reportedly-hovers-at-50b/"
         },
         {
           "date": "2026-12-04",
           "text": "Oracle sinks toward its worst year since 2001 as OpenAI growth doubts weigh on stock and credit markets, MarketWatch reports.",
           "url": "https://www.marketwatch.com/story/oracle-shares-sink-toward-their-worst-year-since-2001-as-debt-fears-mount-caa58e20?mod=mw_rss_topstories"
-        },
-        {
-          "date": "2026-12-04",
-          "text": "Nvidia and neocloud stocks slide after the WSJ reports OpenAI is behind internal Q4 revenue targets, CNBC reports.",
-          "url": "https://www.cnbc.com/2026/12/04/openai-revenue-target-wsj.html"
         },
         {
           "date": "2026-12-03",
@@ -229,72 +154,22 @@
           "date": "2026-12-02",
           "text": "Amazon's $13 billion convertible bond sale joins a $486 billion Big Tech equity-raising spree to fund AI spending, Bloomberg reports.",
           "url": "https://www.bloomberg.com/news/articles/2026-12-02/amazon-deal-adds-to-big-tech-s-486-billion-equity-raising-spree"
-        },
-        {
-          "date": "2026-12-02",
-          "text": "Anthropic shares have risen more than 30% in three sessions since Thanksgiving, Bloomberg reports; chips slip after Marvell's disappointing forecast.",
-          "url": "https://www.bloomberg.com/news/articles/2026-12-02/anthropic-s-rapid-500-billion-rally-shows-leadership-potential"
-        },
-        {
-          "date": "2026-12-02",
-          "text": "HSBC strategists argue the AI trade is not broken, citing cloud forecasts; the FT says US futures fell after Huang's testimony.",
-          "url": "https://www.marketwatch.com/story/is-the-ai-trade-broken-these-strategists-say-booming-cloud-forecasts-and-50-higher-gpu-prices-prove-otherwise-31b645f6?mod=mw_rss_topstories"
-        },
-        {
-          "date": "2026-12-01",
-          "text": "US stocks rise for a third day on a resurgent tech trade; Cerebras heads for its best day after a Nvidia partnership, Bloomberg and MarketWatch report.",
-          "url": "https://www.bloomberg.com/news/articles/2026-12-01/us-futures-rally-as-nvidia-s-surge-ripples-across-the-ai-complex"
-        },
-        {
-          "date": "2026-12-01",
-          "text": "FT reports OpenAI has struggled to complete its funding round even after cutting its price tag and target, as investor doubts grow.",
-          "url": "https://www.ft.com/content/8426bab7-6a3a-474b-a900-e9cfc3a79b26?syn-25a6b1a6=1"
-        },
-        {
-          "date": "2026-11-30",
-          "text": "Anthropic shares climb above $100 for the first time since their debut as Amodei calls for AI curbs, CNBC reports.",
-          "url": "https://www.cnbc.com/2026/11/30/anthropic-delays-ai-model-pretraining-january.html"
-        },
-        {
-          "date": "2026-11-10",
-          "text": "Anthropic sets an IPO range of $70 to $78 a share, implying a valuation up to $1.404 trillion; trading is expected Nov. 19.",
-          "url": "https://www.cnbc.com/2026/11/10/anthropic-sets-price-range-of-70-to-78-in-upcoming-ipo.html"
-        },
-        {
-          "date": "2026-11-10",
-          "text": "SoftBank swings to a roughly $7 billion quarterly net loss, its first in nearly two years, as its share price has halved, the FT reports.",
-          "url": "https://www.ft.com/content/5ceed157-0016-4822-a272-8b607911da5e?syn-25a6b1a6=1"
-        },
-        {
-          "date": "2026-11-09",
-          "text": "Anthropic is expected to set its IPO valuation range this week, the WSJ reported, per TechCrunch.",
-          "url": "https://techcrunch.com/2026/11/09/anthropic-reportedly-plans-to-move-forward-with-ipo-plans/"
-        },
-        {
-          "date": "2026-11-09",
-          "text": "MarketWatch: the Dow has its third 1,000-point swing in four days, and volatility may not be over.",
-          "url": "https://www.marketwatch.com/story/dow-sees-its-third-1-000-point-swing-in-four-days-why-volatility-isnt-over-yet-5380567b?mod=mw_rss_topstories"
-        },
-        {
-          "date": "2026-11-09",
-          "text": "US stocks post their best day in seven months as tech rallies and oil slumps, while Nvidia falls, Bloomberg reports.",
-          "url": "https://www.bloomberg.com/news/articles/2026-11-09/stock-market-today-dow-s-p-live-updates"
-        },
-        {
-          "date": "2026-11-09",
-          "text": "Anthropic can begin formally marketing its IPO as early as Tuesday, Bloomberg reports, after releasing new models.",
-          "url": "https://www.bloomberg.com/news/articles/2026-11-09/anthropic-ipo-s-moment-of-truth-nears-as-waiting-period-expires"
         }
       ]
     },
     {
       "id": "sl-fed-warsh",
       "title": "Fed under Warsh weighs further hikes",
-      "summary": "November payrolls fell 6,000 though unemployment slipped to 4.0%. Trump demands an immediate big rate cut, but Kalshi prices a 25bp hike at the Dec. 9 meeting at 98%. Warsh wants more open Fed debate; economists expect back-to-back hikes.",
+      "summary": "November payrolls fell 6,000 though unemployment slipped to 4.0%. Markets price a 25bp hike at the Dec. 9 meeting at about 99%. Warsh wants more open Fed debate; a survey points to another hike by spring.",
       "status": "active",
       "first_seen": "2026-10-16",
       "last_updated": "2026-12-08",
       "events": [
+        {
+          "date": "2026-12-08",
+          "text": "CNBC survey: after a December hike, inflation worries point to another by spring; Axios previews Wednesday's decision as fully baked.",
+          "url": "https://www.cnbc.com/2026/12/08/fed-survey-rate-hikes-inflation.html"
+        },
         {
           "date": "2026-12-08",
           "text": "CNBC reports Warsh wants to reshape how the Fed debates and communicates, and faces resistance, as the Dec. 9 decision nears.",
@@ -302,23 +177,13 @@
         },
         {
           "date": "2026-12-07",
-          "text": "An FT poll shows economists expect back-to-back Fed rate rises, with policymakers looking past market volatility to persistently high inflation.",
+          "text": "An FT poll shows economists expect back-to-back Fed rate rises, with policymakers looking past market volatility.",
           "url": "https://www.ft.com/content/26ce9b75-1a84-4039-9ec7-9eea51f7d7b6?syn-25a6b1a6=1"
         },
         {
           "date": "2026-12-06",
-          "text": "Trump blames the Fed for a 'dead' housing market and demands an immediate major rate cut before Wednesday's meeting, The Hill and Al Jazeera report.",
+          "text": "Trump blames the Fed for a 'dead' housing market and demands an immediate major rate cut before Wednesday's meeting.",
           "url": "https://thehill.com/homenews/administration/6262598-trump-blames-fed-housing-market/"
-        },
-        {
-          "date": "2026-12-06",
-          "text": "Hassett attributes the November job loss to fewer jobs held by undocumented immigrants and federal employees; a strategist expects the Fed to hike anyway, The Hill and Bloomberg report.",
-          "url": "https://thehill.com/business/6262199-kevin-hassett-employment-reduction-undocumented-immigrants/"
-        },
-        {
-          "date": "2026-12-04",
-          "text": "Treasuries rally as traders pare Fed hike bets after the surprise 6,000 payroll drop, Bloomberg reports.",
-          "url": "https://www.bloomberg.com/news/articles/2026-12-04/treasuries-rise-after-weak-jobs-report-pares-fed-rate-hike-bets"
         },
         {
           "date": "2026-12-04",
@@ -326,93 +191,38 @@
           "url": "https://www.cnbc.com/2026/12/04/jobs-report-november-2026-.html"
         },
         {
-          "date": "2026-12-03",
-          "text": "Trump says Warsh phoned him before the Fed meeting to discuss the economy and labor market; CNBC previews Friday's jobs report, expected at 86,000.",
-          "url": "https://www.cnbc.com/2026/12/03/trump-says-he-received-phone-call-from-warsh-ahead-of-fed-meeting.html"
-        },
-        {
-          "date": "2026-12-03",
-          "text": "Big banks forecast a Treasury market rebound in 2027 after yields hit multi-decade highs, assuming the Fed concludes its hikes, Bloomberg reports.",
-          "url": "https://www.bloomberg.com/news/articles/2026-12-03/big-banks-see-treasury-rebound-in-2027-as-fed-concludes-hikes"
-        },
-        {
-          "date": "2026-12-02",
-          "text": "ADP says private employers added 76,000 jobs in November, after a revised 67,000 in October; payrolls report due Friday.",
-          "url": "https://www.cnbc.com/2026/12/02/private-companies-added-76000-jobs-in-november-close-to-expectations.html"
-        },
-        {
           "date": "2026-12-01",
-          "text": "October job openings rise to 7.74 million, the highest since May 2024; the 10-year Treasury yield tops 5% as Fed hike bets mount.",
+          "text": "October job openings rise to 7.74 million, the highest since May 2024; the 10-year Treasury yield tops 5%.",
           "url": "https://www.cnbc.com/2026/12/01/job-openings-report-october-2026.html"
         },
         {
-          "date": "2026-11-30",
-          "text": "Axios says elevated inflation is the main US economic problem, making a rate hike likely at the next meeting despite stock-market wobbles.",
-          "url": "https://www.axios.com/2026/11/30/ai-fed-rates-monetary-policy"
-        },
-        {
           "date": "2026-11-10",
-          "text": "Governor Waller says policymakers should weigh a 50bp hike if inflation fails to slow, the FT reports.",
-          "url": "https://www.ft.com/content/72abed21-6043-4b2b-81b1-f3a2547da5b7?syn-25a6b1a6=1"
-        },
-        {
-          "date": "2026-11-10",
-          "text": "October consumer prices rise 0.4%, more than expected; Treasury yields jump as December hike bets firm, CNBC and Bloomberg report.",
+          "text": "October consumer prices rise 0.4%, more than expected; Treasury yields jump as December hike bets firm.",
           "url": "https://www.cnbc.com/2026/11/10/cpi-inflation-report-october-2026.html"
-        },
-        {
-          "date": "2026-11-09",
-          "text": "Chicago Fed's Goolsbee says the AI data center buildout is overheating the economy and putting upward pressure on prices.",
-          "url": "https://thehill.com/business/6209140-fed-official-warns-ai-data-center-inflation/"
-        },
-        {
-          "date": "2026-11-09",
-          "text": "October CPI is due Tuesday, expected at +0.3% headline and +0.2% core, CNBC reports.",
-          "url": "https://www.cnbc.com/2026/11/09/october-cpi-report-2026-inflation.html"
-        },
-        {
-          "date": "2026-11-07",
-          "text": "Bloomberg Economics' Anna Wong says the broad-based jobs gain strengthens the case for another Fed rate hike in December.",
-          "url": "https://www.bloomberg.com/news/videos/2026-11-07/us-jobs-surge-raises-odds-of-december-fed-hike-video"
-        },
-        {
-          "date": "2026-11-06",
-          "text": "US adds 165,000 jobs in October and unemployment slips to 4.1%; Treasuries fall as bets on a December Fed hike strengthen.",
-          "url": "https://www.cnbc.com/2026/11/06/jobs-report-october-2026.html"
-        },
-        {
-          "date": "2026-11-04",
-          "text": "ADP says private employers added 86,000 jobs in October, slightly above expectations.",
-          "url": "https://www.cnbc.com/2026/11/04/private-companies-added-86000-jobs-in-october-slightly-higher-than-expected-adp-says.html"
-        },
-        {
-          "date": "2026-11-04",
-          "text": "Axios reports Trump's effort to replace Fed governors with allies looks dead now that Democrats control the Senate.",
-          "url": "https://www.axios.com/2026/11/04/fed-trump-appointees-democrats"
-        },
-        {
-          "date": "2026-11-03",
-          "text": "September job openings rise to 7.52 million, above the 7.15 million consensus, ahead of the payrolls report.",
-          "url": "https://www.cnbc.com/2026/11/03/job-openings-posted-big-september-gain-in-positive-sign-for-labor-market-ahead-of-payrolls-report.html"
         }
       ]
     },
     {
       "id": "sl-midterms-2026",
       "title": "2026 midterm elections",
-      "summary": "Democrats won the House, Senate and most governorships. Schumer, re-elected leader, will retire in 2028; his decision has Democrats watching Ocasio-Cortez's choice. Schumer outlined Senate priorities on Dec. 7. Louisiana runoff is Dec. 12.",
+      "summary": "Democrats won the House, Senate and most governorships. Schumer will retire in 2028; on Dec. 8 Ocasio-Cortez announced a Senate run for his seat, not the presidency. Jeffries backs committee term limits. Louisiana runoff is Dec. 12.",
       "status": "active",
       "first_seen": "2026-10-16",
       "last_updated": "2026-12-08",
       "events": [
         {
           "date": "2026-12-08",
-          "text": "Democrats await Ocasio-Cortez's decision on a Senate or White House run after Schumer's retirement; donors discuss El-Sayed, The Hill and Axios report.",
-          "url": "https://thehill.com/homenews/campaign/6264281-aoc-ny-senate-white-house/"
+          "text": "Ocasio-Cortez announces a 2028 Senate run for Schumer's seat; Schumer praises her but does not endorse.",
+          "url": "https://www.npr.org/2026/12/08/nx-s1-6069286/alexandria-ocasio-cortez-to-run-for-senate"
+        },
+        {
+          "date": "2026-12-08",
+          "text": "Jeffries endorses term limits for House Democratic committee chairs, The Hill reports.",
+          "url": "https://thehill.com/homenews/house/6267345-jeffries-committee-chair-term-limits-support/"
         },
         {
           "date": "2026-12-07",
-          "text": "Schumer outlines Democratic Senate priorities including rewriting the tax code, ending the Iran war and regulating AI; Fox reports filibuster talks.",
+          "text": "Schumer outlines Democratic Senate priorities including rewriting the tax code, ending the Iran war and regulating AI.",
           "url": "https://www.theguardian.com/us-news/2026/dec/07/schumer-majority-leader-congress-democrat-priorities"
         },
         {
@@ -422,38 +232,13 @@
         },
         {
           "date": "2026-12-06",
-          "text": "After Schumer's retirement news, Sen. Tim Scott says Republicans want to flip his New York seat in 2028; Democrats praise his leadership, The Hill reports.",
-          "url": "https://thehill.com/homenews/senate/6262427-gop-aims-new-york-flip/"
-        },
-        {
-          "date": "2026-12-06",
-          "text": "Chuck Schumer says he will not seek reelection in 2028, days after winning re-election as Democratic leader, Axios and The Hill report.",
+          "text": "Chuck Schumer says he will not seek reelection in 2028, Axios and The Hill report.",
           "url": "https://www.axios.com/2026/12/06/chuck-schumer-retire-2028"
         },
         {
           "date": "2026-12-06",
-          "text": "Democratic governors choose Arizona's Katie Hobbs to chair the DGA, with Maura Healey as vice chair, The Hill reports.",
+          "text": "Democratic governors choose Arizona's Katie Hobbs to chair the DGA, The Hill reports.",
           "url": "https://thehill.com/homenews/campaign/6261791-katie-hobbs-dga-chair/"
-        },
-        {
-          "date": "2026-12-05",
-          "text": "Politico reports state Republican chairs face removal calls after the midterms and a poll shows Democrats still lack a clear party leader.",
-          "url": "https://www.politico.com/news/2026/12/05/state-gop-chair-elections-01194212"
-        },
-        {
-          "date": "2026-12-04",
-          "text": "Top Democrats ask Trump to rescind an order threatening contractors who cooperate with congressional inquiries without White House approval, the Washington Examiner reports.",
-          "url": "https://www.washingtonexaminer.com/news/white-house/4823714/democrat-trump-urged-to-rescind-order-cut-contractor-talk-congress-jamie-raskin/"
-        },
-        {
-          "date": "2026-12-04",
-          "text": "Axios reports Jeffries is stacking his leadership team with close allies ahead of an expected speakership.",
-          "url": "https://www.axios.com/2026/12/04/jeffries-house-democrats-delbene-horsford-dccc"
-        },
-        {
-          "date": "2026-12-04",
-          "text": "FEC filings show Elon Musk donated roughly $515 million to keep Republicans in power in 2026, CNBC reports.",
-          "url": "https://www.cnbc.com/2026/12/04/elon-musk-election-spending-republicans-texas-talarico.html"
         },
         {
           "date": "2026-12-04",
@@ -461,166 +246,66 @@
           "url": "https://www.aljazeera.com/news/2026/12/4/democrats-secure-260-seats-in-us-house-the-most-in-more-than-30-years?traffic_source=rss"
         },
         {
-          "date": "2026-12-03",
-          "text": "A Minnesota recount confirms Democrat Jake Johnson's win over Rep. Brad Finstad, making him the 260th House Democrat, Politico reports.",
-          "url": "https://www.politico.com/news/2026/12/03/minnesotas-jake-johnson-becomes-the-260th-house-democrat-after-recount-confirms-his-victory-01192813"
-        },
-        {
-          "date": "2026-12-03",
-          "text": "Trump speaks with Jeffries for the first time since the midterms, on healthcare and immigration, and a source says he called Schumer to congratulate him.",
-          "url": "https://www.foxnews.com/politics/jeffries-trump-phone-call-focused-healthcare-immigration-ahead-new-congress-taking-office"
-        },
-        {
-          "date": "2026-12-02",
-          "text": "A House Republican push to punish members who defy leadership on rule votes falls flat after the Main Street Caucus backs down, Axios reports.",
-          "url": "https://www.axios.com/2026/12/02/house-republicans-rule-breakers-change-freedom-caucus"
-        },
-        {
-          "date": "2026-12-02",
-          "text": "Politico reports Republicans are racing to shore up a deep-red Louisiana seat before a mid-December runoff, fearing another Democratic gain.",
-          "url": "https://www.politico.com/news/2026/12/02/louisiana-election-runoff-2026-01187591"
-        },
-        {
-          "date": "2026-12-02",
-          "text": "Schumer promises caucus reforms with few specifics, The Hill reports; KC Crosbie challenges RNC chair Joe Gruters after the GOP's midterm losses.",
-          "url": "https://thehill.com/homenews/senate/6252396-schumer-senate-democratic-leadership-change-doubts/"
-        },
-        {
           "date": "2026-12-01",
-          "text": "Senate Democrats re-elect Chuck Schumer as leader, 38-12 over Chris Van Hollen per The Hill; Trump says Schumer 'deserves' the job.",
+          "text": "Senate Democrats re-elect Chuck Schumer as leader, 38-12 over Chris Van Hollen per The Hill.",
           "url": "https://thehill.com/homenews/administration/6250068-live-updates-trump-jensen-huang-senate-democrats/"
-        },
-        {
-          "date": "2026-12-01",
-          "text": "Trump withdraws a Texas judicial nominee and picks Sen. Cornyn's preferred candidate as Republicans race to confirm judges before losing the Senate.",
-          "url": "https://www.washingtonexaminer.com/news/justice/4818614/steve-fahey-texas-judge-cornyn-candidate/"
-        },
-        {
-          "date": "2026-12-01",
-          "text": "Stephen Miller tells Republicans to work nights and weekends to confirm nominees and advance their agenda before year-end, Fox reports.",
-          "url": "https://www.foxnews.com/politics/stephen-miller-calls-republicans-work-nights-weekends-advance-gop-priorities-end-year"
-        },
-        {
-          "date": "2026-11-30",
-          "text": "Sen. Chris Van Hollen circulates a memo of reforms he would make as majority leader in his challenge to Chuck Schumer, The Hill reports.",
-          "url": "https://thehill.com/homenews/senate/6249791-van-hollen-leadership-memo/"
         }
       ]
     },
     {
       "id": "sl-us-iran-war",
       "title": "US-Iran war and oil prices",
-      "summary": "Iran claims it captured the US drone boat that rescued the downed F-16 pilot. CENTCOM says another US aircraft hit the F-16. The US disabled a tanker running its blockade. Houthis hit Riyadh and a Saudi island plant; oil has fallen three days.",
+      "summary": "Attacks on tankers continue near Hormuz and oil steadied Dec. 8 after a three-day fall. Iran hit a Qatari LNG carrier; the US invited oil traders to London. The Pentagon confirmed 14 sailor suicides during deployments.",
       "status": "active",
       "first_seen": "2026-10-16",
-      "last_updated": "2026-12-07",
+      "last_updated": "2026-12-08",
       "events": [
         {
+          "date": "2026-12-08",
+          "text": "Oil steadies after first gain in four sessions on tanker attacks; the US invites traders and Gulf producers to London to discuss energy flows, Bloomberg reports.",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-08/latest-oil-market-news-and-analysis-for-dec-9"
+        },
+        {
+          "date": "2026-12-08",
+          "text": "Analyst warns hardliners are gaining after Iran's attack on a Qatari LNG carrier, Al Jazeera reports.",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/8/can-qatar-still-mediate-after-irans-attack-on-its-lng-carrier?traffic_source=rss"
+        },
+        {
+          "date": "2026-12-08",
+          "text": "The Pentagon confirms 14 sailors died by suicide while deployed during the Iran conflict, the Guardian reports.",
+          "url": "https://www.theguardian.com/us-news/2026/dec/08/iran-war-navy-suicides"
+        },
+        {
           "date": "2026-12-07",
-          "text": "Iran claims it captured the US Saronic drone boat that rescued the F-16 pilot near Hormuz and posts photos and video, Ars Technica reports.",
+          "text": "Iran claims it captured the US Saronic drone boat that rescued the F-16 pilot near Hormuz, Ars Technica reports.",
           "url": "https://arstechnica.com/gadgets/2026/12/iran-claims-it-captured-us-drone-boat-that-rescued-f-16-pilot-near-strait-of-hormuz/"
         },
         {
           "date": "2026-12-07",
-          "text": "Oil holds a three-day decline as resilient Gulf crude exports outweigh escalating attacks on tankers, Bloomberg reports.",
-          "url": "https://www.bloomberg.com/news/articles/2026-12-07/latest-oil-market-news-and-analysis-for-dec-8"
-        },
-        {
-          "date": "2026-12-07",
-          "text": "Houthis strike Riyadh's Al Faisaliah Tower and a power plant on Farasan Island, officials say, escalating repeated attacks on Saudi Arabia, the Guardian reports.",
+          "text": "Houthis strike Riyadh's Al Faisaliah Tower and a power plant on Farasan Island, officials say, the Guardian reports.",
           "url": "https://www.theguardian.com/world/2026/dec/07/houthis-drone-strike-al-faisaliah-tower-riyadh-farasan-island-power-plant-saudi-arabia"
         },
         {
           "date": "2026-12-06",
-          "text": "US Central Command says it disabled a commercial tanker in the Gulf of Oman that tried to break the Iran blockade, The Hill reports.",
+          "text": "US Central Command says it disabled a commercial tanker in the Gulf of Oman that tried to break the Iran blockade.",
           "url": "https://thehill.com/policy/defense/6262548-u-s-military-disables-tanker-iran-naval-blockade/"
         },
         {
           "date": "2026-12-06",
-          "text": "Centcom says the downed F-16 near Hormuz was struck through incorrect targeting by another US aircraft; the pilot was rescued, The Hill and BBC report.",
+          "text": "Centcom says the downed F-16 near Hormuz was struck through incorrect targeting by another US aircraft; the pilot was rescued.",
           "url": "https://thehill.com/policy/defense/6262469-centcom-confirms-us-f16-friendly-fire/"
         },
         {
           "date": "2026-12-06",
-          "text": "A Houthi drone hits a skyscraper in Riyadh in an attack claimed by the Iran-backed group, NPR and Al Jazeera report.",
-          "url": "https://www.npr.org/2026/12/06/g-s1-157736/skyscraper-saudi-arabia-capital-iran-backed-houthis"
-        },
-        {
-          "date": "2026-12-06",
-          "text": "Gulf mediators urge US Democrats not to let Iran think pressure is lifting, the Guardian reports; the FT says Democrats could force withdrawal by blocking funds.",
-          "url": "https://www.theguardian.com/world/2026/dec/06/gulf-mediators-us-democrats-iran-pressure"
-        },
-        {
-          "date": "2026-12-06",
-          "text": "US military investigates whether friendly fire downed the F-16 near Hormuz, a source tells The Hill; the Pentagon did not disclose the cause.",
-          "url": "https://thehill.com/policy/defense/6261729-us-f16-downed-friendly-fire/"
-        },
-        {
-          "date": "2026-12-06",
-          "text": "Iran's Guards say five oil tankers caught fire in the Strait of Hormuz, calling them illicit crude carriers on unauthorised routes, Al Jazeera reports.",
-          "url": "https://www.aljazeera.com/news/2026/12/5/five-oil-tankers-catch-fire-in-strait-of-hormuz-irgc-navy-says?traffic_source=rss"
-        },
-        {
-          "date": "2026-12-06",
-          "text": "CIA Director Ratcliffe says Iran will have no oil revenue by year-end for the first time in 47 years, Bloomberg reports.",
+          "text": "CIA Director Ratcliffe says Iran will have no oil revenue by year-end, Bloomberg reports.",
           "url": "https://www.bloomberg.com/news/articles/2026-12-06/iran-to-lose-all-oil-revenue-by-end-of-year-cia-chief-says"
-        },
-        {
-          "date": "2026-12-05",
-          "text": "Guterres says Iran could reopen Hormuz if the US accepts domestic enrichment; Araghchi says US war goals have failed and urges negotiation, the Guardian and Al Jazeera report.",
-          "url": "https://www.theguardian.com/world/2026/dec/05/iran-reopen-strait-of-hormuz-us-accepts-nuclear-rights-says-un-secretary-general"
-        },
-        {
-          "date": "2026-12-05",
-          "text": "An Indian-flagged crude tanker is targeted by an unidentified projectile near the UAE's Fujairah port; the crew is safe, Bloomberg reports.",
-          "url": "https://www.bloomberg.com/news/articles/2026-12-05/indian-flagged-tanker-attacked-off-uae-port-crew-safe"
-        },
-        {
-          "date": "2026-12-05",
-          "text": "Trump says the downed F-16 pilot is in great shape and nobody knows exactly what happened to the plane, BBC reports.",
-          "url": "https://www.bbc.co.uk/news/articles/ck868y92xjy6o?at_medium=RSS&at_campaign=rss"
-        },
-        {
-          "date": "2026-12-04",
-          "text": "A US F-16 goes down near the Strait of Hormuz and the pilot is rescued by a drone boat; the cause is unknown, Axios and the Guardian report.",
-          "url": "https://www.axios.com/2026/12/05/f-16-downed-iran-hormuz-usv"
-        },
-        {
-          "date": "2026-12-04",
-          "text": "At the Reagan forum, Trump says the US could finish Iran off anytime but is waiting, Breaking Defense reports.",
-          "url": "https://breakingdefense.com/2026/12/trump-uses-reagan-forum-speech-to-defend-foreign-policy-record/"
-        },
-        {
-          "date": "2026-12-04",
-          "text": "Hedge funds add bullish Brent bets at the fastest pace since August as Middle East violence escalates, Bloomberg reports.",
-          "url": "https://www.bloomberg.com/news/articles/2026-12-04/hedge-funds-add-bullish-oil-bets-at-fastest-pace-in-four-months"
-        },
-        {
-          "date": "2026-12-04",
-          "text": "Vance meets Qatari and Emirati officials to coordinate Iran channels; Iran's president says Tehran is ready for dialogue as the US blockade continues.",
-          "url": "https://www.axios.com/2026/12/04/vance-qatar-uae-mediate-iran-war"
-        },
-        {
-          "date": "2026-12-03",
-          "text": "Oil steadies as US-Iran clashes compete with ample supply expectations, Bloomberg reports; Iran's Guards claim tankers hit sea mines in Hormuz.",
-          "url": "https://www.bloomberg.com/news/articles/2026-12-03/latest-oil-market-news-and-analysis-for-dec-4"
-        },
-        {
-          "date": "2026-12-03",
-          "text": "Syria says its navy chief died in Saudi Arabia; Syrian officials cite a Houthi strike, Saudi Arabia cites a joint naval exercise, and the Houthis claim attacks on two bases.",
-          "url": "https://www.bbc.co.uk/news/articles/cmwy8161dg59o?at_medium=RSS&at_campaign=rss"
-        },
-        {
-          "date": "2026-12-03",
-          "text": "US curbs UAE branches of Pakistan's UBL, alleging it facilitated $775 million in transactions tied to Iran's shadow banking network, Al Jazeera reports.",
-          "url": "https://www.aljazeera.com/news/2026/12/3/pakistan-to-uae-what-is-irans-shadow-banking-network-us-is-targeting?traffic_source=rss"
         }
       ]
     },
     {
       "id": "sl-binance-hack",
       "title": "Binance $6.3 billion hack",
-      "summary": "Binance says suspected North Korean hackers used fake job interviews and a tampered installer to steal $6.3 billion, and that 98% of affected assets are replenished. North Korea denies involvement. The CFO is now leaving to pursue a new venture.",
+      "summary": "Binance says suspected North Korean hackers used fake job interviews and a tampered installer to steal $6.3 billion, and that 98% of affected assets are replenished. North Korea denies involvement. The CFO is leaving.",
       "status": "dormant",
       "first_seen": "2026-10-30",
       "last_updated": "2026-11-07",
@@ -637,28 +322,8 @@
         },
         {
           "date": "2026-11-03",
-          "text": "North Korea fires multiple missiles and Kim Yo Jong rejects dialogue with the US while denying responsibility for the hack.",
-          "url": "https://www.aljazeera.com/news/2026/11/4/n-korea-fires-multiple-missiles-denies-us-claims-on-binance-hack?traffic_source=rss"
-        },
-        {
-          "date": "2026-11-03",
-          "text": "Binance's postmortem says hackers used fake job interviews and an internal AI tool; it says 98% of affected assets are replenished.",
+          "text": "Binance's postmortem says 98% of affected assets are replenished.",
           "url": "https://www.cnbc.com/2026/11/03/binance-co-ceo-teng-says-hackers-used-fake-job-interviews-to-steal-6point3-billion-in-crypto.html"
-        },
-        {
-          "date": "2026-11-02",
-          "text": "North Korea denies being behind the hack; the FT reports hackers are expected to take months to launder the funds.",
-          "url": "https://www.bbc.co.uk/news/articles/c6rey4v53exgo?at_medium=RSS&at_campaign=rss"
-        },
-        {
-          "date": "2026-11-01",
-          "text": "Binance users withdraw $3.6 billion after the exchange resumes transactions following the largest-ever crypto hack, the BBC reports.",
-          "url": "https://www.bbc.co.uk/news/articles/cwj34gdmnly4o?at_medium=RSS&at_campaign=rss"
-        },
-        {
-          "date": "2026-11-01",
-          "text": "Binance resumes phased withdrawals; TechCrunch reports 95% of stolen assets covered, while Binance's own figure reported elsewhere is 90%.",
-          "url": "https://techcrunch.com/2026/11/01/binance-resumes-withdrawals-following-6-3-billion-breach/"
         },
         {
           "date": "2026-11-01",
@@ -670,121 +335,56 @@
     {
       "id": "sl-israel-election",
       "title": "Israel election deadlock",
-      "summary": "Gadi Eisenkot says he has formed an emergency government to replace Netanyahu and will seek a Knesset confidence vote within days. Netanyahu's defense minister accused him of sabotaging a planned strike on Iran; US officials deny any such plan.",
+      "summary": "Gadi Eisenkot says he has formed a government to replace Netanyahu and will seek a Knesset confidence vote. United Torah Judaism is expected to back him; Netanyahu vows protests and his defense minister accused Eisenkot of sabotaging an Iran strike, which US officials deny.",
       "status": "active",
       "first_seen": "2026-11-01",
-      "last_updated": "2026-12-07",
+      "last_updated": "2026-12-08",
       "events": [
+        {
+          "date": "2026-12-08",
+          "text": "Netanyahu vows to lead a protest outside the Knesset against Eisenkot's government, Al Jazeera reports.",
+          "url": "https://www.aljazeera.com/news/2026/12/8/netanyahu-vows-to-lead-protest-against-eisenkot-government-of-disaster?traffic_source=rss"
+        },
+        {
+          "date": "2026-12-08",
+          "text": "Guardian reports ultra-Orthodox United Torah Judaism is expected to break with Netanyahu and back Eisenkot's coalition.",
+          "url": "https://www.theguardian.com/world/2026/dec/08/gadi-eisenkot-draft-deal-ultra-orthodox-party-israel"
+        },
         {
           "date": "2026-12-07",
           "text": "Netanyahu's defense minister accuses Eisenkot of sabotaging a joint Israeli-American Iran strike; US officials deny such a plan, Axios reports.",
           "url": "https://www.axios.com/2026/12/07/netanyahu-defense-minister-falsely-claims-iran-attack"
         },
         {
-          "date": "2026-12-07",
-          "text": "BBC reports Eisenkot says he had no choice but to form an 'emergency government' before continuing talks to broaden his coalition.",
-          "url": "https://www.bbc.co.uk/news/articles/c6z9d0gqe2pno?at_medium=RSS&at_campaign=rss"
-        },
-        {
           "date": "2026-12-06",
-          "text": "Eisenkot announces he has formed a new government and will seek a Knesset confidence vote within days, Axios and Al Jazeera report.",
+          "text": "Eisenkot announces he has formed a new government and will seek a Knesset confidence vote within days.",
           "url": "https://www.axios.com/2026/12/06/israel-eisenkot-new-government-netanyahu"
         },
         {
-          "date": "2026-12-06",
-          "text": "Ultra-Orthodox leaders discuss Eisenkot's coalition proposal as talks on military service exemptions continue and the deadline looms, Al Jazeera reports.",
-          "url": "https://www.aljazeera.com/news/2026/12/6/israeli-ultra-orthodox-leaders-discuss-eisenkots-coalition-proposal?traffic_source=rss"
-        },
-        {
-          "date": "2026-12-05",
-          "text": "Al Jazeera says Eisenkot is expected to tell Herzog he has a government as the Dec. 6 deadline looms; ultra-Orthodox and Arab parties hold the outcome.",
-          "url": "https://www.aljazeera.com/news/2026/12/5/december-6-deadline-looms-for-israels-government-where-do-things-stand?traffic_source=rss"
-        },
-        {
-          "date": "2026-12-04",
-          "text": "Intense coalition negotiations continue as Al Jazeera asks whether Eisenkot can replace Netanyahu; Axios says US Democrats' fights over Israel will persist either way.",
-          "url": "https://www.aljazeera.com/video/inside-story/2026/12/4/can-gadi-eisenkot-replace-netanyahu-as-israels-leader?traffic_source=rss"
-        },
-        {
-          "date": "2026-12-03",
-          "text": "Axios says Eisenkot is closer than ever to a government after overnight talks; the BBC reports Bennett rules out relying on Arab party support.",
-          "url": "https://www.axios.com/2026/12/03/eisenkot-new-government-netanyahu-bennett"
-        },
-        {
           "date": "2026-12-01",
-          "text": "Eisenkot reaches coalition deals with Bennett and Lapid and says he will move quickly to present a government; Trump calls their first call very good.",
+          "text": "Eisenkot reaches coalition deals with Bennett and Lapid and says he will move quickly to present a government.",
           "url": "https://www.aljazeera.com/news/2026/12/1/israels-eisenkot-reaches-coalition-deal-with-naftali-bennett-yair-lapid?traffic_source=rss"
-        },
-        {
-          "date": "2026-12-01",
-          "text": "Eisenkot has his first known conversation with Trump, discussing Iran, as he pushes on with coalition efforts after aborted talks with Netanyahu.",
-          "url": "https://www.aljazeera.com/news/2026/12/1/israels-eisenkot-speaks-with-trump-amid-push-to-form-government?traffic_source=rss"
-        },
-        {
-          "date": "2026-11-30",
-          "text": "Trump tells Axios Israel should not launch new strikes on Iran until it has a stable government with a clear mandate.",
-          "url": "https://www.axios.com/2026/11/30/trump-netanyahu-iran-strikes-new-government"
-        },
-        {
-          "date": "2026-11-10",
-          "text": "New Knesset is sworn in Tuesday, giving opposition a chance at some levers of power; Shin Bet reportedly finds no foreign election interference.",
-          "url": "https://www.theguardian.com/world/2026/nov/10/new-knesset-speaker-ousting-netanyahu-israel-pm"
-        },
-        {
-          "date": "2026-11-09",
-          "text": "Foreign Policy says Eisenkot has four paths to a coalition, none easy.",
-          "url": "https://foreignpolicy.com/2026/11/09/israel-eisenkot-netanyahu-election-government-herzog/"
-        },
-        {
-          "date": "2026-11-08",
-          "text": "Eisenkot starts coalition talks, reaching out to Netanyahu allies and warning Israel nears a 'point of no return,' the Guardian reports.",
-          "url": "https://www.theguardian.com/world/2026/nov/08/gadi-eisenkot-netanyahu-allies-form-israel-government"
         },
         {
           "date": "2026-11-07",
           "text": "Herzog gives Gadi Eisenkot 28 days to form a government, passing over Netanyahu after the deadlocked Oct. 27 election.",
           "url": "https://www.aljazeera.com/news/2026/11/7/israels-president-picks-eisenkot-over-netanyahu-to-form-next-government?traffic_source=rss"
-        },
-        {
-          "date": "2026-11-07",
-          "text": "The Guardian reports the Democratic midterm sweep may help Israel's splintered opposition unite to unseat Netanyahu, a close Trump ally.",
-          "url": "https://www.theguardian.com/world/2026/nov/07/us-midterm-results-may-help-unite-israeli-coalition-to-unseat-netanyahu"
-        },
-        {
-          "date": "2026-11-06",
-          "text": "Al Jazeera says Eisenkot's bloc and Arab-led parties seek to oust Netanyahu, but failure to form a government could leave him in power.",
-          "url": "https://www.aljazeera.com/news/2026/11/7/president-herzog-faces-key-choice-as-israel-struggles-to-form-government?traffic_source=rss"
-        },
-        {
-          "date": "2026-11-05",
-          "text": "Herzog says he will name a candidate on Sunday after a majority of lawmakers endorse Eisenkot over Netanyahu, Al Jazeera reports.",
-          "url": "https://www.aljazeera.com/news/2026/11/6/israels-herzog-to-name-a-candidate-to-form-government-on-sunday?traffic_source=rss"
-        },
-        {
-          "date": "2026-11-05",
-          "text": "Arab parties led by Yousef Jabareen tell Herzog they back Gadi Eisenkot over Netanyahu to form a government.",
-          "url": "https://www.washingtonexaminer.com/news/world/4794224/israel-arab-parties-back-eisenkot/"
-        },
-        {
-          "date": "2026-11-04",
-          "text": "Herzog accepts the vote results and opens talks on forming a government, a blow to Netanyahu's efforts to discredit the election, Al Jazeera reports.",
-          "url": "https://www.aljazeera.com/news/2026/11/5/israels-herzog-accepts-vote-results-opens-talks-on-forming-a-government?traffic_source=rss"
-        },
-        {
-          "date": "2026-11-04",
-          "text": "President Herzog begins consultations with parties and warns not every promise can be fulfilled if they want to avoid another election.",
-          "url": "https://www.bbc.co.uk/news/articles/c6z98z5z91ppo?at_medium=RSS&at_campaign=rss"
         }
       ]
     },
     {
       "id": "sl-nvidia-huang",
       "title": "Nvidia CEO Huang spy scandal",
-      "summary": "Nvidia counsel Tim Teter was questioned about a non-public agreement with China and says Nvidia blocked Supermicro deals. Sen. Blumenthal probes a $25 million ballroom donation. DOJ is investigating Alice Huang. Huang testifies to House Intelligence; Lutnick Dec. 17.",
+      "summary": "DOJ indicted three people tied to Megaspeed, including executive Shuwei Shao, for diverting Nvidia servers to China, the first known prosecution of its kind. Blumenthal probes a ballroom donation; Lutnick testifies Dec. 17.",
       "status": "active",
       "first_seen": "2026-11-08",
       "last_updated": "2026-12-08",
       "events": [
+        {
+          "date": "2026-12-08",
+          "text": "DOJ charges three people, including Chinese executive Shuwei Shao tied to Megaspeed, with conspiring to divert Nvidia servers to China, CNBC reports.",
+          "url": "https://www.cnbc.com/2026/12/08/nvidia-china-chips-ceo-doj.html"
+        },
         {
           "date": "2026-12-08",
           "text": "BBC reports Teter was questioned about a 'non-public' agreement with China tied to terms Nvidia accepted in acquiring an Israeli firm.",
@@ -792,198 +392,73 @@
         },
         {
           "date": "2026-12-07",
-          "text": "Teter transcript released: he felt 'not good' on learning of the affair and says Nvidia blocked Supermicro deals, per CNBC, BBC and Wired.",
-          "url": "https://www.cnbc.com/2026/12/08/nvidia-blocked-several-prospective-supermicro-deals-tim-teter-says.html"
-        },
-        {
-          "date": "2026-12-07",
-          "text": "Sen. Blumenthal opens a probe into whether Nvidia's $25 million ballroom donation bought favorable export policy; Sen. Cruz says pressing Huang does harm.",
+          "text": "Sen. Blumenthal opens a probe into whether Nvidia's $25 million ballroom donation bought favorable export policy.",
           "url": "https://thehill.com/homenews/senate/6264720-blumenthal-nvida-ballroom-probe/"
         },
         {
           "date": "2026-12-07",
-          "text": "CBS reports the Justice Department is investigating former Megaspeed executive Alice Huang over possible foreign-agent violations, CNBC reports.",
+          "text": "CBS reports the Justice Department is investigating former Megaspeed executive Alice Huang over possible foreign-agent violations.",
           "url": "https://www.cnbc.com/2026/12/07/doj-alice-huang-nvidia-ai-security.html"
         },
         {
           "date": "2026-12-06",
-          "text": "The Hill reports Rubio, who commissioned the memo alerting Trump, is aligning quietly with China hawks as the affair divides Trump and congressional Republicans.",
-          "url": "https://thehill.com/homenews/administration/6260680-rubio-quietly-aligns-with-china-hawks-as-nvidia-scandal-splits-trump-world/"
-        },
-        {
-          "date": "2026-12-06",
-          "text": "Blanche says DOJ has no evidence Nvidia or Huang broke export law but the probe continues; Sen. Kennedy threatens to strip Lutnick of export-control authority.",
+          "text": "Blanche says DOJ has no evidence Nvidia or Huang broke export law but the probe continues.",
           "url": "https://www.cnbc.com/2026/12/06/no-evidence-huang-nvidia-committed-crime-but-probe-continues-blanche.html"
         },
         {
-          "date": "2026-12-05",
-          "text": "Huang is set to testify before the House Intelligence Committee next week, Chair Rick Crawford says, The Hill reports.",
-          "url": "https://thehill.com/policy/technology/6261352-nvidia-ceo-huang-house-intelligence-hearing/"
-        },
-        {
           "date": "2026-12-04",
-          "text": "Nvidia delays its 10-Q, citing material weaknesses in internal controls and a failure of leaders to set the right tone, Bloomberg reports.",
+          "text": "Nvidia delays its 10-Q, citing material weaknesses in internal controls, Bloomberg reports.",
           "url": "https://www.bloomberg.com/news/articles/2026-12-04/nvidia-to-delay-sec-report-in-wake-of-jensen-huang-scandal"
         },
         {
-          "date": "2026-12-04",
-          "text": "House committees release Huang's closed-door transcript; MarketWatch counts more than 100 'I do not recall' answers.",
-          "url": "https://www.marketwatch.com/story/jensen-huang-said-i-do-not-recall-more-than-100-times-in-house-testimony-and-other-new-takeaways-3fbb2560?mod=mw_rss_topstories"
-        },
-        {
-          "date": "2026-12-04",
-          "text": "Energy Secretary Wright says Huang lost his security clearance on leaving and there are no plans to restore it, The Hill reports.",
-          "url": "https://thehill.com/policy/technology/6260847-nvidia-ceo-security-clearance-revoked/"
-        },
-        {
-          "date": "2026-12-04",
-          "text": "Trump praises Lutnick at the TSMC groundbreaking amid bipartisan scrutiny of his handling of Nvidia chips, The Hill reports.",
-          "url": "https://thehill.com/homenews/administration/6260419-trump-praises-lutnick-nvidia-export-controls/"
-        },
-        {
-          "date": "2026-12-04",
-          "text": "Trump defends Huang, saying he saw 'nothing criminal' in the hearings; Axios reports GOP allies privately fear impeachment fights over the issue.",
-          "url": "https://www.bbc.co.uk/news/articles/cm4gn0k3yl1do?at_medium=RSS&at_campaign=rss"
-        },
-        {
-          "date": "2026-12-04",
-          "text": "Senate Commerce members push to join the Dec. 17 Lutnick hearing; Senate Banking subpoenaed him Thursday, The Hill reports.",
-          "url": "https://thehill.com/homenews/senate/6260059-senate-commerce-banking-lutnick-nvidia-hearing/"
-        },
-        {
           "date": "2026-12-03",
-          "text": "Warren says Huang lied to Congress and will discuss a DOJ referral; Trump tells the NYT he wants the 'total truth' to come out.",
-          "url": "https://thehill.com/homenews/senate/6258348-elizabeth-warren-jensen-huang-doj-referral/"
-        },
-        {
-          "date": "2026-12-03",
-          "text": "Huang tells Senate Banking diversion of chips to China was possible and he continued the affair for months; senators of both parties criticize him, NPR and Axios report.",
+          "text": "Huang tells Senate Banking diversion of chips to China was possible; senators of both parties criticize him, NPR and Axios report.",
           "url": "https://www.npr.org/2026/12/03/nx-s1-6062183/takeaways-nvidia-jensen-huang-senate-testimony"
-        },
-        {
-          "date": "2026-12-03",
-          "text": "Senate Banking authorizes a subpoena for Commerce Secretary Lutnick if he again fails to testify publicly on the Huang matter.",
-          "url": "https://www.axios.com/2026/12/03/lutnick-subpoena-nvidia-jensen-huang"
-        },
-        {
-          "date": "2026-12-02",
-          "text": "Attorney General Blanche says Nvidia has never been a target of DOJ chip-sale investigations; Lutnick will sit for a sworn Senate interview Dec. 17.",
-          "url": "https://www.washingtonexaminer.com/news/justice/4820792/todd-blanche-doj-illegal-microchip-sales-investigations-not-include-nvidia/"
-        },
-        {
-          "date": "2026-12-02",
-          "text": "Sens. Warren and Wyden question whether Nvidia changed accounting practices to conceal chip sales tied to suspected smuggling to China.",
-          "url": "https://www.cnbc.com/2026/12/02/warren-wyden-nvidia-accounting-china-chip-smuggling.html"
-        },
-        {
-          "date": "2026-12-02",
-          "text": "Nvidia general counsel Tim Teter is questioned by House committees a day after Huang; Huang meets the House Intelligence panel Wednesday.",
-          "url": "https://www.cnbc.com/2026/12/02/jensen-huang-nvidia-tim-teter-congress.html"
-        },
-        {
-          "date": "2026-12-02",
-          "text": "After about 12 hours of House questioning, Republican chairs say Huang acknowledged chip diversion to China and showed 'willful blindness'; Huang denied sharing secrets.",
-          "url": "https://www.bbc.co.uk/news/articles/ckjrej1x8zdno?at_medium=RSS&at_campaign=rss"
         }
       ]
     },
     {
       "id": "sl-anthropic-pacing",
       "title": "Anthropic delays model, urges AI limits",
-      "summary": "OpenAI and Anthropic say cryptography weaknesses they found are not an immediate threat. The FT reports panic and confusion at US companies; Binance moved $15 billion in bitcoin amid quantum fears. OpenAI's chief scientist says AI needs a stopping point.",
+      "summary": "After AI labs found encryption weaknesses, Anthropic banned using Claude to research breaking cryptography on Dec. 8. Microsoft's Brad Smith said humanity has lost control of AI and urged legislation. The NSA says it is working with labs against foreign threats.",
       "status": "active",
       "first_seen": "2026-11-30",
-      "last_updated": "2026-12-07",
+      "last_updated": "2026-12-08",
       "events": [
         {
+          "date": "2026-12-08",
+          "text": "Anthropic bans using Claude to research breaking widely used encryption, The Verge and CNBC report.",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1052360/anthropic-claude-cryptography-encryption-research"
+        },
+        {
+          "date": "2026-12-08",
+          "text": "Microsoft president Brad Smith says humanity has lost control of AI and urges Congress to pass safety legislation in 2027, CNBC reports.",
+          "url": "https://www.cnbc.com/2026/12/08/microsoft-president-asks-congress-to-pass-ai-safety-regulation-in-2027.html"
+        },
+        {
+          "date": "2026-12-08",
+          "text": "NSA says foreign actors are actively targeting leading US AI labs and it is collaborating with them, Axios reports.",
+          "url": "https://www.axios.com/2026/12/08/nsa-ai-companies-foreign-threats"
+        },
+        {
           "date": "2026-12-07",
-          "text": "FT reports AI encryption warnings cause 'panic and confusion' in corporate America; Binance moves $15 billion in bitcoin amid quantum fears, CNBC reports.",
+          "text": "FT reports AI encryption warnings cause 'panic and confusion' in corporate America.",
           "url": "https://www.ft.com/content/28094d29-b65b-4a39-8c40-30ad0b4390ce?syn-25a6b1a6=1"
         },
         {
           "date": "2026-12-07",
-          "text": "OpenAI chief scientist Jakub Pachocki tells MIT Technology Review that AI development must have a stopping point and warns of an arms race.",
+          "text": "OpenAI chief scientist Jakub Pachocki tells MIT Technology Review that AI development must have a stopping point.",
           "url": "https://www.technologyreview.com/2026/12/07/1151253/openais-chief-scientist-we-must-establish-a-stopping-point/"
         },
         {
-          "date": "2026-12-07",
-          "text": "Bloomberg explains why warnings about post-quantum cryptography are growing after the NSA said AI labs flagged encryption vulnerabilities.",
-          "url": "https://www.bloomberg.com/news/articles/2026-12-07/why-everyone-is-sounding-the-alarm-about-post-quantum-cryptography"
-        },
-        {
-          "date": "2026-12-06",
-          "text": "Axios reports the encryption warning grew from months of private talks between the administration and frontier labs; CNBC says OpenAI and Anthropic are speeding safeguards.",
-          "url": "https://www.axios.com/2026/12/06/ai-encryption-nsa-slow-down-models"
-        },
-        {
-          "date": "2026-12-06",
-          "text": "FT reports bankers are frustrated over the cost of defending financial systems against AI-driven cyber risk created by Big Tech.",
-          "url": "https://www.ft.com/content/523d684d-0aca-409b-9ba6-5f8623f189f1?syn-25a6b1a6=1"
-        },
-        {
           "date": "2026-12-05",
-          "text": "OpenAI and Anthropic say newfound cryptography weaknesses are not an immediate threat and speed safeguards; the FT reports a post-quantum switch by first half of 2027.",
+          "text": "OpenAI and Anthropic say newfound cryptography weaknesses are not an immediate threat and speed safeguards.",
           "url": "https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat/"
         },
         {
-          "date": "2026-12-05",
-          "text": "Bitcoin trades below $41,000, cut in half in a month on AI encryption fears, CNBC reports.",
-          "url": "https://www.cnbc.com/2026/12/05/bitcoin-ai-encryption-quantum-risk.html"
-        },
-        {
-          "date": "2026-12-04",
-          "text": "Bloomberg says bitcoin's plunge may have pushed Trump Media's $200 million bitcoin-backed loan past a liquidation threshold.",
-          "url": "https://www.bloomberg.com/news/articles/2026-12-04/bitcoin-plunge-puts-trump-media-s-200-million-loan-in-focus"
-        },
-        {
-          "date": "2026-12-04",
-          "text": "Bitcoin falls below $48,000, a two-year low, on fears AI could crack its encryption, Bloomberg reports; Chrome will drop popular HTTPS certificates in March.",
-          "url": "https://www.bloomberg.com/news/articles/2026-12-04/bitcoin-slides-below-50-000-on-ai-driven-encryption-fears"
-        },
-        {
-          "date": "2026-12-03",
-          "text": "FT reports OpenAI and Anthropic disclosures showed AI could threaten encryption sooner than expected, triggering the NSA's warning.",
-          "url": "https://www.ft.com/content/319cf763-44ce-4597-bfd6-518d73038f39?syn-25a6b1a6=1"
-        },
-        {
-          "date": "2026-12-03",
-          "text": "UK's National Cyber Security Centre confirms a genuine new threat to encryption with details classified; the FT says banks brace for a costly overhaul.",
-          "url": "https://www.newscientist.com/article/2602346-uk-security-agency-confirms-there-is-a-real-threat-to-encryption/?utm_campaign=RSS&#124;NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS"
-        },
-        {
           "date": "2026-12-02",
-          "text": "The NSA urges an immediate shift to post-quantum encryption after frontier AI companies privately disclosed discoveries, Axios reports; it says no immediate threat.",
+          "text": "The NSA urges an immediate shift to post-quantum encryption after frontier AI companies privately disclosed discoveries, Axios reports.",
           "url": "https://www.axios.com/2026/12/02/nsa-ai-encryption-upgrade-warning"
-        },
-        {
-          "date": "2026-12-02",
-          "text": "Sen. Bernie Sanders declares AI a national emergency on the Senate floor and urges Congress to act, Fox News and The Hill report.",
-          "url": "https://www.foxnews.com/politics/bernie-sanders-calls-ai-national-emergency-warns-grim-outcomes"
-        },
-        {
-          "date": "2026-12-02",
-          "text": "Sen. Bernie Sanders plans to declare AI a national emergency on the Senate floor Wednesday, Axios reports.",
-          "url": "https://www.axios.com/2026/12/02/bernie-sanders-ai-national-emergency"
-        },
-        {
-          "date": "2026-12-02",
-          "text": "Axios reports leading AI builders say plainly they do not trust themselves to control what they are making.",
-          "url": "https://www.axios.com/2026/12/02/anthropic-openai-google-ai-regulation-plea"
-        },
-        {
-          "date": "2026-12-01",
-          "text": "Microsoft AI CEO Mustafa Suleyman says labs should stop developing models they cannot reliably control, Axios reports.",
-          "url": "https://www.axios.com/2026/12/01/microsoft-ai-ceo-mustafa-suleyman-axios-show"
-        },
-        {
-          "date": "2026-12-01",
-          "text": "Anthropic says it found a theoretical shortcut affecting math behind two US post-quantum cryptography standards, with no immediate threat; the FT reports concern from cryptographers.",
-          "url": "https://www.cnbc.com/2026/12/01/anthropic-ai-math-security-shortcut.html"
-        },
-        {
-          "date": "2026-11-30",
-          "text": "Cryptographers say Anthropic found a theoretical attack on post-quantum cryptography; experts say it poses no immediate public risk, NPR reports.",
-          "url": "https://www.npr.org/2026/11/30/nx-s1-6058206/anthropic-ai-lattice-advanced-encryption"
         },
         {
           "date": "2026-11-30",
@@ -995,11 +470,21 @@
     {
       "id": "sl-shutdown-dec11",
       "title": "Dec. 11 government funding deadline",
-      "summary": "Congress faces a Friday deadline. Thune is assembling a package that may combine funding, defense and farm bills and delay SNAP cuts two years. The Pentagon is reportedly preparing troop and Ukraine aid moves if a shutdown occurs; Iran war limits remain disputed.",
+      "summary": "Congress faces a Friday deadline. House Republicans unveiled a slim stopgap to March 19 and urge the Senate to take it up; Thune is assembling a broader package with a two-year SNAP cut delay. FISA 702 and a hemp ban complicate talks.",
       "status": "active",
       "first_seen": "2026-12-07",
       "last_updated": "2026-12-08",
       "events": [
+        {
+          "date": "2026-12-08",
+          "text": "House Republicans unveil a stopgap through March 19, 2027 and press the Senate to take it up, The Hill reports.",
+          "url": "https://thehill.com/homenews/house/6267436-house-races-senate-stopgap/"
+        },
+        {
+          "date": "2026-12-08",
+          "text": "The Hill reports FISA 702 renewal is complicating shutdown talks on both sides of the aisle.",
+          "url": "https://thehill.com/homenews/senate/6267244-congressional-spy-powers-must-pass-bill/"
+        },
         {
           "date": "2026-12-08",
           "text": "Thune offers a two-year delay of SNAP cuts in a funding package, leaving House conservatives fuming, The Hill reports.",
@@ -1012,18 +497,13 @@
         },
         {
           "date": "2026-12-07",
-          "text": "A bipartisan farm bill deal with year-round E15 sales complicates funding talks ahead of Friday's deadline, the Washington Examiner reports.",
+          "text": "A bipartisan farm bill deal with year-round E15 sales complicates funding talks, the Washington Examiner reports.",
           "url": "https://www.washingtonexaminer.com/news/house/4825866/farm-bill-agreement-government-funding-talks/"
         },
         {
           "date": "2026-12-07",
           "text": "Trump says a shutdown would force US troops home and halt foreign aid; Axios reports Pentagon guidance says otherwise.",
           "url": "https://www.axios.com/2026/12/07/trump-government-shutdown-funding-lapse-deadline"
-        },
-        {
-          "date": "2026-12-07",
-          "text": "Hegseth readies a memo to suspend all Pentagon Ukraine support if the government shuts down Friday, The Hill reports.",
-          "url": "https://thehill.com/policy/defense/6264787-hegseth-memo-suspends-ukraine-aid/"
         }
       ]
     }
