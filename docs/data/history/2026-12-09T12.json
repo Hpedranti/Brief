@@ -1,0 +1,1278 @@
+{
+  "version": 2,
+  "drop": {
+    "id": "2026-12-09T12",
+    "at": "2026-12-09T12:23:45Z",
+    "model": "claude-sonnet-5-5",
+    "count": 43
+  },
+  "cards": [
+    {
+      "id": "2026-12-09T12-c01",
+      "drop": "2026-12-09T12",
+      "headline": "Israel's Knesset repeals Netanyahu's 2025 judicial overhaul law",
+      "summary": "Israel's Knesset voted to overturn the 2025 judicial reform law, which had sparked mass protests. Al Jazeera calls it Gadi Eisenkot's first major legislative win. A confidence vote on his new government is set for Thursday.",
+      "why_it_matters": "Israel's political reset affects the Iran war, Gaza policy and US-Israel ties, with American officials already entangled in the dispute.",
+      "region": "Middle East",
+      "topics": [
+        "middle-east",
+        "geopolitics"
+      ],
+      "entities": [
+        "Knesset",
+        "Gadi Eisenkot",
+        "Benjamin Netanyahu"
+      ],
+      "importance": 4,
+      "follows": null,
+      "storyline_id": "sl-israel-election",
+      "published_at": "2026-12-09T11:34:17.000Z",
+      "sources": [
+        {
+          "outlet": "Al Jazeera",
+          "title": "Israel’s Knesset overturns Netanyahu’s judicial reforms",
+          "url": "https://www.aljazeera.com/news/2026/12/9/israels-knesset-overturns-netanyahus-judicial-reforms?traffic_source=rss"
+        },
+        {
+          "outlet": "Financial Times",
+          "title": "Israel’s Eisenkot locked in last-ditch coalition talks",
+          "url": "https://www.ft.com/content/1e21f9cc-ee22-461b-af53-af242f44c3f6?syn-25a6b1a6=1"
+        }
+      ],
+      "has_article": false
+    },
+    {
+      "id": "2026-12-09T12-c02",
+      "drop": "2026-12-09T12",
+      "headline": "Netanyahu turns to street protest as Eisenkot vote nears",
+      "summary": "Al Jazeera reports fears of political violence and destabilising protests as Netanyahu fights to stay in power. Thursday's confidence vote could come down to a single member amid tense cross-party negotiations.",
+      "why_it_matters": "A disorderly handover in a key US ally during a regional war could complicate American security coordination.",
+      "region": "Middle East",
+      "topics": [
+        "middle-east",
+        "elections"
+      ],
+      "entities": [
+        "Benjamin Netanyahu",
+        "Gadi Eisenkot",
+        "Knesset"
+      ],
+      "importance": 3,
+      "follows": null,
+      "storyline_id": "sl-israel-election",
+      "published_at": "2026-12-09T09:51:31.000Z",
+      "sources": [
+        {
+          "outlet": "Al Jazeera",
+          "title": "Netanyahu turns to the streets as his grip on power fades",
+          "url": "https://www.aljazeera.com/news/2026/12/9/netanyahu-turns-to-the-streets-as-his-grip-on-power-fades?traffic_source=rss"
+        },
+        {
+          "outlet": "Al Jazeera",
+          "title": "Israel’s Knesset to hold confidence vote on new Eisenkot government",
+          "url": "https://www.aljazeera.com/news/2026/12/9/israels-knesset-to-hold-confidence-vote-on-new-eisenkot-government?traffic_source=rss"
+        }
+      ],
+      "has_article": true
+    },
+    {
+      "id": "2026-12-09T12-c03",
+      "drop": "2026-12-09T12",
+      "headline": "Putin says Russia will take all of Zaporizhzhia and Donetsk",
+      "summary": "Putin said Russia will take all of the Zaporizhzhia and Donetsk regions, Al Jazeera reports. A top commander told him Russian troops are near Zaporizhzhia city and preparing to storm it.",
+      "why_it_matters": "It signals Moscow is not pursuing a negotiated end, raising stakes for US aid decisions and European security.",
+      "region": "Europe",
+      "topics": [
+        "war-conflict",
+        "geopolitics"
+      ],
+      "entities": [
+        "Vladimir Putin",
+        "Russia",
+        "Ukraine"
+      ],
+      "importance": 4,
+      "follows": null,
+      "storyline_id": "sl-ukraine-us-rift",
+      "published_at": "2026-12-09T11:33:10.000Z",
+      "sources": [
+        {
+          "outlet": "Al Jazeera",
+          "title": "Putin says Russia will take all of Zaporizhia, Donetsk regions",
+          "url": "https://www.aljazeera.com/news/2026/12/9/putin-says-russia-will-take-all-of-zaporizhzhia-donetsk-regions?traffic_source=rss"
+        }
+      ],
+      "has_article": false
+    },
+    {
+      "id": "2026-12-09T12-c04",
+      "drop": "2026-12-09T12",
+      "headline": "Zelenskyy suggests White House does not want Ukraine to win",
+      "summary": "Zelenskyy suggested the Trump administration does not want Ukraine to win, and urged the US to keep troops in Europe. Republican defense hawks have also rebuked Trump's threat to cut Ukraine funding in a shutdown.",
+      "why_it_matters": "Open friction with Kyiv and within the GOP over aid shapes US policy toward Russia and NATO.",
+      "region": "Europe",
+      "topics": [
+        "geopolitics",
+        "war-conflict",
+        "us-politics"
+      ],
+      "entities": [
+        "Volodymyr Zelenskyy",
+        "Donald Trump",
+        "Ukraine"
+      ],
+      "importance": 3,
+      "follows": null,
+      "storyline_id": "sl-ukraine-us-rift",
+      "published_at": "2026-12-09T10:00:00.000Z",
+      "sources": [
+        {
+          "outlet": "Politico",
+          "title": "Why Zelenskyy doesn’t think Trump wants Ukraine to win",
+          "url": "https://www.politico.com/video/2026/12/09/why-zelenskyy-doesnt-think-trump-wants-ukraine-to-win-2251490"
+        },
+        {
+          "outlet": "Washington Examiner",
+          "title": "Republicans rebuke Trump’s threats to cut Ukraine funding with shutdown looming",
+          "url": "https://www.washingtonexaminer.com/news/4827582/republicans-rebuke-trump-ukraine-funding-threat-shutdown/"
+        }
+      ],
+      "has_article": false
+    },
+    {
+      "id": "2026-12-09T12-c05",
+      "drop": "2026-12-09T12",
+      "headline": "Hezbollah's ninth day of protests is its largest, shutting Beirut",
+      "summary": "Wednesday was the largest day of action since Hezbollah supporters began demonstrations last week, closing Beirut roads before they reopened. Al Jazeera describes it as a show of force against Lebanon's political leadership.",
+      "why_it_matters": "Instability in Lebanon adds to the regional war's risks for US forces, allies and energy markets.",
+      "region": "Middle East",
+      "topics": [
+        "middle-east",
+        "geopolitics"
+      ],
+      "entities": [
+        "Hezbollah",
+        "Lebanon"
+      ],
+      "importance": 3,
+      "follows": null,
+      "storyline_id": null,
+      "published_at": "2026-12-09T09:23:10.000Z",
+      "sources": [
+        {
+          "outlet": "Al Jazeera",
+          "title": "Beirut roads reopen after ninth and largest day of Hezbollah protests",
+          "url": "https://www.aljazeera.com/news/2026/12/9/beirut-roads-reopen-after-ninth-and-largest-day-of-hezbollah-protests?traffic_source=rss"
+        },
+        {
+          "outlet": "Al Jazeera",
+          "title": "Lebanon in crisis: Do escalating protests mark a point of no return?",
+          "url": "https://www.aljazeera.com/features/2026/12/9/lebanon-in-crisis-do-escalating-protests-mark-a-point-of-no-return?traffic_source=rss"
+        }
+      ],
+      "has_article": true
+    },
+    {
+      "id": "2026-12-09T12-c06",
+      "drop": "2026-12-09T12",
+      "headline": "Iran closes offices and businesses to save fuel",
+      "summary": "Iran ordered a temporary shutdown of government offices and businesses, which the Guardian calls an admission of energy shortages. BBC says leaders warned this winter will be worse after US attacks on gas infrastructure.",
+      "why_it_matters": "Shortages show the war's economic pressure on Tehran, which may shape its willingness to negotiate and its actions in the Gulf.",
+      "region": "Middle East",
+      "topics": [
+        "middle-east",
+        "energy",
+        "war-conflict"
+      ],
+      "entities": [
+        "Iran"
+      ],
+      "importance": 3,
+      "follows": null,
+      "storyline_id": "sl-us-iran-war",
+      "published_at": "2026-12-09T07:55:55.000Z",
+      "sources": [
+        {
+          "outlet": "The Guardian",
+          "title": "Iran shuts government offices and businesses to save fuel as war strains energy supplies",
+          "url": "https://www.theguardian.com/world/2026/dec/09/iran-shuts-government-offices-businesses-to-conserve-fuel-as-us-israel-war-strains-energy-supplies"
+        },
+        {
+          "outlet": "BBC",
+          "title": "Iran in public shutdown over flu outbreak and gas shortages",
+          "url": "https://www.bbc.co.uk/news/articles/cm04w2vdw7d0o?at_medium=RSS&at_campaign=rss"
+        }
+      ],
+      "has_article": true
+    },
+    {
+      "id": "2026-12-09T12-c07",
+      "drop": "2026-12-09T12",
+      "headline": "Iran's foreign minister visits Iraq amid US pressure on border trade",
+      "summary": "Abbas Araghchi is in Baghdad and Erbil to discuss borders, oil and Kurdish groups. Al Jazeera says he seeks to push back against US pressure on Iraq over border trade and armed groups.",
+      "why_it_matters": "Iraq is a contested ground between Washington and Tehran, with US troops and oil flows in the balance.",
+      "region": "Middle East",
+      "topics": [
+        "middle-east",
+        "geopolitics"
+      ],
+      "entities": [
+        "Abbas Araghchi",
+        "Iraq",
+        "Iran"
+      ],
+      "importance": 2,
+      "follows": null,
+      "storyline_id": "sl-us-iran-war",
+      "published_at": "2026-12-09T09:15:54.000Z",
+      "sources": [
+        {
+          "outlet": "Al Jazeera",
+          "title": "Iran’s Araghchi visits Iraq amid US war: Why it matters",
+          "url": "https://www.aljazeera.com/news/2026/12/9/irans-araghchi-visits-iraq-amid-us-war-why-it-matters?traffic_source=rss"
+        }
+      ],
+      "has_article": true
+    },
+    {
+      "id": "2026-12-09T12-c08",
+      "drop": "2026-12-09T12",
+      "headline": "UK minister says Iran likely behind cyber-attack on British firm",
+      "summary": "Security minister Dan Jarvis said state actors, probably Iran, carried out a July global hacking campaign against industrial devices that reportedly hit a British power plant.",
+      "why_it_matters": "Attacks on industrial control systems show risks that US utilities and factories also face from state-linked hackers.",
+      "region": "Europe",
+      "topics": [
+        "cybersecurity",
+        "geopolitics"
+      ],
+      "entities": [
+        "Iran",
+        "Dan Jarvis"
+      ],
+      "importance": 2,
+      "follows": null,
+      "storyline_id": null,
+      "published_at": "2026-12-09T11:45:11.000Z",
+      "sources": [
+        {
+          "outlet": "The Guardian",
+          "title": "‘Highly likely’ Iran was behind cyber-attack on UK firm, says security minister",
+          "url": "https://www.theguardian.com/technology/2026/dec/09/iran-highly-likely-behind-cyber-attack-uk-company-security-minister"
+        }
+      ],
+      "has_article": true
+    },
+    {
+      "id": "2026-12-09T12-c09",
+      "drop": "2026-12-09T12",
+      "headline": "North Korea fires multiple short-range ballistic missiles",
+      "summary": "South Korea's military said projectiles were launched from the Pyongyang area toward the Sea of Japan.",
+      "why_it_matters": "Launches test regional defenses and raise tension for US allies South Korea and Japan.",
+      "region": "Asia",
+      "topics": [
+        "asia",
+        "defense"
+      ],
+      "entities": [
+        "North Korea",
+        "South Korea"
+      ],
+      "importance": 3,
+      "follows": null,
+      "storyline_id": null,
+      "published_at": "2026-12-09T07:43:46.000Z",
+      "sources": [
+        {
+          "outlet": "Al Jazeera",
+          "title": "North Korea fires multiple short-range ballistic missiles",
+          "url": "https://www.aljazeera.com/news/2026/12/9/north-korea-fires-possible-ballistic-missile-into-the-sea?traffic_source=rss"
+        }
+      ],
+      "has_article": true
+    },
+    {
+      "id": "2026-12-09T12-c10",
+      "drop": "2026-12-09T12",
+      "headline": "Trump aide reportedly emailed Fed officials urging a rate cut",
+      "summary": "Reports say Trump aide Natalie Harp contacted Federal Reserve board members days before a vote widely expected to raise rates. The FT says it may reignite concerns about central bank independence; the White House position was not detailed in the articles.",
+      "why_it_matters": "Pressure on the Fed affects mortgage, loan and credit card rates and confidence in the dollar.",
+      "region": "US",
+      "topics": [
+        "fed-rates",
+        "us-politics",
+        "economy"
+      ],
+      "entities": [
+        "Federal Reserve",
+        "Natalie Harp",
+        "Donald Trump"
+      ],
+      "importance": 4,
+      "follows": "2026-12-09T04-c08",
+      "storyline_id": "sl-fed-warsh",
+      "published_at": "2026-12-09T04:51:58.000Z",
+      "sources": [
+        {
+          "outlet": "Financial Times",
+          "title": "Trump aide Natalie Harp emailed Fed officials to demand rate cut",
+          "url": "https://www.ft.com/content/b7038898-3d17-49fd-a619-8093cab65a36?syn-25a6b1a6=1"
+        },
+        {
+          "outlet": "The Guardian",
+          "title": "Trump aide ‘emailed Fed officials urging them to cut interest rates’",
+          "url": "https://www.theguardian.com/business/2026/dec/09/trump-aide-emailed-fed-officials-interest-rates-natalie-harp"
+        },
+        {
+          "outlet": "MarketWatch",
+          "title": "Trump reportedly emailed Fed board members — but there’s still one line he hasn’t crossed",
+          "url": "https://www.marketwatch.com/story/trump-reportedly-emailed-fed-board-members-but-theres-still-one-line-he-hasnt-crossed-62ad23ab?mod=mw_rss_topstories"
+        }
+      ],
+      "has_article": true
+    },
+    {
+      "id": "2026-12-09T12-c11",
+      "drop": "2026-12-09T12",
+      "headline": "Senate releases stopgap text as chambers split on shutdown plan",
+      "summary": "Senate leaders released text of a continuing resolution with health provisions, and The Hill says senators are resisting the House's narrower bill. Negotiators still need language limiting offensive operations against Iran. The deadline is Friday.",
+      "why_it_matters": "A lapse would affect federal workers, services and, per administration warnings, military and aid operations.",
+      "region": "US",
+      "topics": [
+        "us-politics",
+        "policy-regulation"
+      ],
+      "entities": [
+        "Senate",
+        "House of Representatives"
+      ],
+      "importance": 4,
+      "follows": "2026-12-09T04-c43",
+      "storyline_id": "sl-shutdown-dec11",
+      "published_at": "2026-12-09T04:33:58.000Z",
+      "sources": [
+        {
+          "outlet": "The Hill",
+          "title": "Senate unveils text of bill to avert shutdown",
+          "url": "https://thehill.com/homenews/senate/6267781-senate-releases-funding-cr/"
+        },
+        {
+          "outlet": "The Hill",
+          "title": "Senate digs in against House plan to avert government shutdown",
+          "url": "https://thehill.com/homenews/senate/6267362-congress-races-friday-shutdown-deadline/"
+        },
+        {
+          "outlet": "Christian Science Monitor",
+          "title": "Congress scrambles for a funding deal with shutdown days away",
+          "url": "https://www.csmonitor.com/USA/Politics/2026/1209/government-shutdown-funding-congress?icid=rss"
+        }
+      ],
+      "has_article": true
+    },
+    {
+      "id": "2026-12-09T12-c12",
+      "drop": "2026-12-09T12",
+      "headline": "Senate Republicans object to TikTok settlement money for Trump projects",
+      "summary": "Several Senate Republicans are pushing back on using $300 million from the Justice Department's TikTok settlement for Trump's Washington projects, including the planned arch, the White House has said.",
+      "why_it_matters": "It tests congressional control over settlement funds and how presidential priorities are paid for.",
+      "region": "US",
+      "topics": [
+        "us-politics",
+        "policy-regulation"
+      ],
+      "entities": [
+        "Donald Trump",
+        "Justice Department",
+        "TikTok"
+      ],
+      "importance": 2,
+      "follows": "2026-12-08T06-c09",
+      "storyline_id": null,
+      "published_at": "2026-12-09T11:00:00.000Z",
+      "sources": [
+        {
+          "outlet": "The Hill",
+          "title": "Senate Republicans cry foul over Trump's use of TikTok settlement for DC projects",
+          "url": "https://thehill.com/homenews/senate/6267215-senator-republicans-tiktok-settlement-trump-projects/"
+        }
+      ],
+      "has_article": false
+    },
+    {
+      "id": "2026-12-09T12-c13",
+      "drop": "2026-12-09T12",
+      "headline": "Advocates seek delay of SNAP cuts as states face billions in costs",
+      "summary": "Advocates are lobbying to delay cuts to SNAP, which the Guardian says the One Big Beautiful Bill Act shifted partly to states. New rules could further restrict eligibility for millions.",
+      "why_it_matters": "Millions of low-income households and state budgets depend on food assistance funding.",
+      "region": "US",
+      "topics": [
+        "policy-regulation",
+        "economy"
+      ],
+      "entities": [
+        "SNAP",
+        "Congress"
+      ],
+      "importance": 3,
+      "follows": null,
+      "storyline_id": "sl-shutdown-dec11",
+      "published_at": "2026-12-09T11:00:38.000Z",
+      "sources": [
+        {
+          "outlet": "The Guardian",
+          "title": "Advocates push to delay Snap cuts as states brace for billions in costs",
+          "url": "https://www.theguardian.com/us-news/2026/dec/09/snap-food-assistance-cuts"
+        }
+      ],
+      "has_article": true
+    },
+    {
+      "id": "2026-12-09T12-c14",
+      "drop": "2026-12-09T12",
+      "headline": "Supreme Court takes up home-prayer zoning dispute",
+      "summary": "The justices hear a case in which a man says his town sent a cease-and-desist notice for hosting Sabbath prayer gatherings at home without a special zoning permit.",
+      "why_it_matters": "The ruling could shape how local zoning rules apply to religious gatherings in homes.",
+      "region": "US",
+      "topics": [
+        "courts",
+        "policy-regulation"
+      ],
+      "entities": [
+        "Supreme Court"
+      ],
+      "importance": 2,
+      "follows": null,
+      "storyline_id": null,
+      "published_at": "2026-12-09T10:00:00.000Z",
+      "sources": [
+        {
+          "outlet": "Washington Examiner",
+          "title": "Supreme Court to hear religious liberty fight over a city’s cease and desist for hosting home prayer",
+          "url": "https://www.washingtonexaminer.com/news/supreme-court/4826990/supreme-court-religious-liberty-fight-home-prayer/"
+        }
+      ],
+      "has_article": false
+    },
+    {
+      "id": "2026-12-09T12-c15",
+      "drop": "2026-12-09T12",
+      "headline": "Democrats struggle to agree on a federal minimum wage figure",
+      "summary": "Congressional Democrats want to raise the $7.25 federal minimum wage, unchanged since 2009, once they hold majorities, but the Washington Examiner reports unifying around a number is proving difficult.",
+      "why_it_matters": "Any increase would affect pay for millions of workers and business labor costs.",
+      "region": "US",
+      "topics": [
+        "jobs-labor",
+        "us-politics"
+      ],
+      "entities": [
+        "Democratic Party",
+        "Congress"
+      ],
+      "importance": 2,
+      "follows": null,
+      "storyline_id": null,
+      "published_at": "2026-12-09T11:00:00.000Z",
+      "sources": [
+        {
+          "outlet": "Washington Examiner",
+          "title": "Democrats want to raise the minimum wage. Agreeing on a number won’t be easy",
+          "url": "https://www.washingtonexaminer.com/policy/finance-and-economy/4827270/agreement-higher-minimum-wage-not-easy-democrats/"
+        }
+      ],
+      "has_article": false
+    },
+    {
+      "id": "2026-12-09T12-c16",
+      "drop": "2026-12-09T12",
+      "headline": "Nvidia scandal deepens; Vance balances Silicon Valley and China hawks",
+      "summary": "Axios lists revelations since Jensen Huang's Nov. 23 reinstatement. The Hill says Vance, repeating that Huang is not under investigation, is navigating between tech allies and China hawks. Fox reports Nvidia's top lawyer was surprised Huang took a personal phone to China.",
+      "why_it_matters": "The case ties US chip export policy, national security and the fortunes of the market's biggest AI company.",
+      "region": "US",
+      "topics": [
+        "chips",
+        "us-politics",
+        "big-tech"
+      ],
+      "entities": [
+        "Nvidia",
+        "Jensen Huang",
+        "JD Vance"
+      ],
+      "importance": 3,
+      "follows": null,
+      "storyline_id": "sl-nvidia-huang",
+      "published_at": "2026-12-09T07:49:02.000Z",
+      "sources": [
+        {
+          "outlet": "Axios",
+          "title": "Nvidia's premature victory lap: 5 revelations since Huang's reinstatement",
+          "url": "https://www.axios.com/2026/12/09/nvidia-huang-crisis-stock"
+        },
+        {
+          "outlet": "The Hill",
+          "title": "Vance walks fine line between Silicon Valley and China hawks on Nvidia",
+          "url": "https://thehill.com/homenews/administration/6267288-vance-nvidia-chip-controversy/"
+        },
+        {
+          "outlet": "Fox News",
+          "title": "Nvidia top lawyer surprised CEO Jensen Huang brought personal phone to China",
+          "url": "https://www.foxnews.com/politics/nvidia-top-lawyer-surprised-ceo-jensen-huang-brought-personal-phone-china"
+        }
+      ],
+      "has_article": true
+    },
+    {
+      "id": "2026-12-09T12-c17",
+      "drop": "2026-12-09T12",
+      "headline": "Bank CEOs to join White House AI security roundtable",
+      "summary": "CEOs of JPMorgan Chase, Goldman Sachs and IBM are set to join Vice President Vance and Jay Clayton at a White House roundtable on AI security.",
+      "why_it_matters": "Banks are prime targets, and the meeting shows how Washington is responding to AI-linked hacking fears.",
+      "region": "US",
+      "topics": [
+        "cybersecurity",
+        "ai",
+        "policy-regulation"
+      ],
+      "entities": [
+        "JPMorgan Chase",
+        "Goldman Sachs",
+        "JD Vance"
+      ],
+      "importance": 3,
+      "follows": null,
+      "storyline_id": "sl-anthropic-pacing",
+      "published_at": "2026-12-09T08:47:35.000Z",
+      "sources": [
+        {
+          "outlet": "CNBC",
+          "title": "Jamie Dimon, David Solomon to attend White House AI security meeting",
+          "url": "https://www.cnbc.com/2026/12/09/white-house-ai-security-meeting.html"
+        }
+      ],
+      "has_article": true
+    },
+    {
+      "id": "2026-12-09T12-c18",
+      "drop": "2026-12-09T12",
+      "headline": "FBI warns AI lets hackers strike in under three hours",
+      "summary": "An FBI cyber official told CNBC defenders must act at machine speed as AI shortens the time hackers need to breach systems to under three hours.",
+      "why_it_matters": "Faster attacks leave less time for businesses and agencies to patch, raising risks to data Americans entrust to them.",
+      "region": "US",
+      "topics": [
+        "cybersecurity",
+        "ai"
+      ],
+      "entities": [
+        "FBI"
+      ],
+      "importance": 3,
+      "follows": null,
+      "storyline_id": null,
+      "published_at": "2026-12-09T08:47:51.000Z",
+      "sources": [
+        {
+          "outlet": "CNBC",
+          "title": "Hackers can now strike in under three hours as AI speeds up attacks, FBI warns",
+          "url": "https://www.cnbc.com/2026/12/09/fbi-ai-cyberattacks-machine-speed.html"
+        }
+      ],
+      "has_article": true
+    },
+    {
+      "id": "2026-12-09T12-c19",
+      "drop": "2026-12-09T12",
+      "headline": "New York governor says AI helped make over 500 regulatory reforms",
+      "summary": "Gov. Kathy Hochul announced hundreds of changes across state agencies to cut red tape using AI. Wired reports the effort took under six months and might have taken seven years by hand.",
+      "why_it_matters": "It is an early large-scale test of AI in government rulemaking that other states may copy.",
+      "region": "US",
+      "topics": [
+        "ai",
+        "policy-regulation"
+      ],
+      "entities": [
+        "Kathy Hochul",
+        "New York"
+      ],
+      "importance": 2,
+      "follows": null,
+      "storyline_id": null,
+      "published_at": "2026-12-09T12:00:00.000Z",
+      "sources": [
+        {
+          "outlet": "The Verge",
+          "title": "New York governor says she made ‘over 500’ reforms with the help of AI",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1052708/new-york-governor-kathy-hochul-ai-reforms"
+        },
+        {
+          "outlet": "Wired",
+          "title": "New York Is Using AI to Clean Up ‘Policy Sludge’",
+          "url": "https://www.wired.com/story/new-york-is-using-ai-to-clean-up-policy-sludge/"
+        }
+      ],
+      "has_article": true
+    },
+    {
+      "id": "2026-12-09T12-c20",
+      "drop": "2026-12-09T12",
+      "headline": "Tech got more expensive in 2026 as memory prices bite",
+      "summary": "The Verge says price hikes hit gadgets this year; the base Mac Mini that sold for $599 early in 2026 is no longer such a deal, a shift it attributes to a memory shortage.",
+      "why_it_matters": "Higher prices affect what Americans pay for computers and phones this holiday season.",
+      "region": "Global",
+      "topics": [
+        "chips",
+        "big-tech",
+        "economy"
+      ],
+      "entities": [
+        "Apple"
+      ],
+      "importance": 2,
+      "follows": null,
+      "storyline_id": null,
+      "published_at": "2026-12-09T12:00:00.000Z",
+      "sources": [
+        {
+          "outlet": "The Verge",
+          "title": "Oof, tech really got expensive this year",
+          "url": "https://www.theverge.com/tech/1049200/tech-expensive-price-hikes"
+        }
+      ],
+      "has_article": true
+    },
+    {
+      "id": "2026-12-09T12-c21",
+      "drop": "2026-12-09T12",
+      "headline": "Spotify to cut about 400 jobs, 5% of workforce",
+      "summary": "Spotify is laying off roughly 400 employees and says up to 250 more roles could go next year, subject to works council consultation, as part of a broader restructuring.",
+      "why_it_matters": "It adds to a run of tech layoffs as companies reshape spending around AI.",
+      "region": "Europe",
+      "topics": [
+        "jobs-labor",
+        "big-tech"
+      ],
+      "entities": [
+        "Spotify"
+      ],
+      "importance": 2,
+      "follows": null,
+      "storyline_id": null,
+      "published_at": "2026-12-09T09:03:19.000Z",
+      "sources": [
+        {
+          "outlet": "CNBC",
+          "title": "Spotify to cut 5% of its workforce, sees more reductions in 2027",
+          "url": "https://www.cnbc.com/2026/12/09/spotify-layoff-workforce-job-cuts.html"
+        },
+        {
+          "outlet": "The Verge",
+          "title": "Spotify is cutting 5 percent of its global workforce",
+          "url": "https://www.theverge.com/entertainment/1052696/spotify-layoffs-5-percent-global-workforce"
+        }
+      ],
+      "has_article": true
+    },
+    {
+      "id": "2026-12-09T12-c22",
+      "drop": "2026-12-09T12",
+      "headline": "TikTok is first company fined under Australia's youth social media ban",
+      "summary": "Australia fined TikTok about 184,000 pounds after the government accused it of breaching restrictions on under-16s.",
+      "why_it_matters": "The first penalty shows how enforceable age bans may be, a model US lawmakers are watching.",
+      "region": "Asia",
+      "topics": [
+        "policy-regulation",
+        "big-tech"
+      ],
+      "entities": [
+        "TikTok",
+        "Australia"
+      ],
+      "importance": 3,
+      "follows": null,
+      "storyline_id": null,
+      "published_at": "2026-12-09T11:01:36.000Z",
+      "sources": [
+        {
+          "outlet": "BBC",
+          "title": "TikTok first company to be fined under Australia's social media ban",
+          "url": "https://www.bbc.co.uk/news/articles/c64gn0jqnp09o?at_medium=RSS&at_campaign=rss"
+        }
+      ],
+      "has_article": true
+    },
+    {
+      "id": "2026-12-09T12-c23",
+      "drop": "2026-12-09T12",
+      "headline": "Outage at Amadeus cancels flights across Japan",
+      "summary": "About 14,000 travellers at Japanese airports were affected by an outage linked to aviation software provider Amadeus.",
+      "why_it_matters": "Shared travel software means one vendor failure can ground flights for travellers worldwide.",
+      "region": "Asia",
+      "topics": [
+        "autos-transport",
+        "cybersecurity"
+      ],
+      "entities": [
+        "Amadeus",
+        "Japan"
+      ],
+      "importance": 2,
+      "follows": null,
+      "storyline_id": null,
+      "published_at": "2026-12-09T10:23:58.000Z",
+      "sources": [
+        {
+          "outlet": "BBC",
+          "title": "Flights cancelled across Japan after outage hits travel software firm Amadeus",
+          "url": "https://www.bbc.co.uk/news/articles/cqkg5p9w8970o?at_medium=RSS&at_campaign=rss"
+        }
+      ],
+      "has_article": true
+    },
+    {
+      "id": "2026-12-09T12-c24",
+      "drop": "2026-12-09T12",
+      "headline": "Trump Media's $2.5 billion bitcoin bet strained by crypto slide",
+      "summary": "The FT reports a sharp fall in crypto prices is squeezing Trump Media's balance sheet and has triggered multiple margin calls on its bitcoin holdings.",
+      "why_it_matters": "It shows crypto volatility reaching a company tied to the president, and risks for retail shareholders.",
+      "region": "US",
+      "topics": [
+        "markets",
+        "big-tech"
+      ],
+      "entities": [
+        "Trump Media"
+      ],
+      "importance": 2,
+      "follows": null,
+      "storyline_id": null,
+      "published_at": "2026-12-09T05:00:13.000Z",
+      "sources": [
+        {
+          "outlet": "Financial Times",
+          "title": "Trump media group’s $2.5bn bitcoin bet unravels as crypto prices plummet",
+          "url": "https://www.ft.com/content/16d2bb74-57a5-4391-8149-ed98c8385c58?syn-25a6b1a6=1"
+        }
+      ],
+      "has_article": false
+    },
+    {
+      "id": "2026-12-09T12-c25",
+      "drop": "2026-12-09T12",
+      "headline": "Polymarket's $1 billion raise stalls amid political backlash fears",
+      "summary": "The FT reports the prediction market has fallen behind rival Kalshi, and investors worry about backlash as US Democrats have promised to crack down on the sector.",
+      "why_it_matters": "Regulation of prediction markets could change a fast-growing venue Americans use to bet on elections and events.",
+      "region": "US",
+      "topics": [
+        "startups-vc",
+        "policy-regulation"
+      ],
+      "entities": [
+        "Polymarket",
+        "Kalshi"
+      ],
+      "importance": 2,
+      "follows": null,
+      "storyline_id": null,
+      "published_at": "2026-12-09T05:00:06.000Z",
+      "sources": [
+        {
+          "outlet": "Financial Times",
+          "title": "Polymarket’s $1bn fundraising held up as investors fret over political backlash",
+          "url": "https://www.ft.com/content/c3d005d6-d140-4d17-80f8-954af1337234?syn-25a6b1a6=1"
+        }
+      ],
+      "has_article": false
+    },
+    {
+      "id": "2026-12-09T12-c26",
+      "drop": "2026-12-09T12",
+      "headline": "Private credit funds cap withdrawals; Goldman calls it a lesson",
+      "summary": "A wave of private credit firms is limiting fund withdrawals. Goldman Sachs's Kristin Olson called it 'education by fire' for new investors, Bloomberg reports.",
+      "why_it_matters": "Retirement and wealth accounts increasingly hold private credit, so liquidity limits affect ordinary savers.",
+      "region": "Global",
+      "topics": [
+        "markets",
+        "economy"
+      ],
+      "entities": [
+        "Goldman Sachs"
+      ],
+      "importance": 3,
+      "follows": null,
+      "storyline_id": null,
+      "published_at": "2026-12-09T11:47:48.000Z",
+      "sources": [
+        {
+          "outlet": "Bloomberg",
+          "title": "Goldman’s Olson Sees Private Credit Caps as ‘Education by Fire’",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-09/goldman-s-olson-sees-private-credit-caps-as-education-by-fire"
+        }
+      ],
+      "has_article": false
+    },
+    {
+      "id": "2026-12-09T12-c27",
+      "drop": "2026-12-09T12",
+      "headline": "Brazilian hedge funds see worst outflows in over a year",
+      "summary": "Brazilian hedge funds suffered their worst monthly outflows in over a year in November, after a market rout triggered by President Lula's surprise re-election, Bloomberg reports.",
+      "why_it_matters": "Brazil is a major US trading partner and emerging-market bellwether for investors.",
+      "region": "Americas",
+      "topics": [
+        "markets",
+        "latin-america"
+      ],
+      "entities": [
+        "Luiz Inacio Lula da Silva",
+        "Brazil"
+      ],
+      "importance": 2,
+      "follows": null,
+      "storyline_id": null,
+      "published_at": "2026-12-09T12:00:15.000Z",
+      "sources": [
+        {
+          "outlet": "Bloomberg",
+          "title": "Brazil Hedge Funds Hit by Withdrawals as Lula Win Hurt Returns",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-09/brazil-hedge-funds-hit-by-withdrawals-as-lula-win-hurt-returns"
+        }
+      ],
+      "has_article": false
+    },
+    {
+      "id": "2026-12-09T12-c28",
+      "drop": "2026-12-09T12",
+      "headline": "Michael Burry bets against two top cybersecurity stocks",
+      "summary": "MarketWatch reports the investor argues postquantum fears may not be as good for cybersecurity stocks as the market assumes, even as the sector has a banner year.",
+      "why_it_matters": "It tests the market's AI-driven security trade that many retirement funds hold.",
+      "region": "US",
+      "topics": [
+        "markets",
+        "cybersecurity"
+      ],
+      "entities": [
+        "Michael Burry"
+      ],
+      "importance": 2,
+      "follows": null,
+      "storyline_id": null,
+      "published_at": "2026-12-09T11:24:00.000Z",
+      "sources": [
+        {
+          "outlet": "MarketWatch",
+          "title": "Cybersecurity stocks are having a banner year. Here’s why Michael Burry is betting against two of the biggest winners.",
+          "url": "https://www.marketwatch.com/story/cybersecurity-stocks-are-having-a-banner-year-heres-why-michael-burry-is-betting-against-two-of-the-biggest-winners-92d5b7df?mod=mw_rss_topstories"
+        }
+      ],
+      "has_article": false
+    },
+    {
+      "id": "2026-12-09T12-c29",
+      "drop": "2026-12-09T12",
+      "headline": "UBS: record number of billionaires worldwide",
+      "summary": "NPR spoke with Boston College law professor Ray Madoff about what is driving a record number of billionaires, according to bank UBS.",
+      "why_it_matters": "Wealth concentration shapes debates over taxes, including proposals now being pushed in New York and Congress.",
+      "region": "Global",
+      "topics": [
+        "economy"
+      ],
+      "entities": [
+        "UBS"
+      ],
+      "importance": 2,
+      "follows": null,
+      "storyline_id": null,
+      "published_at": "2026-12-09T09:40:52.000Z",
+      "sources": [
+        {
+          "outlet": "NPR",
+          "title": "There are a record number of billionaires in the world. What's behind the boom?",
+          "url": "https://www.npr.org/2026/12/09/nx-s1-6069618/there-are-a-record-number-of-billionaires-in-the-world-whats-behind-the-boom"
+        }
+      ],
+      "has_article": false
+    },
+    {
+      "id": "2026-12-09T12-c30",
+      "drop": "2026-12-09T12",
+      "headline": "Atlantic current weakening already, studies say; Iceland warns of collapse",
+      "summary": "New Scientist reports growing evidence the AMOC is already slowing. Iceland's climate minister called a collapse an existential threat that would hit almost everything society depends on.",
+      "why_it_matters": "A collapse could disrupt weather, fisheries and sea levels, including along the US East Coast.",
+      "region": "Global",
+      "topics": [
+        "climate",
+        "science"
+      ],
+      "entities": [
+        "AMOC",
+        "Iceland"
+      ],
+      "importance": 3,
+      "follows": null,
+      "storyline_id": null,
+      "published_at": "2026-12-09T06:00:02.000Z",
+      "sources": [
+        {
+          "outlet": "New Scientist",
+          "title": "There is growing evidence that the AMOC is already weakening",
+          "url": "https://www.newscientist.com/article/2596817-there-is-growing-evidence-that-the-amoc-is-already-weakening/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS"
+        },
+        {
+          "outlet": "The Guardian",
+          "title": "Collapse of vital Atlantic current is ‘existential threat’, says Iceland’s climate minister",
+          "url": "https://www.theguardian.com/environment/2026/dec/09/collapse-atlantic-current-amoc-existential-threat-iceland-climate"
+        }
+      ],
+      "has_article": true
+    },
+    {
+      "id": "2026-12-09T12-c31",
+      "drop": "2026-12-09T12",
+      "headline": "New Zealand court rules government emissions plan unlawful",
+      "summary": "The High Court said the current emissions reduction plan is insufficient and criticised the government's vague promises on climate action.",
+      "why_it_matters": "Courts forcing stronger climate plans is a template for similar litigation elsewhere, including in the US.",
+      "region": "Asia",
+      "topics": [
+        "climate",
+        "courts"
+      ],
+      "entities": [
+        "New Zealand"
+      ],
+      "importance": 2,
+      "follows": null,
+      "storyline_id": null,
+      "published_at": "2026-12-09T04:31:29.000Z",
+      "sources": [
+        {
+          "outlet": "The Guardian",
+          "title": "New Zealand’s ‘vague’ plan to cut emissions is unlawful, high court rules",
+          "url": "https://www.theguardian.com/world/2026/dec/09/new-zealand-net-zero-emissions-plan-unlawful-high-court-rules-climate-action-nz"
+        }
+      ],
+      "has_article": true
+    },
+    {
+      "id": "2026-12-09T12-c32",
+      "drop": "2026-12-09T12",
+      "headline": "Fusion startup Realta clears key heat threshold",
+      "summary": "Realta Fusion hit a milestone that will make hotter plasma temperatures easier to reach on the road to a power plant, TechCrunch reports.",
+      "why_it_matters": "Fusion advances matter for long-term clean power supply, though commercial plants remain years away.",
+      "region": "US",
+      "topics": [
+        "energy",
+        "startups-vc"
+      ],
+      "entities": [
+        "Realta Fusion"
+      ],
+      "importance": 2,
+      "follows": null,
+      "storyline_id": null,
+      "published_at": "2026-12-09T10:00:00.000Z",
+      "sources": [
+        {
+          "outlet": "TechCrunch",
+          "title": "Fusion startup Realta clears a key heat threshold on the road to a power plant",
+          "url": "https://techcrunch.com/2026/12/09/fusion-startup-realta-clears-a-key-heat-threshold-on-the-road-to-a-power-plant/"
+        }
+      ],
+      "has_article": true
+    },
+    {
+      "id": "2026-12-09T12-c33",
+      "drop": "2026-12-09T12",
+      "headline": "SpudCell brings scientists closer to building synthetic life",
+      "summary": "New Scientist describes SpudCell, a not-quite-living cell assembled from the ground up, as a step toward synthetic life that could one day make useful products.",
+      "why_it_matters": "Synthetic biology could change medicine and manufacturing, and raises oversight questions.",
+      "region": "Global",
+      "topics": [
+        "science"
+      ],
+      "entities": [
+        "SpudCell"
+      ],
+      "importance": 2,
+      "follows": null,
+      "storyline_id": null,
+      "published_at": "2026-12-09T10:00:00.000Z",
+      "sources": [
+        {
+          "outlet": "New Scientist",
+          "title": "We are closer than ever to building synthetic life",
+          "url": "https://www.newscientist.com/article/2596077-we-are-closer-than-ever-to-building-synthetic-life/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS"
+        }
+      ],
+      "has_article": true
+    },
+    {
+      "id": "2026-12-09T12-c34",
+      "drop": "2026-12-09T12",
+      "headline": "Nipah outbreak in southern India: four dead, 400 quarantined",
+      "summary": "Health officials in southern India stepped up testing and sanitation after the virus killed four people and more than 400 were quarantined, Al Jazeera reports.",
+      "why_it_matters": "Nipah has a high fatality rate and no approved vaccine, so outbreaks draw global health attention.",
+      "region": "Asia",
+      "topics": [
+        "health"
+      ],
+      "entities": [
+        "India",
+        "Nipah virus"
+      ],
+      "importance": 3,
+      "follows": "2026-12-07T09-c19",
+      "storyline_id": null,
+      "published_at": "2026-12-09T08:35:14.000Z",
+      "sources": [
+        {
+          "outlet": "Al Jazeera",
+          "title": "India quarantines over 400 people after Nipah outbreak deaths",
+          "url": "https://www.aljazeera.com/news/2026/12/9/india-quarantines-over-400-people-after-nipah-outbreak-deaths?traffic_source=rss"
+        }
+      ],
+      "has_article": true
+    },
+    {
+      "id": "2026-12-09T12-c35",
+      "drop": "2026-12-09T12",
+      "headline": "Study: retraining the brain may help chronic back pain",
+      "summary": "A Science Advances study suggests people with chronic back pain may favor a 'punishment-learning' brain state, and that treatments encouraging more flexible brain activity may help.",
+      "why_it_matters": "Chronic back pain affects millions of Americans, and the work points toward non-drug options.",
+      "region": "Global",
+      "topics": [
+        "health",
+        "science"
+      ],
+      "entities": [],
+      "importance": 2,
+      "follows": null,
+      "storyline_id": null,
+      "published_at": "2026-12-09T09:43:01.000Z",
+      "sources": [
+        {
+          "outlet": "NPR",
+          "title": "Study finds retraining the brain could help those with chronic pain",
+          "url": "https://www.npr.org/2026/12/09/nx-s1-6065245/study-finds-retraining-the-brain-could-help-those-with-chronic-pain"
+        }
+      ],
+      "has_article": false
+    },
+    {
+      "id": "2026-12-09T12-c36",
+      "drop": "2026-12-09T12",
+      "headline": "NIH director wants preprints mandated for funded research",
+      "summary": "NIH Director Jay Bhattacharya wants agency-funded researchers to post work on preprint servers. STAT reports some experts worry the change could erode trust in federally funded science.",
+      "why_it_matters": "The policy would change how taxpayer-funded research reaches doctors and the public.",
+      "region": "US",
+      "topics": [
+        "science",
+        "health",
+        "policy-regulation"
+      ],
+      "entities": [
+        "NIH",
+        "Jay Bhattacharya"
+      ],
+      "importance": 2,
+      "follows": null,
+      "storyline_id": null,
+      "published_at": "2026-12-09T09:30:00.000Z",
+      "sources": [
+        {
+          "outlet": "STAT",
+          "title": "The NIH wants to mandate preprints. Will the policy erode trust in federally funded research?",
+          "url": "https://www.statnews.com/2026/12/09/nih-preprint-policy-change-experts-see-proposed-mandate-as-speed-vs-trust/?utm_campaign=rss"
+        }
+      ],
+      "has_article": true
+    },
+    {
+      "id": "2026-12-09T12-c37",
+      "drop": "2026-12-09T12",
+      "headline": "New drug prices soar, forcing hard choices for patients",
+      "summary": "A pancreatic cancer pill that extends lives costs nearly half a million dollars a year, NPR reports, one example of eye-popping launch prices.",
+      "why_it_matters": "High drug prices drive out-of-pocket costs and insurance premiums for American patients.",
+      "region": "US",
+      "topics": [
+        "health",
+        "economy"
+      ],
+      "entities": [],
+      "importance": 3,
+      "follows": null,
+      "storyline_id": null,
+      "published_at": "2026-12-09T10:00:00.000Z",
+      "sources": [
+        {
+          "outlet": "NPR",
+          "title": "As prices for new drugs soar, patients face tough choices",
+          "url": "https://www.npr.org/2026/12/09/nx-s1-6068292/high-drug-prices"
+        }
+      ],
+      "has_article": true
+    },
+    {
+      "id": "2026-12-09T12-c38",
+      "drop": "2026-12-09T12",
+      "headline": "Romania to buy Airbus air-defense systems, joining Germany",
+      "summary": "Romania plans to buy two Surface-to-Air Missile Operations Center systems from Airbus Defence and Space, setting up joint procurement with Germany for Black Sea operations.",
+      "why_it_matters": "European allies are building their own air defenses near the Ukraine war on NATO's eastern flank.",
+      "region": "Europe",
+      "topics": [
+        "defense",
+        "europe"
+      ],
+      "entities": [
+        "Romania",
+        "Germany",
+        "Airbus"
+      ],
+      "importance": 2,
+      "follows": null,
+      "storyline_id": null,
+      "published_at": "2026-12-09T12:17:16.000Z",
+      "sources": [
+        {
+          "outlet": "Defense News",
+          "title": "Romania joins Germany in buying air-defense tech for Black Sea operations",
+          "url": "https://www.defensenews.com/global/europe/2026/12/09/romania-joins-germany-in-buying-air-defense-tech-for-black-sea-operations/"
+        }
+      ],
+      "has_article": true
+    },
+    {
+      "id": "2026-12-09T12-c39",
+      "drop": "2026-12-09T12",
+      "headline": "Denmark shifts defense spending toward drones, away from tanks",
+      "summary": "Denmark's defense minister said lessons from Ukraine, which he visited last week, are driving fewer tanks and more drones for the army and a hybrid naval fleet.",
+      "why_it_matters": "A NATO ally reshaping its forces around drones signals how modern war is changing.",
+      "region": "Europe",
+      "topics": [
+        "defense",
+        "europe"
+      ],
+      "entities": [
+        "Denmark",
+        "NATO"
+      ],
+      "importance": 2,
+      "follows": null,
+      "storyline_id": null,
+      "published_at": "2026-12-09T11:00:00.000Z",
+      "sources": [
+        {
+          "outlet": "Breaking Defense",
+          "title": "Denmark adjusts defense investments: Fewer tanks, more drones for army and hybrid naval fleet",
+          "url": "https://breakingdefense.com/2026/12/denmark-adjusts-defense-investments-fewer-tanks-more-drones-for-army-and-hybrid-naval-fleet/"
+        }
+      ],
+      "has_article": true
+    },
+    {
+      "id": "2026-12-09T12-c40",
+      "drop": "2026-12-09T12",
+      "headline": "Man City found guilty on all but one of 115 financial charges",
+      "summary": "Al Jazeera lists the findings after Manchester City were found guilty on all but one of 115 charges of breaching Premier League financial rules.",
+      "why_it_matters": "The verdict could set precedent for financial rules across top-flight soccer, a sport with a large US audience.",
+      "region": "Europe",
+      "topics": [
+        "culture-sports"
+      ],
+      "entities": [
+        "Manchester City",
+        "Premier League"
+      ],
+      "importance": 3,
+      "follows": null,
+      "storyline_id": null,
+      "published_at": "2026-12-09T09:31:37.000Z",
+      "sources": [
+        {
+          "outlet": "Al Jazeera",
+          "title": "Manchester City financial rule breaches: The 10 most interesting findings",
+          "url": "https://www.aljazeera.com/sports/2026/12/9/manchester-city-financial-breaches-scandal-top-10-interesting-findings?traffic_source=rss"
+        }
+      ],
+      "has_article": true
+    },
+    {
+      "id": "2026-12-09T12-c41",
+      "drop": "2026-12-09T12",
+      "headline": "Nigerian journalists face prison over corruption reporting",
+      "summary": "Two journalists initially faced 12 charges, including criminal defamation and conspiracy, but prosecutors dropped seven after the defence challenged them, BBC reports.",
+      "why_it_matters": "Prosecutions of reporters show pressure on press freedom in Africa's most populous country.",
+      "region": "Africa",
+      "topics": [
+        "africa",
+        "crime-justice"
+      ],
+      "entities": [
+        "Nigeria"
+      ],
+      "importance": 2,
+      "follows": null,
+      "storyline_id": null,
+      "published_at": "2026-12-09T12:16:54.000Z",
+      "sources": [
+        {
+          "outlet": "BBC",
+          "title": "They exposed alleged corruption, now two Nigerian journalists face prison",
+          "url": "https://www.bbc.co.uk/news/articles/c6grepy1xyxxo?at_medium=RSS&at_campaign=rss"
+        }
+      ],
+      "has_article": true
+    },
+    {
+      "id": "2026-12-09T12-c42",
+      "drop": "2026-12-09T12",
+      "headline": "Sudan's former premier warns of state collapse 'worse than Somalia'",
+      "summary": "Abdalla Hamdok, ousted in 2021, urged world leaders to prioritize ending the war and warned of terrorism and refugee flows if Sudan becomes a failed state.",
+      "why_it_matters": "A collapsed Sudan could destabilize the Red Sea region and drive migration and extremism.",
+      "region": "Africa",
+      "topics": [
+        "africa",
+        "war-conflict"
+      ],
+      "entities": [
+        "Abdalla Hamdok",
+        "Sudan"
+      ],
+      "importance": 2,
+      "follows": null,
+      "storyline_id": null,
+      "published_at": "2026-12-09T11:00:37.000Z",
+      "sources": [
+        {
+          "outlet": "The Guardian",
+          "title": "Former premier calls on world to prevent Sudan becoming failed state ‘worse than Somalia’",
+          "url": "https://www.theguardian.com/global-development/2026/dec/09/abdalla-hamdok-sudan-war-failed-state-worse-than-somalia-terrorism-refugees"
+        }
+      ],
+      "has_article": true
+    },
+    {
+      "id": "2026-12-09T12-c43",
+      "drop": "2026-12-09T12",
+      "headline": "Fury and Joshua fight in Cardiff after near-decade of stalled talks",
+      "summary": "Cardiff's Principality Stadium hosts the WBA super-heavyweight title fight between Tyson Fury and Anthony Joshua.",
+      "why_it_matters": "One of boxing's most anticipated fights draws a global audience, including US pay-per-view fans.",
+      "region": "Europe",
+      "topics": [
+        "culture-sports"
+      ],
+      "entities": [
+        "Tyson Fury",
+        "Anthony Joshua"
+      ],
+      "importance": 2,
+      "follows": null,
+      "storyline_id": null,
+      "published_at": "2026-12-09T12:00:38.000Z",
+      "sources": [
+        {
+          "outlet": "The Guardian",
+          "title": "Excitement across Cardiff as city braces for long-awaited Fury v Joshua title fight",
+          "url": "https://www.theguardian.com/uk-news/2026/dec/09/cardiff-anthony-joshua-tyson-fury-fight-boxing"
+        }
+      ],
+      "has_article": true
+    }
+  ]
+}

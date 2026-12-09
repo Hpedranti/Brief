@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-09T04:01:28Z",
+  "updated_at": "2026-12-09T12:23:45Z",
   "storylines": [
     {
       "id": "sl-france-unrest",
@@ -50,11 +50,21 @@
     {
       "id": "sl-ukraine-us-rift",
       "title": "US-Ukraine rift over Starlink and strikes",
-      "summary": "A Hegseth memo would suspend Pentagon Ukraine support if the government shuts down Friday; senators of both parties criticized it. Zelenskyy urges the US to keep troops in Europe. Russia uses faster drones and missiles on Kyiv.",
+      "summary": "Putin says Russia will take all of Zaporizhzhia and Donetsk. Zelenskyy suggests the White House does not want Ukraine to win and urges US troops stay in Europe. A Hegseth memo would suspend Ukraine support in a shutdown.",
       "status": "active",
       "first_seen": "2026-10-16",
-      "last_updated": "2026-12-08",
+      "last_updated": "2026-12-09",
       "events": [
+        {
+          "date": "2026-12-09",
+          "text": "Putin says Russia will take all of Zaporizhzhia and Donetsk regions; a commander says troops are near Zaporizhzhia city, Al Jazeera reports.",
+          "url": "https://www.aljazeera.com/news/2026/12/9/putin-says-russia-will-take-all-of-zaporizhzhia-donetsk-regions?traffic_source=rss"
+        },
+        {
+          "date": "2026-12-09",
+          "text": "Politico reports Zelenskyy does not think Trump wants Ukraine to win; Republican defense hawks rebuke Trump's aid-cut threat, Washington Examiner reports.",
+          "url": "https://www.politico.com/video/2026/12/09/why-zelenskyy-doesnt-think-trump-wants-ukraine-to-win-2251490"
+        },
         {
           "date": "2026-12-08",
           "text": "Senators in both parties criticize Hegseth's memo suspending Ukraine aid in a shutdown; Zelenskyy urges the US not to withdraw troops from Europe.",
@@ -110,11 +120,16 @@
     {
       "id": "sl-ai-debt-selloff",
       "title": "AI debt worries and market selloff",
-      "summary": "AI stocks fell on reports OpenAI is behind Q4 revenue targets and on Nvidia's scandal. Stocks rose Dec. 8 but look tentative; Nasdaq futures and Treasuries pointed to renewed AI worries ahead of Nvidia's filing deadline.",
+      "summary": "AI stocks fell on reports OpenAI is behind Q4 revenue targets and on Nvidia's scandal. Stocks rose Dec. 8 but look tentative; on Dec. 9 Nasdaq futures fell ahead of Nvidia's filing deadline and the Fed.",
       "status": "active",
       "first_seen": "2026-10-16",
-      "last_updated": "2026-12-08",
+      "last_updated": "2026-12-09",
       "events": [
+        {
+          "date": "2026-12-09",
+          "text": "FT reports Nasdaq futures fall as investors await Nvidia's delayed quarterly report and the Fed decision.",
+          "url": "https://www.ft.com/content/24157239-3d14-41c1-920e-e845786f4f5c?syn-25a6b1a6=1"
+        },
         {
           "date": "2026-12-08",
           "text": "Bloomberg reports Nasdaq futures fell and Treasuries gained on AI worries ahead of Nvidia's delayed filing deadline and the Fed decision.",
@@ -165,11 +180,16 @@
     {
       "id": "sl-fed-warsh",
       "title": "Fed under Warsh weighs further hikes",
-      "summary": "November payrolls fell 6,000 though unemployment slipped to 4.0%. Markets price a 25bp hike at the Dec. 9 meeting at about 99%. Trump demands the lowest rates of any country; a survey points to another hike by spring.",
+      "summary": "November payrolls fell 6,000 though unemployment slipped to 4.0%. Markets price a 25bp hike at the Dec. 9 meeting at about 99%. Trump demands the lowest rates; reports say aide Natalie Harp emailed Fed officials urging a cut.",
       "status": "active",
       "first_seen": "2026-10-16",
-      "last_updated": "2026-12-08",
+      "last_updated": "2026-12-09",
       "events": [
+        {
+          "date": "2026-12-09",
+          "text": "FT and the Guardian report Trump aide Natalie Harp emailed Fed officials urging a rate cut days before the expected hike.",
+          "url": "https://www.ft.com/content/b7038898-3d17-49fd-a619-8093cab65a36?syn-25a6b1a6=1"
+        },
         {
           "date": "2026-12-08",
           "text": "CNBC reports Trump demands the lowest rates of any country as the Fed is expected to raise rates 25 basis points Wednesday.",
@@ -270,11 +290,21 @@
     {
       "id": "sl-us-iran-war",
       "title": "US-Iran war and oil prices",
-      "summary": "Houthis hit Riyadh's Kingdom Tower, injuring 13, and Treasury announced new Iran sanctions. Oil steadied Dec. 8 after a three-day fall; the US invited oil traders to London. The Pentagon confirmed 14 sailor suicides.",
+      "summary": "Houthis hit Riyadh's Kingdom Tower, injuring 13, and Treasury announced new Iran sanctions. Iran closed offices to save fuel. Oil steadied Dec. 8 after a three-day fall; the US invited oil traders to London.",
       "status": "active",
       "first_seen": "2026-10-16",
-      "last_updated": "2026-12-08",
+      "last_updated": "2026-12-09",
       "events": [
+        {
+          "date": "2026-12-09",
+          "text": "Iran orders temporary closure of government offices and businesses to conserve fuel, in what the Guardian calls an admission of energy shortages.",
+          "url": "https://www.theguardian.com/world/2026/dec/09/iran-shuts-government-offices-businesses-to-conserve-fuel-as-us-israel-war-strains-energy-supplies"
+        },
+        {
+          "date": "2026-12-09",
+          "text": "Iran's foreign minister Araghchi visits Iraq to push back against US pressure over border trade and armed groups, Al Jazeera reports.",
+          "url": "https://www.aljazeera.com/news/2026/12/9/irans-araghchi-visits-iraq-amid-us-war-why-it-matters?traffic_source=rss"
+        },
         {
           "date": "2026-12-08",
           "text": "Treasury's Bessent announces new Iran sanctions on shipping firms and two tankers, saying Iran's economic collapse is accelerating, Al Jazeera reports.",
@@ -355,11 +385,21 @@
     {
       "id": "sl-israel-election",
       "title": "Israel election deadlock",
-      "summary": "Gadi Eisenkot says he has formed a government to replace Netanyahu and will seek a Knesset confidence vote. United Torah Judaism is expected to back him; Netanyahu vows protests and his defense minister accused Eisenkot of sabotaging an Iran strike, which US officials deny.",
+      "summary": "Gadi Eisenkot's new government faces a Knesset confidence vote Thursday that could hinge on one member. The Knesset repealed Netanyahu's 2025 judicial law, and Netanyahu is turning to street protest.",
       "status": "active",
       "first_seen": "2026-11-01",
-      "last_updated": "2026-12-08",
+      "last_updated": "2026-12-09",
       "events": [
+        {
+          "date": "2026-12-09",
+          "text": "Knesset overturns Netanyahu's 2025 judicial reform law, Eisenkot's first major legislative win, Al Jazeera reports.",
+          "url": "https://www.aljazeera.com/news/2026/12/9/israels-knesset-overturns-netanyahus-judicial-reforms?traffic_source=rss"
+        },
+        {
+          "date": "2026-12-09",
+          "text": "FT says Eisenkot is in last-ditch talks with an ultra-Orthodox party before Thursday's vote to form a government.",
+          "url": "https://www.ft.com/content/1e21f9cc-ee22-461b-af53-af242f44c3f6?syn-25a6b1a6=1"
+        },
         {
           "date": "2026-12-08",
           "text": "Netanyahu vows to lead a protest outside the Knesset against Eisenkot's government, Al Jazeera reports.",
@@ -395,11 +435,16 @@
     {
       "id": "sl-nvidia-huang",
       "title": "Nvidia CEO Huang spy scandal",
-      "summary": "DOJ indicted three people tied to Megaspeed, including executive Shuwei Shao, for diverting Nvidia servers to China. Megaspeed executives were reportedly in touch with China's spy agency. Nvidia races to file its delayed 10-Q; Lutnick testifies Dec. 17.",
+      "summary": "DOJ indicted three people tied to Megaspeed for diverting Nvidia servers to China. Megaspeed executives were reportedly in touch with China's spy agency. Nvidia's delayed 10-Q is due today; Lutnick testifies Dec. 17.",
       "status": "active",
       "first_seen": "2026-11-08",
-      "last_updated": "2026-12-08",
+      "last_updated": "2026-12-09",
       "events": [
+        {
+          "date": "2026-12-09",
+          "text": "Axios lists five revelations since Huang's Nov. 23 reinstatement; The Hill says Vance is balancing tech allies and China hawks.",
+          "url": "https://www.axios.com/2026/12/09/nvidia-huang-crisis-stock"
+        },
         {
           "date": "2026-12-08",
           "text": "CNBC reports Megaspeed executives were reportedly in contact with China's top spy agency as charges were brought.",
@@ -450,11 +495,16 @@
     {
       "id": "sl-anthropic-pacing",
       "title": "Anthropic delays model, urges AI limits",
-      "summary": "After AI labs found encryption weaknesses, Anthropic banned using Claude to research breaking cryptography and restricted new models over hacking fears. Microsoft's Brad Smith said AI is slipping beyond control and urged federal legislation.",
+      "summary": "After AI labs found encryption weaknesses, Anthropic banned using Claude to research breaking cryptography and restricted new models. Microsoft urged federal legislation. Bank CEOs join a White House AI security roundtable.",
       "status": "active",
       "first_seen": "2026-11-30",
-      "last_updated": "2026-12-08",
+      "last_updated": "2026-12-09",
       "events": [
+        {
+          "date": "2026-12-09",
+          "text": "CNBC reports JPMorgan, Goldman Sachs and IBM CEOs will join Vance and Jay Clayton at a White House AI security roundtable.",
+          "url": "https://www.cnbc.com/2026/12/09/white-house-ai-security-meeting.html"
+        },
         {
           "date": "2026-12-08",
           "text": "BBC reports Anthropic is restricting new AI models over hacking fears as tech giants urge stronger cyber-security.",
@@ -505,11 +555,16 @@
     {
       "id": "sl-shutdown-dec11",
       "title": "Dec. 11 government funding deadline",
-      "summary": "Congress faces a Friday deadline. House Republicans unveiled a slim stopgap to March 19 and urge the Senate to take it up; Thune is assembling a broader package with a two-year SNAP cut delay. FISA 702 and a hemp ban complicate talks.",
+      "summary": "Congress faces a Friday deadline. The Senate released stopgap text and is resisting the House's slimmer bill to March 19; negotiators still need Iran-war limits language. FISA 702 and a hemp ban complicate talks.",
       "status": "active",
       "first_seen": "2026-12-07",
-      "last_updated": "2026-12-08",
+      "last_updated": "2026-12-09",
       "events": [
+        {
+          "date": "2026-12-09",
+          "text": "Senate leaders release text of a stopgap with health provisions; The Hill says senators are resisting the House's narrower plan.",
+          "url": "https://thehill.com/homenews/senate/6267781-senate-releases-funding-cr/"
+        },
         {
           "date": "2026-12-08",
           "text": "The Hill reports House Republicans press Senate GOP leaders to take up a skinny stopgap before the Dec. 11 deadline as shutdown odds rise.",

@@ -1,7 +1,7 @@
 {
   "version": 2,
-  "updated_at": "2026-12-09T04:01:28Z",
-  "read": "The Fed is widely expected to raise its target range by 25 basis points Wednesday amid above-target inflation. Unemployment is 4.0%, but November payrolls fell 6,000. The 10-year yield sits near 5% and mortgage rates are above 7%, while AI-linked stocks are volatile.",
+  "updated_at": "2026-12-09T12:23:45Z",
+  "read": "The labor market is soft but not collapsing: November payrolls fell 6,000 while unemployment eased to 4.00%. Inflation concerns keep the Fed leaning toward hikes, with a decision due today. Long Treasury yields near 5% and 7.21% mortgage rates keep borrowing costly, and AI-linked stock volatility adds risk.",
   "indicators": [
     {
       "key": "fedfunds",
@@ -9,8 +9,8 @@
       "value": "3.75–4.00",
       "unit": "%",
       "as_of": "2026-12-08",
-      "change": "",
-      "note": "Previous range was 3.50–3.75"
+      "change": "up 0.25",
+      "note": "Decision due Dec. 9"
     },
     {
       "key": "fedfunds_effective",
@@ -19,7 +19,7 @@
       "unit": "%",
       "as_of": "2026-11-01",
       "change": "unch",
-      "note": "Unchanged from October"
+      "note": "Monthly average, unchanged"
     },
     {
       "key": "unrate",
@@ -28,7 +28,7 @@
       "unit": "%",
       "as_of": "2026-11-01",
       "change": "down 0.10",
-      "note": "Fell despite payroll decline"
+      "note": "Payrolls fell 6,000 in November"
     },
     {
       "key": "dgs10",
@@ -37,7 +37,7 @@
       "unit": "%",
       "as_of": "2026-12-07",
       "change": "unch",
-      "note": "Holding near 5%"
+      "note": "Yield holding near 5%"
     },
     {
       "key": "dgs2",
@@ -46,7 +46,7 @@
       "unit": "%",
       "as_of": "2026-12-07",
       "change": "unch",
-      "note": "Unchanged from prior reading"
+      "note": "Short yields steady before Fed"
     },
     {
       "key": "mortgage30",
@@ -55,7 +55,7 @@
       "unit": "%",
       "as_of": "2026-12-03",
       "change": "unch",
-      "note": "Little changed week to week"
+      "note": "Home borrowing costs still high"
     }
   ],
   "fed": {
@@ -82,23 +82,18 @@
         "prob": 0.01
       }
     ],
-    "note": "Markets see a quarter-point hike as near certain; 2027 projections are the focus."
+    "note": "Markets expect a quarter-point hike despite Trump's public and reported private pressure for cuts."
   },
   "week_ahead": [
     {
       "date": "2026-12-09",
-      "event": "FOMC rate decision",
-      "why_it_matters": "Sets borrowing costs and signals the 2027 path."
-    },
-    {
-      "date": "2026-12-09",
-      "event": "Nvidia 10-Q filing deadline",
-      "why_it_matters": "Missing it could hurt Nvidia's fundraising and AI stocks."
+      "event": "Federal Reserve rate decision",
+      "why_it_matters": "Sets borrowing costs; markets expect a 25bp hike."
     },
     {
       "date": "2026-12-11",
       "event": "Government funding deadline",
-      "why_it_matters": "A lapse would trigger a shutdown."
+      "why_it_matters": "A lapse could disrupt federal operations and data releases."
     }
   ]
 }
