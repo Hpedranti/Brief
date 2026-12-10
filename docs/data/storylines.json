@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-10T03:57:57Z",
+  "updated_at": "2026-12-10T08:06:07Z",
   "storylines": [
     {
       "id": "sl-france-unrest",
@@ -50,11 +50,16 @@
     {
       "id": "sl-ukraine-us-rift",
       "title": "US-Ukraine rift over Starlink and strikes",
-      "summary": "Rubio called Zelenskyy ungrateful and downplayed a quick peace deal; Kushner says talks face significant challenges. Putin vows to take all of Zaporizhzhia and Donetsk. A Hegseth memo would suspend Ukraine support in a shutdown.",
+      "summary": "Rubio called Zelenskyy ungrateful; Kushner says talks face significant challenges. Putin vows to take all of Zaporizhzhia and Donetsk. A Hegseth memo would suspend Ukraine support in a shutdown. FT estimates postwar defense at up to $900 billion.",
       "status": "active",
       "first_seen": "2026-10-16",
-      "last_updated": "2026-12-09",
+      "last_updated": "2026-12-10",
       "events": [
+        {
+          "date": "2026-12-10",
+          "text": "FT reports Ukraine's postwar defense over 10 years could cost up to $900 billion, halving if Kyiv joined NATO.",
+          "url": "https://www.ft.com/content/f353300e-8a62-40d6-9402-aefcf9201a55?syn-25a6b1a6=1"
+        },
         {
           "date": "2026-12-09",
           "text": "FT reports Rubio called Zelenskyy 'ungrateful' and downplayed a quick peace deal, days after FBI Director Patel visited Moscow.",
@@ -125,11 +130,16 @@
     {
       "id": "sl-ai-debt-selloff",
       "title": "AI debt worries and market selloff",
-      "summary": "AI stocks fell on OpenAI revenue worries and Nvidia's scandal. Broadcom's strong AI results offered a counterpoint, but futures fell Dec. 9 after the Fed signaled more hikes, and Nscale paused a $45 billion Anthropic data center.",
+      "summary": "AI stocks fell on OpenAI revenue worries and Nvidia's scandal. Broadcom's strong AI results and TSMC's strong November sales offered counterpoints, but futures fell after the Fed signaled more hikes, and Nscale paused a $45 billion Anthropic data center.",
       "status": "active",
       "first_seen": "2026-10-16",
-      "last_updated": "2026-12-09",
+      "last_updated": "2026-12-10",
       "events": [
+        {
+          "date": "2026-12-10",
+          "text": "CNBC reports TSMC's November sales jumped as global demand for AI chips stays strong.",
+          "url": "https://www.cnbc.com/2026/12/10/tsmcs-trade-surge-november.html"
+        },
         {
           "date": "2026-12-09",
           "text": "FT reports Nscale halted construction of a $45 billion Anthropic data center as it races to secure financing.",
@@ -315,11 +325,21 @@
     {
       "id": "sl-us-iran-war",
       "title": "US-Iran war and oil prices",
-      "summary": "Trump says the US is winning and cannot quit; Democrats seek war-funding limits in the funding deal. Saudi-led strikes on Sanaa intensified as Houthis hit Riyadh. Oil held a decline as the US urged shippers to run Hormuz.",
+      "summary": "Trump says the US is winning and cannot quit; Democrats seek war-funding limits in the funding deal. Saudi-led strikes on Sanaa intensified as Houthis hit Riyadh. Iranian plots in Europe and a failed regime-change plan draw scrutiny.",
       "status": "active",
       "first_seen": "2026-10-16",
-      "last_updated": "2026-12-09",
+      "last_updated": "2026-12-10",
       "events": [
+        {
+          "date": "2026-12-10",
+          "text": "Guardian reports arrests reveal wider Iranian clandestine networks behind terror plots in the Netherlands, Sweden and the UK.",
+          "url": "https://www.theguardian.com/world/2026/dec/10/iran-clandestine-network-europe-terror-plots"
+        },
+        {
+          "date": "2026-12-10",
+          "text": "FT reconstructs how the US-Israeli plan to topple Iran's regime fell apart, focusing on Kurdistan.",
+          "url": "https://www.ft.com/content/8e924adc-264f-4338-a0f9-6c60f0df7cd0?syn-25a6b1a6=1"
+        },
         {
           "date": "2026-12-09",
           "text": "Trump rejects calls to pull troops from the Iran war as Democrats seek to defund offensive operations in a funding deal, The Hill reports.",
@@ -480,11 +500,21 @@
     {
       "id": "sl-nvidia-huang",
       "title": "Nvidia CEO Huang spy scandal",
-      "summary": "Nvidia filed its delayed 10-Q, disclosing SEC, DOJ and Commerce probes and a Megaspeed subpoena, and cut Huang's salary to $1. DOJ indicted three tied to Megaspeed. Lutnick testifies Dec. 17.",
+      "summary": "Nvidia filed its delayed 10-Q, disclosing SEC, DOJ and Commerce probes, a Megaspeed subpoena and a warning of potential material penalties, and cut Huang's salary to $1. DOJ indicted three tied to Megaspeed. A Supermicro suit adds scrutiny. Lutnick testifies Dec. 17.",
       "status": "active",
       "first_seen": "2026-11-08",
-      "last_updated": "2026-12-09",
+      "last_updated": "2026-12-10",
       "events": [
+        {
+          "date": "2026-12-10",
+          "text": "Nvidia's filing warns of potentially material penalties over Taiwan deliveries, BBC and Al Jazeera report.",
+          "url": "https://www.bbc.co.uk/news/articles/cw62pd2vdv0go?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "date": "2026-12-10",
+          "text": "A former Supermicro sales director sues, alleging he was fired after flagging a possible export violation involving Nvidia chips, CNBC reports.",
+          "url": "https://www.cnbc.com/2026/12/10/supermicro-china-nvidia-chip-lawsuit.html"
+        },
         {
           "date": "2026-12-09",
           "text": "CNBC reports Nvidia's delayed 10-Q discloses SEC, DOJ and Commerce investigations tied to Megaspeed and others; FT says it was subpoenaed.",

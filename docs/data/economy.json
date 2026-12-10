@@ -1,7 +1,7 @@
 {
   "version": 2,
-  "updated_at": "2026-12-10T03:57:57Z",
-  "read": "The Fed raised rates a quarter point and its projections point to more hikes in 2027, defying Trump's demands for cuts. Unemployment is 4.0% after a surprise November payroll drop, long-term yields sit near 5%, and mortgage rates are above 7%. November CPI is due Thursday.",
+  "updated_at": "2026-12-10T08:06:07Z",
+  "read": "The Fed raised rates to 3.75-4.00% on Dec. 9 and projects more hikes in 2027. Unemployment slipped to 4.00% even as November payrolls fell, the 10-year yield sits near 5% and mortgages are above 7%. November CPI, due Thursday, is the next test.",
   "indicators": [
     {
       "key": "fedfunds",
@@ -10,7 +10,7 @@
       "unit": "%",
       "as_of": "2026-12-09",
       "change": "up 0.25",
-      "note": "Raised at the December meeting"
+      "note": "Raised from 3.50–3.75 at Dec. 9 meeting"
     },
     {
       "key": "fedfunds_effective",
@@ -19,7 +19,7 @@
       "unit": "%",
       "as_of": "2026-11-01",
       "change": "unch",
-      "note": "Monthly reading before the hike"
+      "note": "Monthly average, pre-hike"
     },
     {
       "key": "unrate",
@@ -28,7 +28,7 @@
       "unit": "%",
       "as_of": "2026-11-01",
       "change": "down 0.1",
-      "note": "Eased despite fewer payrolls"
+      "note": "Rate edged lower in November"
     },
     {
       "key": "dgs10",
@@ -37,7 +37,7 @@
       "unit": "%",
       "as_of": "2026-12-08",
       "change": "unch",
-      "note": "Holding near 5%"
+      "note": "Holding around 5%"
     },
     {
       "key": "dgs2",
@@ -46,7 +46,7 @@
       "unit": "%",
       "as_of": "2026-12-08",
       "change": "up 0.04",
-      "note": "Sensitive to Fed hike path"
+      "note": "Short yields rise on hike expectations"
     },
     {
       "key": "mortgage30",
@@ -55,45 +55,50 @@
       "unit": "%",
       "as_of": "2026-12-03",
       "change": "unch",
-      "note": "Borrowing costs remain high"
+      "note": "Little changed from prior reading"
     }
   ],
   "fed": {
-    "next_meeting": "2026-12-09",
+    "next_meeting": "2027-01-27",
     "odds": [
       {
         "label": "Hike 25bps",
-        "prob": 0.98
+        "prob": 0.67
+      },
+      {
+        "label": "Fed maintains rate",
+        "prob": 0.31
+      },
+      {
+        "label": "Hike >25bps",
+        "prob": 0.03
       },
       {
         "label": "Cut >25bps",
         "prob": 0.01
       },
       {
-        "label": "Fed maintains rate",
-        "prob": 0.01
-      },
-      {
         "label": "Cut 25bps",
-        "prob": 0.01
-      },
-      {
-        "label": "Hike >25bps",
         "prob": 0.01
       }
     ],
-    "note": "The Fed raised 25bps Wednesday; projections show at least two more hikes in 2027."
+    "note": "Markets lean toward another quarter-point hike in January after the Fed signaled more in 2027."
   },
   "week_ahead": [
     {
       "date": "2026-12-10",
-      "event": "November consumer price index",
-      "why_it_matters": "Shows whether inflation justifies more Fed hikes."
+      "event": "November CPI report",
+      "why_it_matters": "Shows whether inflation is cooling enough to alter the Fed's path."
     },
     {
       "date": "2026-12-11",
       "event": "Government funding deadline",
-      "why_it_matters": "A lapse would trigger a shutdown and delay data."
+      "why_it_matters": "A shutdown could delay federal data and pay."
+    },
+    {
+      "date": "2026-12-17",
+      "event": "Lutnick testifies on Nvidia chip exports",
+      "why_it_matters": "Could affect chip export policy and tech stocks."
     }
   ]
 }

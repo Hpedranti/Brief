@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updated_at": "2026-12-10T03:57:57Z",
+  "updated_at": "2026-12-10T08:06:07Z",
   "drops": [
     {
       "id": "2026-12-08T11",
@@ -31,6 +31,12 @@
       "at": "2026-12-10T03:57:57Z",
       "model": "claude-sonnet-5-5",
       "count": 43
+    },
+    {
+      "id": "2026-12-10T08",
+      "at": "2026-12-10T08:06:07Z",
+      "model": "claude-sonnet-5-5",
+      "count": 26
     }
   ],
   "cards": [
@@ -6605,6 +6611,749 @@
         }
       ],
       "has_article": false
+    },
+    {
+      "id": "2026-12-10T08-c01",
+      "drop": "2026-12-10T08",
+      "headline": "Gunmen kill teacher and abduct 25 students in Nigeria school raid",
+      "summary": "Armed men raided a school in Nigeria, killing a teacher and abducting 25 students, the BBC reports. The attack adds to concern about armed groups repeatedly targeting schools.",
+      "why_it_matters": "Mass school abductions in Nigeria threaten children's safety and education and add to regional instability, a concern for US partners in West Africa.",
+      "region": "Africa",
+      "topics": [
+        "crime-justice",
+        "africa"
+      ],
+      "entities": [
+        "Nigeria"
+      ],
+      "importance": 3,
+      "follows": null,
+      "storyline_id": null,
+      "published_at": "2026-12-10T07:27:46.000Z",
+      "sources": [
+        {
+          "outlet": "BBC",
+          "title": "Gunmen kill teacher and abduct 25 students in Nigeria school raid",
+          "url": "https://www.bbc.co.uk/news/articles/cvlyjxkx377go?at_medium=RSS&at_campaign=rss"
+        }
+      ],
+      "has_article": true
+    },
+    {
+      "id": "2026-12-10T08-c02",
+      "drop": "2026-12-10T08",
+      "headline": "Nvidia warns of potential 'material' penalties over Taiwan deliveries",
+      "summary": "Alongside its delayed quarterly filing, Nvidia warned it could face material fines tied to deliveries involving Taiwan. The filing also cut CEO Jensen Huang's base salary to $1 after a scandal that briefly forced him out.",
+      "why_it_matters": "Penalties and probes could affect the world's most valuable chipmaker, a major holding in US retirement and index funds, and shape export enforcement.",
+      "region": "US",
+      "topics": [
+        "chips",
+        "policy-regulation",
+        "markets"
+      ],
+      "entities": [
+        "Nvidia",
+        "Jensen Huang"
+      ],
+      "importance": 3,
+      "follows": "2026-12-10T03-c04",
+      "storyline_id": "sl-nvidia-huang",
+      "published_at": "2026-12-10T02:21:22.000Z",
+      "sources": [
+        {
+          "outlet": "BBC",
+          "title": "Nvidia cuts Jensen Huang's pay to $1 and warns of potential fines after alleged China spy scandal",
+          "url": "https://www.bbc.co.uk/news/articles/cw62pd2vdv0go?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "outlet": "Al Jazeera",
+          "title": "Nvidia cuts Jensen Huang’s pay to $1, warns of ‘material’ penalties risk",
+          "url": "https://www.aljazeera.com/economy/2026/12/10/nvidia-cuts-jensen-huangs-pay-to-1-warns-of-material-penalties-risk?traffic_source=rss"
+        }
+      ],
+      "has_article": true
+    },
+    {
+      "id": "2026-12-10T08-c03",
+      "drop": "2026-12-10T08",
+      "headline": "Ex-Supermicro sales director sues over China deal involving Nvidia chips",
+      "summary": "A former Supermicro sales director sued the company and CEO Charles Liang, alleging he was fired after flagging a possible export violation involving Nvidia chips and China. The allegations are unproven.",
+      "why_it_matters": "It adds to scrutiny of how advanced AI chips reach China, a live national security and export-control issue.",
+      "region": "US",
+      "topics": [
+        "chips",
+        "courts",
+        "trade"
+      ],
+      "entities": [
+        "Supermicro",
+        "Nvidia",
+        "Charles Liang"
+      ],
+      "importance": 2,
+      "follows": null,
+      "storyline_id": "sl-nvidia-huang",
+      "published_at": "2026-12-10T07:18:01.000Z",
+      "sources": [
+        {
+          "outlet": "CNBC",
+          "title": "Former Supermicro sales director sues, alleging he was fired after flagging a China deal involving Nvidia chips",
+          "url": "https://www.cnbc.com/2026/12/10/supermicro-china-nvidia-chip-lawsuit.html"
+        }
+      ],
+      "has_article": true
+    },
+    {
+      "id": "2026-12-10T08-c04",
+      "drop": "2026-12-10T08",
+      "headline": "Analysis: drone warfare undercuts claim China's military can't use older chips",
+      "summary": "Defense One argues that the spread of cheap drones challenges Nvidia CEO Jensen Huang's claims that China's military cannot use older chips, saying less advanced chips can still power drone weapons.",
+      "why_it_matters": "It bears on whether US export limits on advanced chips actually restrain China's military, a central question in the Nvidia scandal.",
+      "region": "US",
+      "topics": [
+        "defense",
+        "chips",
+        "china"
+      ],
+      "entities": [
+        "Nvidia",
+        "Jensen Huang",
+        "China"
+      ],
+      "importance": 2,
+      "follows": null,
+      "storyline_id": "sl-nvidia-huang",
+      "published_at": "2026-12-10T05:51:39.000Z",
+      "sources": [
+        {
+          "outlet": "Defense One",
+          "title": "Drone warfare belies Nvidia CEO’s claims that China’s military can’t use older chips",
+          "url": "https://www.defenseone.com/technology/2026/12/drone-warfare-belies-nvidia-ceos-claims-chinas-military-cant-use-older-chips/417694/"
+        }
+      ],
+      "has_article": true
+    },
+    {
+      "id": "2026-12-10T08-c05",
+      "drop": "2026-12-10T08",
+      "headline": "Black Forest Labs, an AI image startup, moves into robotics with Mimic deal",
+      "summary": "Black Forest Labs, known for image-generating AI models, is acquiring Mimic Robotics. It aims to use its AI to power robots and help Europe rebuild industrial strength against China's manufacturing dominance, Wired reports.",
+      "why_it_matters": "Factory robotics is a key front in the US-China-Europe competition over manufacturing and jobs.",
+      "region": "Europe",
+      "topics": [
+        "robotics",
+        "ai",
+        "startups-vc"
+      ],
+      "entities": [
+        "Black Forest Labs",
+        "Mimic Robotics"
+      ],
+      "importance": 2,
+      "follows": null,
+      "storyline_id": null,
+      "published_at": "2026-12-10T08:00:00.000Z",
+      "sources": [
+        {
+          "outlet": "Wired",
+          "title": "An AI Startup Is Enlisting Robots to Break China’s Grip on Manufacturing",
+          "url": "https://www.wired.com/story/black-forest-labs-acquires-mimic-robotics/"
+        }
+      ],
+      "has_article": true
+    },
+    {
+      "id": "2026-12-10T08-c06",
+      "drop": "2026-12-10T08",
+      "headline": "Border-system flaws exposed passport data of world leaders and executives",
+      "summary": "Vulnerabilities in border systems in six countries exposed sensitive data on millions of travelers, including officials, executives and celebrities. In some cases attackers could have altered the information, Wired reports.",
+      "why_it_matters": "Exposed or alterable travel records create risks of identity theft, espionage and fraud for travelers, including Americans.",
+      "region": "Global",
+      "topics": [
+        "cybersecurity"
+      ],
+      "entities": [],
+      "importance": 3,
+      "follows": null,
+      "storyline_id": null,
+      "published_at": "2026-12-10T08:00:00.000Z",
+      "sources": [
+        {
+          "outlet": "Wired",
+          "title": "The Passport Data of World Leaders Was Exposed by Flaws in Border Systems",
+          "url": "https://www.wired.com/story/passport-data-for-world-leaders-and-top-executives-exposed-by-flaws-in-6-countries-border-systems/"
+        }
+      ],
+      "has_article": true
+    },
+    {
+      "id": "2026-12-10T08-c07",
+      "drop": "2026-12-10T08",
+      "headline": "Arrests reveal wider Iranian clandestine networks behind European terror plots",
+      "summary": "Planned attacks in the Netherlands, Sweden and the UK suggest Iran's covert campaign in Europe may extend further than once thought, the Guardian reports, citing arrests and court proceedings.",
+      "why_it_matters": "The war with Iran is spilling into Europe, raising security risks for US allies and for Americans traveling or living there.",
+      "region": "Europe",
+      "topics": [
+        "geopolitics",
+        "crime-justice",
+        "middle-east"
+      ],
+      "entities": [
+        "Iran",
+        "Netherlands",
+        "Sweden"
+      ],
+      "importance": 3,
+      "follows": null,
+      "storyline_id": "sl-us-iran-war",
+      "published_at": "2026-12-10T05:00:18.000Z",
+      "sources": [
+        {
+          "outlet": "The Guardian",
+          "title": "Fears over true extent of Iran’s clandestine networks as Europe hit by wave of terror plots",
+          "url": "https://www.theguardian.com/world/2026/dec/10/iran-clandestine-network-europe-terror-plots"
+        }
+      ],
+      "has_article": true
+    },
+    {
+      "id": "2026-12-10T08-c08",
+      "drop": "2026-12-10T08",
+      "headline": "FT reconstructs how the plan to topple Iran's regime fell apart",
+      "summary": "The Financial Times examines what happened in Kurdistan when Israel and the US launched their assault on Iran, reporting on why a plan to bring down the Islamic Republic failed.",
+      "why_it_matters": "Understanding why regime-change hopes failed helps explain why the war continues and why Congress is debating limits on it.",
+      "region": "Middle East",
+      "topics": [
+        "war-conflict",
+        "middle-east",
+        "geopolitics"
+      ],
+      "entities": [
+        "Iran",
+        "Israel",
+        "United States"
+      ],
+      "importance": 3,
+      "follows": null,
+      "storyline_id": "sl-us-iran-war",
+      "published_at": "2026-12-10T05:00:12.000Z",
+      "sources": [
+        {
+          "outlet": "Financial Times",
+          "title": "How the plan to topple Iran’s regime fell apart",
+          "url": "https://www.ft.com/content/8e924adc-264f-4338-a0f9-6c60f0df7cd0?syn-25a6b1a6=1"
+        }
+      ],
+      "has_article": false
+    },
+    {
+      "id": "2026-12-10T08-c09",
+      "drop": "2026-12-10T08",
+      "headline": "Ukraine's postwar defense could cost up to $900 billion over 10 years",
+      "summary": "An estimate covering 10 years after a truce with Russia reaches up to $900 billion, and would halve if Kyiv joined NATO, according to scenarios agreed with Western partners, the FT reports.",
+      "why_it_matters": "The figure shows what a lasting peace could ask of the US and Europe, and why NATO membership is central to the talks.",
+      "region": "Europe",
+      "topics": [
+        "war-conflict",
+        "defense",
+        "europe"
+      ],
+      "entities": [
+        "Ukraine",
+        "NATO",
+        "Russia"
+      ],
+      "importance": 3,
+      "follows": null,
+      "storyline_id": "sl-ukraine-us-rift",
+      "published_at": "2026-12-10T05:00:12.000Z",
+      "sources": [
+        {
+          "outlet": "Financial Times",
+          "title": "Ukraine’s postwar defence to cost up to $900bn",
+          "url": "https://www.ft.com/content/f353300e-8a62-40d6-9402-aefcf9201a55?syn-25a6b1a6=1"
+        }
+      ],
+      "has_article": false
+    },
+    {
+      "id": "2026-12-10T08-c10",
+      "drop": "2026-12-10T08",
+      "headline": "EU moves to bar companies from letting AI agents make firing decisions",
+      "summary": "EU employment commissioner Roxana Mînzatu says companies should not delegate HR processes to artificial intelligence without human oversight, the FT reports, as the EU aims to ensure nobody is fired by an AI agent.",
+      "why_it_matters": "EU rules often shape global corporate practice, and US firms with European staff may need to adapt AI-driven HR tools.",
+      "region": "Europe",
+      "topics": [
+        "policy-regulation",
+        "ai",
+        "jobs-labor"
+      ],
+      "entities": [
+        "European Union",
+        "Roxana Mînzatu"
+      ],
+      "importance": 2,
+      "follows": null,
+      "storyline_id": null,
+      "published_at": "2026-12-10T05:00:11.000Z",
+      "sources": [
+        {
+          "outlet": "Financial Times",
+          "title": "EU to ensure nobody gets fired by an AI agent",
+          "url": "https://www.ft.com/content/70a56cf2-6803-4d38-9956-6685c023752e?syn-25a6b1a6=1"
+        }
+      ],
+      "has_article": false
+    },
+    {
+      "id": "2026-12-10T08-c11",
+      "drop": "2026-12-10T08",
+      "headline": "Modi heads to Europe and Canada to pursue trade deals under tariff shadow",
+      "summary": "India's prime minister is traveling to Europe and Canada seeking major trade agreements. Al Jazeera says traditional US allies are increasingly looking to chart a future beyond reliance on Washington.",
+      "why_it_matters": "New India-Europe-Canada trade pacts could redirect supply chains and reduce American leverage from tariffs.",
+      "region": "Asia",
+      "topics": [
+        "trade",
+        "geopolitics"
+      ],
+      "entities": [
+        "Narendra Modi",
+        "India",
+        "Canada"
+      ],
+      "importance": 3,
+      "follows": null,
+      "storyline_id": null,
+      "published_at": "2026-12-10T05:06:15.000Z",
+      "sources": [
+        {
+          "outlet": "Al Jazeera",
+          "title": "Modi heads to Europe, Canada for mega trade deals under Trump tariff shadow",
+          "url": "https://www.aljazeera.com/news/2026/12/10/modi-heads-to-europe-canada-for-mega-trade-deals-under-trump-tariff-shadow?traffic_source=rss"
+        }
+      ],
+      "has_article": true
+    },
+    {
+      "id": "2026-12-10T08-c12",
+      "drop": "2026-12-10T08",
+      "headline": "TSMC's November sales jump as AI chip demand stays strong",
+      "summary": "Taiwan Semiconductor Manufacturing Co. reported a jump in November sales, with global demand for AI chips remaining strong, CNBC reports.",
+      "why_it_matters": "TSMC makes chips for Nvidia and Apple, so its sales are a read on whether the AI spending boom is holding up.",
+      "region": "Asia",
+      "topics": [
+        "chips",
+        "markets",
+        "ai"
+      ],
+      "entities": [
+        "TSMC"
+      ],
+      "importance": 3,
+      "follows": null,
+      "storyline_id": "sl-ai-debt-selloff",
+      "published_at": "2026-12-10T05:56:26.000Z",
+      "sources": [
+        {
+          "outlet": "CNBC",
+          "title": "TSMC’s November sales jump as AI chip demand stays strong",
+          "url": "https://www.cnbc.com/2026/12/10/tsmcs-trade-surge-november.html"
+        }
+      ],
+      "has_article": false
+    },
+    {
+      "id": "2026-12-10T08-c13",
+      "drop": "2026-12-10T08",
+      "headline": "Amazon warns of $5 surcharge or NYC exit over Mamdani-backed delivery bill",
+      "summary": "A New York City Council bill backed by Mayor Zohran Mamdani targeting Amazon's delivery network faces a vote next week. Amazon says customers may face a $5 surcharge or it may move operations out of the city.",
+      "why_it_matters": "The vote tests how far a big city can regulate warehouse and delivery work, with possible effects on prices and jobs.",
+      "region": "US",
+      "topics": [
+        "policy-regulation",
+        "jobs-labor",
+        "big-tech"
+      ],
+      "entities": [
+        "Amazon",
+        "Zohran Mamdani",
+        "New York City"
+      ],
+      "importance": 2,
+      "follows": null,
+      "storyline_id": null,
+      "published_at": "2026-12-10T05:47:09.000Z",
+      "sources": [
+        {
+          "outlet": "CNBC",
+          "title": "Mamdani-backed Amazon delivery bill faces vote next week, targeting tech giant’s NYC network",
+          "url": "https://www.cnbc.com/2026/12/10/amazon-nyc-delivery-protection-act-vote.html"
+        }
+      ],
+      "has_article": true
+    },
+    {
+      "id": "2026-12-10T08-c14",
+      "drop": "2026-12-10T08",
+      "headline": "WHO calls for six-month truce to contain Ebola outbreak in DR Congo",
+      "summary": "The World Health Organization wants a six-month truce in eastern DR Congo, where violence is hampering efforts to contain what Al Jazeera calls the country's deadliest Ebola outbreak on record.",
+      "why_it_matters": "Uncontained Ebola can cross borders and strain global health systems, and conflict is hindering the response.",
+      "region": "Africa",
+      "topics": [
+        "health",
+        "war-conflict",
+        "africa"
+      ],
+      "entities": [
+        "World Health Organization",
+        "DR Congo"
+      ],
+      "importance": 3,
+      "follows": null,
+      "storyline_id": null,
+      "published_at": "2026-12-10T04:07:08.000Z",
+      "sources": [
+        {
+          "outlet": "Al Jazeera",
+          "title": "WHO calls for six-month truce to contain DR Congo Ebola outbreak",
+          "url": "https://www.aljazeera.com/news/2026/12/10/who-calls-for-six-month-truce-to-contain-dr-congo-ebola-outbreak?traffic_source=rss"
+        }
+      ],
+      "has_article": true
+    },
+    {
+      "id": "2026-12-10T08-c15",
+      "drop": "2026-12-10T08",
+      "headline": "Storms kill at least 15 more among Gaza's displaced",
+      "summary": "Winds and rain have killed at least 15 people in Gaza, battering a displaced population living in the enclave, Al Jazeera reports.",
+      "why_it_matters": "The deaths show the humanitarian toll on displaced civilians, an issue that shapes US and allied aid and diplomacy.",
+      "region": "Middle East",
+      "topics": [
+        "middle-east",
+        "health"
+      ],
+      "entities": [
+        "Gaza"
+      ],
+      "importance": 2,
+      "follows": null,
+      "storyline_id": null,
+      "published_at": "2026-12-10T07:25:54.000Z",
+      "sources": [
+        {
+          "outlet": "Al Jazeera",
+          "title": "Storms claim more victims as they batter Gaza’s displaced population",
+          "url": "https://www.aljazeera.com/news/2026/12/10/storms-claim-more-victims-as-they-batter-gazas-displaced-population?traffic_source=rss"
+        }
+      ],
+      "has_article": true
+    },
+    {
+      "id": "2026-12-10T08-c16",
+      "drop": "2026-12-10T08",
+      "headline": "Powerful storm kills at least 12 in Paraguay's capital",
+      "summary": "Violent storms tore through Asuncion, killing at least 12 people and leaving most of the city without power, according to Al Jazeera.",
+      "why_it_matters": "Severe storms are straining infrastructure across the Americas; the toll is a human tragedy for a close regional partner.",
+      "region": "Americas",
+      "topics": [
+        "climate",
+        "latin-america"
+      ],
+      "entities": [
+        "Paraguay",
+        "Asuncion"
+      ],
+      "importance": 2,
+      "follows": null,
+      "storyline_id": null,
+      "published_at": "2026-12-10T07:06:52.000Z",
+      "sources": [
+        {
+          "outlet": "Al Jazeera",
+          "title": "At least 12 dead as powerful storm hits Paraguay’s capital",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/10/aje-onl-nf_at-least-12-dead-as-powerful-storm-hits-paraguay-101226?traffic_source=rss"
+        }
+      ],
+      "has_article": false
+    },
+    {
+      "id": "2026-12-10T08-c17",
+      "drop": "2026-12-10T08",
+      "headline": "Iran-Azerbaijan ties sour after Aliyev's US visit",
+      "summary": "Analysts told Al Jazeera the row between Iran and Azerbaijan reflects longstanding tensions, heightened by the US-Israel war on Iran and Azerbaijani President Ilham Aliyev's visit to the United States.",
+      "why_it_matters": "A widening rift on Iran's northern border could pull another country into the conflict and affect Caucasus energy routes.",
+      "region": "Middle East",
+      "topics": [
+        "geopolitics",
+        "middle-east"
+      ],
+      "entities": [
+        "Iran",
+        "Azerbaijan",
+        "Ilham Aliyev"
+      ],
+      "importance": 2,
+      "follows": null,
+      "storyline_id": "sl-us-iran-war",
+      "published_at": "2026-12-10T05:03:17.000Z",
+      "sources": [
+        {
+          "outlet": "Al Jazeera",
+          "title": "‘Half country’: Iran-Azerbaijan ties sour following Aliyev’s US visit",
+          "url": "https://www.aljazeera.com/news-analysis/2026/12/10/half-country-iran-azerbaijan-ties-sour-following-aliyevs-us-visit?traffic_source=rss"
+        }
+      ],
+      "has_article": true
+    },
+    {
+      "id": "2026-12-10T08-c18",
+      "drop": "2026-12-10T08",
+      "headline": "Guardian: UAE tried to 'bully' UN investigator over Sudan arms link",
+      "summary": "Documents seen by the Guardian suggest the UAE tried to pressure a UN investigator who found evidence linking the Gulf state to an arms smuggling route into Sudan. The report renews controversy over diplomat Lana Nusseibeh's bid to lead the UN.",
+      "why_it_matters": "The allegations bear on Sudan's war, which the US is trying to end, and on who leads the UN.",
+      "region": "Africa",
+      "topics": [
+        "africa",
+        "geopolitics",
+        "war-conflict"
+      ],
+      "entities": [
+        "United Arab Emirates",
+        "Lana Nusseibeh",
+        "Sudan"
+      ],
+      "importance": 2,
+      "follows": null,
+      "storyline_id": null,
+      "published_at": "2026-12-10T06:00:20.000Z",
+      "sources": [
+        {
+          "outlet": "The Guardian",
+          "title": "UAE ‘tried to bully’ UN investigator over link to arms smuggled into Sudan",
+          "url": "https://www.theguardian.com/global-development/2026/dec/10/united-arab-emirates-uae-lana-nusseibeh-bully-united-nations-arms-smuggled-sudan"
+        }
+      ],
+      "has_article": true
+    },
+    {
+      "id": "2026-12-10T08-c19",
+      "drop": "2026-12-10T08",
+      "headline": "Indonesia adds white paper and data site to avert MSCI downgrade",
+      "summary": "Indonesia will publish a white paper on stronger beneficial-owner disclosure and capital-market enforcement, adding to a transparency portal, as regulators try to avert MSCI's proposed two-step downgrade of the country's market status.",
+      "why_it_matters": "A downgrade could trigger outflows from index-tracking funds, including those held by US investors in emerging-market portfolios.",
+      "region": "Asia",
+      "topics": [
+        "markets",
+        "policy-regulation"
+      ],
+      "entities": [
+        "Indonesia",
+        "MSCI"
+      ],
+      "importance": 2,
+      "follows": "2026-12-09T04-c33",
+      "storyline_id": null,
+      "published_at": "2026-12-10T07:48:03.000Z",
+      "sources": [
+        {
+          "outlet": "Bloomberg",
+          "title": "Indonesia Adds White Paper, Data Site to Avert MSCI Downgrade",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-10/indonesia-adds-white-paper-data-site-to-avert-msci-downgrade"
+        }
+      ],
+      "has_article": false
+    },
+    {
+      "id": "2026-12-10T08-c20",
+      "drop": "2026-12-10T08",
+      "headline": "Japan grapples with 'omni-flation' as decades of cheap living end",
+      "summary": "The FT reports Japan's deflationary era is over and costs are rising everywhere, a shift for a country long defined by falling or flat prices.",
+      "why_it_matters": "Japanese inflation and rates influence global bond yields and the yen, which affect US borrowing costs and import prices.",
+      "region": "Asia",
+      "topics": [
+        "economy",
+        "markets"
+      ],
+      "entities": [
+        "Japan"
+      ],
+      "importance": 2,
+      "follows": null,
+      "storyline_id": null,
+      "published_at": "2026-12-10T02:28:17.000Z",
+      "sources": [
+        {
+          "outlet": "Financial Times",
+          "title": "Japan grapples with ‘omni-flation’ after decades of cheap living",
+          "url": "https://www.ft.com/content/e34be083-8e1f-4c0f-8140-684395cbef8f?syn-25a6b1a6=1"
+        }
+      ],
+      "has_article": false
+    },
+    {
+      "id": "2026-12-10T08-c21",
+      "drop": "2026-12-10T08",
+      "headline": "Unusually close 'twin' tropical storms straddle the equator over Indian Ocean",
+      "summary": "Storms Kaani and Bertrand are spinning in opposite directions on either side of the equator, about 980 km apart, which cyclone experts describe as unusual, the Guardian reports.",
+      "why_it_matters": "A rare weather pattern that interests forecasters; it poses no stated direct threat to the US.",
+      "region": "Global",
+      "topics": [
+        "climate",
+        "science"
+      ],
+      "entities": [
+        "Kaani",
+        "Bertrand"
+      ],
+      "importance": 1,
+      "follows": null,
+      "storyline_id": null,
+      "published_at": "2026-12-10T05:19:46.000Z",
+      "sources": [
+        {
+          "outlet": "The Guardian",
+          "title": "‘Insane’: unusually close ‘twin’ tropical storms straddle equator, sending cyclone experts into a spin",
+          "url": "https://www.theguardian.com/australia-news/2026/dec/10/twin-tropical-cyclones-storms-kaani-bertrand-equator-indian-ocean"
+        }
+      ],
+      "has_article": true
+    },
+    {
+      "id": "2026-12-10T08-c22",
+      "drop": "2026-12-10T08",
+      "headline": "Tracking tags show endangered hammerhead sharks caught inside protected waters",
+      "summary": "A study using tracking tags in the Galapagos found scalloped hammerheads, whose population has plummeted, are still being caught by commercial fishers even while swimming in protected waters, New Scientist reports.",
+      "why_it_matters": "It suggests marine protections may be failing endangered species, a concern for global fisheries management.",
+      "region": "Global",
+      "topics": [
+        "science",
+        "climate"
+      ],
+      "entities": [
+        "Galapagos"
+      ],
+      "importance": 1,
+      "follows": null,
+      "storyline_id": null,
+      "published_at": "2026-12-10T05:30:00.000Z",
+      "sources": [
+        {
+          "outlet": "New Scientist",
+          "title": "How tracking tags are helping uncover threats to endangered hammerhead sharks",
+          "url": "https://www.newscientist.com/article/2600676-tracking-sharks-in-the-galapagos-helps-uncover-threats-to-endangered-species/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS"
+        }
+      ],
+      "has_article": true
+    },
+    {
+      "id": "2026-12-10T08-c23",
+      "drop": "2026-12-10T08",
+      "headline": "NASA maps show fall rains quickly reversed Southwest drought",
+      "summary": "Satellite-based groundwater maps show how quickly fall rains reversed drought across much of the Four Corners region of the Southwest, according to NASA's Earth Observatory.",
+      "why_it_matters": "Water supply across the Colorado River region affects farms, cities and power for millions of Americans.",
+      "region": "US",
+      "topics": [
+        "climate",
+        "science"
+      ],
+      "entities": [
+        "NASA"
+      ],
+      "importance": 2,
+      "follows": null,
+      "storyline_id": null,
+      "published_at": "2026-12-10T05:01:00.000Z",
+      "sources": [
+        {
+          "outlet": "NASA",
+          "title": "A Wet Turnaround for the Four Corners",
+          "url": "https://science.nasa.gov/earth/earth-observatory/a-wet-turnaround-for-the-four-corners/"
+        }
+      ],
+      "has_article": true
+    },
+    {
+      "id": "2026-12-10T08-c24",
+      "drop": "2026-12-10T08",
+      "headline": "David Attenborough, 100, is writing his first children's book",
+      "summary": "The naturalist, who turned 100 this year, is working on a book about the ocean, which he calls 'our last great wilderness', the Guardian reports exclusively.",
+      "why_it_matters": "A cultural milestone for one of the world's best-known voices on nature.",
+      "region": "Europe",
+      "topics": [
+        "culture-sports",
+        "science"
+      ],
+      "entities": [
+        "David Attenborough"
+      ],
+      "importance": 1,
+      "follows": null,
+      "storyline_id": null,
+      "published_at": "2026-12-10T07:00:21.000Z",
+      "sources": [
+        {
+          "outlet": "The Guardian",
+          "title": "David Attenborough working on first children’s book ‘about the real world’",
+          "url": "https://www.theguardian.com/tv-and-radio/2026/dec/10/david-attenborough-working-on-first-children-book"
+        }
+      ],
+      "has_article": true
+    },
+    {
+      "id": "2026-12-10T08-c25",
+      "drop": "2026-12-10T08",
+      "headline": "Deaths after Israeli raids on West Bank homes draw scrutiny",
+      "summary": "Al Jazeera reports a spate of deaths from brain hemorrhages and other conditions following Israeli raids on homes in the occupied West Bank. Israel's response is not given in the report.",
+      "why_it_matters": "The claims add to scrutiny of Israeli military conduct in the West Bank, a matter of US diplomatic and aid debate.",
+      "region": "Middle East",
+      "topics": [
+        "middle-east",
+        "war-conflict"
+      ],
+      "entities": [
+        "West Bank",
+        "Israel"
+      ],
+      "importance": 2,
+      "follows": null,
+      "storyline_id": null,
+      "published_at": "2026-12-10T06:52:41.000Z",
+      "sources": [
+        {
+          "outlet": "Al Jazeera",
+          "title": "When Israeli raids in occupied West Bank homes kill",
+          "url": "https://www.aljazeera.com/news/2026/12/10/when-israeli-raids-in-occupied-west-bank-homes-kill?traffic_source=rss"
+        }
+      ],
+      "has_article": true
+    },
+    {
+      "id": "2026-12-10T08-c26",
+      "drop": "2026-12-10T08",
+      "headline": "White House still wants $1.5 trillion for defense as Reagan forum voices angst",
+      "summary": "Defense One reports the White House still wants $1.5 trillion for defense next year, but at the Reagan National Defense Forum speakers expressed worry about the future despite administration talk of getting it.",
+      "why_it_matters": "The size of the defense budget affects federal deficits, shutdown talks, and military readiness.",
+      "region": "US",
+      "topics": [
+        "defense",
+        "policy-regulation"
+      ],
+      "entities": [
+        "White House",
+        "Pentagon"
+      ],
+      "importance": 2,
+      "follows": null,
+      "storyline_id": null,
+      "published_at": "2026-12-10T05:54:01.000Z",
+      "sources": [
+        {
+          "outlet": "Defense One",
+          "title": "Defense Business Brief: RNDF vibes; Coast Guard drone boats; and a little more",
+          "url": "https://www.defenseone.com/business/2026/12/defense-business-brief-rndf-vibes-coast-guard-drone-boats-and-little-more/417695/"
+        }
+      ],
+      "has_article": true
     }
   ]
 }
