@@ -1,0 +1,1379 @@
+{
+  "version": 2,
+  "drop": {
+    "id": "2026-12-10T03",
+    "at": "2026-12-10T03:57:57Z",
+    "model": "claude-sonnet-5-5",
+    "count": 43
+  },
+  "cards": [
+    {
+      "id": "2026-12-10T03-c01",
+      "drop": "2026-12-10T03",
+      "headline": "Fed raises rates a quarter point, signals more hikes in 2027",
+      "summary": "The Federal Reserve raised its target range to 3.75-4.00% as expected. Projections show nearly all top officials expect at least two more hikes in 2027. President Trump had demanded cuts.",
+      "why_it_matters": "Higher Fed rates keep mortgage, car and credit card borrowing costs elevated and signal no relief from tightening next year.",
+      "region": "US",
+      "topics": [
+        "fed-rates",
+        "economy"
+      ],
+      "entities": [
+        "Federal Reserve",
+        "Kevin Warsh",
+        "Donald Trump"
+      ],
+      "importance": 5,
+      "follows": "2026-12-08T23-c08",
+      "storyline_id": "sl-fed-warsh",
+      "published_at": "2026-12-09T19:05:41.000Z",
+      "sources": [
+        {
+          "outlet": "Axios",
+          "title": "Fed raises rates, sees more to come in '27",
+          "url": "https://www.axios.com/2026/12/09/fed-rates-warsh-trump"
+        },
+        {
+          "outlet": "NPR",
+          "title": "The Federal Reserve raises key interest rate despite pressure from Trump to cut",
+          "url": "https://www.npr.org/2026/12/09/nx-s1-6068232/federal-reserve-trump-interest-rate-inflation"
+        },
+        {
+          "outlet": "Financial Times",
+          "title": "Fed defies Trump with interest rate rise and ‘hawkish’ projections",
+          "url": "https://www.ft.com/content/15c39cff-b87a-4f08-8e9f-67baf2901f96?syn-25a6b1a6=1"
+        }
+      ],
+      "has_article": true
+    },
+    {
+      "id": "2026-12-10T03-c02",
+      "drop": "2026-12-10T03",
+      "headline": "Warsh says Fed is not focused on stock market swings",
+      "summary": "Fed Chair Kevin Warsh said he is not highly focused on stock market moves, which Bloomberg says prompted Wall Street to reassess the idea that the Fed will prop up share prices.",
+      "why_it_matters": "Investors and retirement savers should not assume the central bank will cushion equity selloffs.",
+      "region": "US",
+      "topics": [
+        "fed-rates",
+        "markets"
+      ],
+      "entities": [
+        "Kevin Warsh",
+        "Federal Reserve"
+      ],
+      "importance": 3,
+      "follows": null,
+      "storyline_id": "sl-fed-warsh",
+      "published_at": "2026-12-09T22:59:12.000Z",
+      "sources": [
+        {
+          "outlet": "Bloomberg",
+          "title": "Warsh’s Stock-Market Jab Prompts Wall Street to Reassess Fed Put",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-10/warsh-s-stock-market-jab-prompts-wall-street-to-reassess-fed-put"
+        },
+        {
+          "outlet": "CNBC",
+          "title": "Peterson: Kevin Warsh isn't riding to Wall Street's rescue — or doing Trump any favors",
+          "url": "https://www.cnbc.com/2026/12/09/kevin-warsh-isnt-riding-to-wall-streets-rescue-or-doing-trump-any-favors.html"
+        }
+      ],
+      "has_article": true
+    },
+    {
+      "id": "2026-12-10T03-c03",
+      "drop": "2026-12-10T03",
+      "headline": "US stock futures fall after hawkish Fed projections",
+      "summary": "Futures pointed to a lower open for the Nasdaq 100 and S&P 500 after the Fed's projections showed more rate rises. Gold and copper declined, while bonds gained.",
+      "why_it_matters": "Expectations of higher rates for longer weigh on stocks, retirement accounts and growth-sensitive commodities.",
+      "region": "US",
+      "topics": [
+        "markets",
+        "fed-rates"
+      ],
+      "entities": [
+        "Federal Reserve"
+      ],
+      "importance": 3,
+      "follows": "2026-12-08T23-c10",
+      "storyline_id": "sl-ai-debt-selloff",
+      "published_at": "2026-12-09T23:05:36.000Z",
+      "sources": [
+        {
+          "outlet": "Financial Times",
+          "title": "US stocks set to fall as forecasts show more rate rises to come",
+          "url": "https://www.ft.com/content/aa6cae06-63a0-41bf-80c7-0b677ab731a3?syn-25a6b1a6=1"
+        },
+        {
+          "outlet": "Bloomberg",
+          "title": "Stocks Swing as Traders Weigh Fed Hike, Bonds Gain: Markets Wrap",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-09/stock-market-today-dow-s-p-live-updates"
+        }
+      ],
+      "has_article": false
+    },
+    {
+      "id": "2026-12-10T03-c04",
+      "drop": "2026-12-10T03",
+      "headline": "Nvidia files delayed 10-Q, discloses SEC, DOJ and Commerce probes",
+      "summary": "Nvidia's filing says the SEC, Justice Department and Commerce Department are investigating matters tied to Megaspeed and others, and that it was subpoenaed. It warns of stock volatility, investor lawsuits and material penalties.",
+      "why_it_matters": "Nvidia is central to the AI trade and US chip export policy, so investigations affect markets and national security.",
+      "region": "US",
+      "topics": [
+        "big-tech",
+        "chips",
+        "markets"
+      ],
+      "entities": [
+        "Nvidia",
+        "Megaspeed",
+        "Jensen Huang"
+      ],
+      "importance": 4,
+      "follows": "2026-12-09T04-c05",
+      "storyline_id": "sl-nvidia-huang",
+      "published_at": "2026-12-09T22:45:59.000Z",
+      "sources": [
+        {
+          "outlet": "CNBC",
+          "title": "Nvidia says in delayed 10-Q that SEC, DOJ and Commerce are investigating matters related to Megaspeed and others",
+          "url": "https://www.cnbc.com/2026/12/09/nvidia-files-delayed-10-q-after-jensen-huang-return.html"
+        },
+        {
+          "outlet": "Financial Times",
+          "title": "Nvidia says it was subpoenaed over Megaspeed in delayed financial filing",
+          "url": "https://www.ft.com/content/041d7b36-cafd-47fc-a019-d8868226479c?syn-25a6b1a6=1"
+        },
+        {
+          "outlet": "Wired",
+          "title": "Nvidia Warns Investors of Potential Financial Fallout From Jensen Huang Scandal",
+          "url": "https://www.wired.com/story/nvidia-warns-of-coming-financial-hits-for-jensen-huang-scandal/"
+        }
+      ],
+      "has_article": true
+    },
+    {
+      "id": "2026-12-10T03-c05",
+      "drop": "2026-12-10T03",
+      "headline": "Nvidia cuts Jensen Huang's salary to $1",
+      "summary": "Nvidia's board cut Huang's base salary to $1 after his reinstatement. He forfeited up to $189 million in unvested stock awards when he resigned, according to the filing.",
+      "why_it_matters": "The pay cut shows how far the governance fallout has reached at the world's most valuable chipmaker.",
+      "region": "US",
+      "topics": [
+        "big-tech",
+        "markets"
+      ],
+      "entities": [
+        "Nvidia",
+        "Jensen Huang"
+      ],
+      "importance": 3,
+      "follows": null,
+      "storyline_id": "sl-nvidia-huang",
+      "published_at": "2026-12-09T23:47:39.000Z",
+      "sources": [
+        {
+          "outlet": "CNBC",
+          "title": "Nvidia’s Jensen Huang forfeited up to $189 million when he resigned, will take $1 salary",
+          "url": "https://www.cnbc.com/2026/12/10/nvidia-huang-pay-cut.html"
+        },
+        {
+          "outlet": "NPR",
+          "title": "Nvidia cuts Jensen Huang's pay to $1 after affair and return to AI chipmaker",
+          "url": "https://www.npr.org/2026/12/09/nx-s1-6071012/nvidia-jensen-huang-salary"
+        }
+      ],
+      "has_article": true
+    },
+    {
+      "id": "2026-12-10T03-c06",
+      "drop": "2026-12-10T03",
+      "headline": "Broadcom forecasts revenue doubling as AI chip sales jump 245%",
+      "summary": "Broadcom beat earnings and issued strong guidance, with AI chip revenue up 245% in the quarter. Its stock rose, though Adobe fell on a weak outlook that deepened software-sector gloom.",
+      "why_it_matters": "Strong AI chip demand offers a counterpoint to fears about the AI spending boom.",
+      "region": "US",
+      "topics": [
+        "chips",
+        "markets",
+        "ai"
+      ],
+      "entities": [
+        "Broadcom",
+        "Adobe"
+      ],
+      "importance": 3,
+      "follows": null,
+      "storyline_id": "sl-ai-debt-selloff",
+      "published_at": "2026-12-09T23:12:12.000Z",
+      "sources": [
+        {
+          "outlet": "CNBC",
+          "title": "Broadcom beats on earnings and issues strong guidance as AI chip sales soar 245%",
+          "url": "https://www.cnbc.com/2026/12/09/broadcom-avgo-q4-2026-earnings-report.html"
+        },
+        {
+          "outlet": "MarketWatch",
+          "title": "Adobe’s stock falls as weak outlook adds to the software sector’s gloom",
+          "url": "https://www.marketwatch.com/story/adobes-stock-falls-as-weak-outlook-adds-to-the-software-sectors-gloom-601a0774?mod=mw_rss_topstories"
+        }
+      ],
+      "has_article": true
+    },
+    {
+      "id": "2026-12-10T03-c07",
+      "drop": "2026-12-10T03",
+      "headline": "Nscale halts construction of $45 billion Anthropic data center",
+      "summary": "The FT reports UK startup Nscale paused construction of a $45 billion data center project for Anthropic as it races to secure financing.",
+      "why_it_matters": "Financing strain on giant AI projects feeds worries about whether the AI buildout can be funded.",
+      "region": "Europe",
+      "topics": [
+        "ai",
+        "startups-vc"
+      ],
+      "entities": [
+        "Nscale",
+        "Anthropic"
+      ],
+      "importance": 3,
+      "follows": null,
+      "storyline_id": "sl-ai-debt-selloff",
+      "published_at": "2026-12-10T01:44:48.000Z",
+      "sources": [
+        {
+          "outlet": "Financial Times",
+          "title": "Nscale halts construction of $45bn Anthropic data centre",
+          "url": "https://www.ft.com/content/83cf47c2-070a-4644-baa2-d6329f1f7ec3?syn-25a6b1a6=1"
+        }
+      ],
+      "has_article": false
+    },
+    {
+      "id": "2026-12-10T03-c08",
+      "drop": "2026-12-10T03",
+      "headline": "House passes narrow stopgap; Senate blocks its broader bill",
+      "summary": "The House passed a short-term funding bill through March. Senate Democrats and some Republicans blocked Thune's larger package on a 45-50 cloture vote, with the Friday deadline two days away.",
+      "why_it_matters": "A shutdown would hit federal workers, services and military pay, and the chambers have not agreed on a plan.",
+      "region": "US",
+      "topics": [
+        "us-politics",
+        "policy-regulation"
+      ],
+      "entities": [
+        "John Thune",
+        "House of Representatives",
+        "Senate"
+      ],
+      "importance": 5,
+      "follows": "2026-12-09T12-c11",
+      "storyline_id": "sl-shutdown-dec11",
+      "published_at": "2026-12-09T23:57:16.000Z",
+      "sources": [
+        {
+          "outlet": "Fox News",
+          "title": "Senate Dems block government funding package just days before shutdown deadline",
+          "url": "https://www.foxnews.com/politics/senate-dems-block-government-funding-package-just-days-before-shutdown-deadline"
+        },
+        {
+          "outlet": "The Hill",
+          "title": "Senate Democrats block ‘shell bill’ to fund government, avoid shutdown",
+          "url": "https://thehill.com/homenews/senate/6270332-senate-democrats-block-thune-funding-bill/"
+        },
+        {
+          "outlet": "The Guardian",
+          "title": "US House approves stopgap funding measure to avert government shutdown",
+          "url": "https://www.theguardian.com/us-news/2026/dec/09/house-government-funding-bill"
+        }
+      ],
+      "has_article": true
+    },
+    {
+      "id": "2026-12-10T03-c09",
+      "drop": "2026-12-10T03",
+      "headline": "Trump rejects pulling troops from Iran as Democrats seek war limits",
+      "summary": "Trump said the US is winning and cannot quit the war. Democrats want language defunding offensive operations against Iran in any funding deal; Rep. Jason Crow introduced a similar NDAA amendment.",
+      "why_it_matters": "The dispute ties the Iran war directly to the shutdown fight and to congressional war powers.",
+      "region": "US",
+      "topics": [
+        "us-politics",
+        "war-conflict",
+        "middle-east"
+      ],
+      "entities": [
+        "Donald Trump",
+        "Iran",
+        "Jason Crow"
+      ],
+      "importance": 4,
+      "follows": null,
+      "storyline_id": "sl-us-iran-war",
+      "published_at": "2026-12-09T22:46:55.000Z",
+      "sources": [
+        {
+          "outlet": "The Hill",
+          "title": "Trump rejects calls to take troops out of Iran conflict",
+          "url": "https://thehill.com/homenews/administration/6270666-trump-rejects-iran-troop-withdrawal/"
+        },
+        {
+          "outlet": "Washington Examiner",
+          "title": "Rep. Jason Crow introduces NDAA amendment to halt funding for Iran war",
+          "url": "https://www.washingtonexaminer.com/news/house/4828827/jason-crow-ndaa-amendment-halt-funding-iran-war/"
+        }
+      ],
+      "has_article": false
+    },
+    {
+      "id": "2026-12-10T03-c10",
+      "drop": "2026-12-10T03",
+      "headline": "Saudi-led strikes on Sanaa intensify as Houthis hit back",
+      "summary": "Government forces said 133 air strikes hit Houthi targets in Sanaa over 24 hours as Saudi Arabia and the Houthis trade heavier blows.",
+      "why_it_matters": "Escalation around Gulf oil states raises risks for energy supplies and US forces in the region.",
+      "region": "Middle East",
+      "topics": [
+        "war-conflict",
+        "middle-east"
+      ],
+      "entities": [
+        "Saudi Arabia",
+        "Houthis"
+      ],
+      "importance": 3,
+      "follows": "2026-12-09T04-c01",
+      "storyline_id": "sl-us-iran-war",
+      "published_at": "2026-12-10T03:42:56.000Z",
+      "sources": [
+        {
+          "outlet": "Al Jazeera",
+          "title": "Air strikes intensify on Sanaa as Saudi Arabia, Houthis trade harsher blows",
+          "url": "https://www.aljazeera.com/news/2026/12/10/air-strikes-intensify-on-sanaa-as-saudi-arabia-houthis-trade-harsher-blows?traffic_source=rss"
+        }
+      ],
+      "has_article": true
+    },
+    {
+      "id": "2026-12-10T03-c11",
+      "drop": "2026-12-10T03",
+      "headline": "US urges shipowners to take more risk moving oil through Hormuz",
+      "summary": "The FT reports American officials asked companies to carry larger volumes of crude through the Strait of Hormuz despite Iranian attacks. Oil held a decline as supply outlook outweighed tanker attacks.",
+      "why_it_matters": "Hormuz flows shape global oil prices and US gasoline and diesel costs.",
+      "region": "Middle East",
+      "topics": [
+        "energy",
+        "middle-east"
+      ],
+      "entities": [
+        "Strait of Hormuz",
+        "Iran"
+      ],
+      "importance": 3,
+      "follows": null,
+      "storyline_id": "sl-us-iran-war",
+      "published_at": "2026-12-09T20:46:57.000Z",
+      "sources": [
+        {
+          "outlet": "Financial Times",
+          "title": "US pleads with shipowners to take more risk to get oil through Strait of Hormuz",
+          "url": "https://www.ft.com/content/bee86882-cb78-49b4-8955-45af0e9ea78f?syn-25a6b1a6=1"
+        },
+        {
+          "outlet": "Bloomberg",
+          "title": "Latest Oil Market News and Analysis for Dec. 10",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-09/latest-oil-market-news-and-analysis-for-dec-10"
+        }
+      ],
+      "has_article": false
+    },
+    {
+      "id": "2026-12-10T03-c12",
+      "drop": "2026-12-10T03",
+      "headline": "Supreme Court weighs Trump's 24-hour third-country deportations",
+      "summary": "Justices heard the first of three major immigration cases on the administration's policy of removing migrants to third countries on short notice. The White House says judges should not decide where migrants are sent.",
+      "why_it_matters": "The ruling will set limits on how quickly and where the government can deport people.",
+      "region": "US",
+      "topics": [
+        "courts",
+        "policy-regulation"
+      ],
+      "entities": [
+        "Supreme Court",
+        "Trump administration"
+      ],
+      "importance": 4,
+      "follows": "2026-12-08T23-c20",
+      "storyline_id": null,
+      "published_at": "2026-12-09T12:10:33.000Z",
+      "sources": [
+        {
+          "outlet": "Financial Times",
+          "title": "Supreme Court questions Trump’s 24-hour deportations to third countries",
+          "url": "https://www.ft.com/content/fe9d6b12-2ce1-49b2-86c6-b351903a84f6?syn-25a6b1a6=1"
+        },
+        {
+          "outlet": "NPR",
+          "title": "SCOTUS to weigh third-country deportation policy. And, CEO accused of helping Megaspeed",
+          "url": "https://www.npr.org/2026/12/09/g-s1-158286/up-first-newsletter-megaspeed-nvidia-third-country-removals-fed-rates-alexandria-ocasio-cortez"
+        }
+      ],
+      "has_article": false
+    },
+    {
+      "id": "2026-12-10T03-c13",
+      "drop": "2026-12-10T03",
+      "headline": "Eisenkot expands coalition ahead of Thursday confidence vote",
+      "summary": "Israel's opposition leader Gadi Eisenkot reached a deal with an ultra-Orthodox party as he seeks a simple majority in Thursday's Knesset confidence vote to succeed Netanyahu.",
+      "why_it_matters": "A new Israeli government would shape the Iran war, Gaza and US-Israel relations.",
+      "region": "Middle East",
+      "topics": [
+        "middle-east",
+        "elections"
+      ],
+      "entities": [
+        "Gadi Eisenkot",
+        "Benjamin Netanyahu",
+        "Knesset"
+      ],
+      "importance": 4,
+      "follows": "2026-12-09T12-c02",
+      "storyline_id": "sl-israel-election",
+      "published_at": "2026-12-09T21:41:34.000Z",
+      "sources": [
+        {
+          "outlet": "BBC",
+          "title": "Israel's Eisenkot expands coalition ahead of vote as deal agreed with ultra-Orthodox party",
+          "url": "https://www.bbc.co.uk/news/articles/c54gn4yvp32jo?at_medium=RSS&at_campaign=rss"
+        }
+      ],
+      "has_article": true
+    },
+    {
+      "id": "2026-12-10T03-c14",
+      "drop": "2026-12-10T03",
+      "headline": "Ukraine, US and Europe weigh talks as Rubio calls Zelenskyy ungrateful",
+      "summary": "Envoy Jared Kushner said efforts to end the war face significant challenges. The FT reports Rubio called Zelenskyy 'ungrateful' and downplayed a quick deal, days after FBI Director Kash Patel visited Moscow.",
+      "why_it_matters": "US posture toward Kyiv affects European security, Patriot deliveries and the prospects for ending the war.",
+      "region": "Europe",
+      "topics": [
+        "war-conflict",
+        "geopolitics"
+      ],
+      "entities": [
+        "Marco Rubio",
+        "Volodymyr Zelenskyy",
+        "Jared Kushner"
+      ],
+      "importance": 4,
+      "follows": null,
+      "storyline_id": "sl-ukraine-us-rift",
+      "published_at": "2026-12-09T22:35:00.000Z",
+      "sources": [
+        {
+          "outlet": "Financial Times",
+          "title": "Rubio calls Zelenskyy ‘ungrateful’ as he downplays peace deal",
+          "url": "https://www.ft.com/content/a6b9b19d-57a2-457d-b068-905ec51b05cb?syn-25a6b1a6=1"
+        },
+        {
+          "outlet": "Al Jazeera",
+          "title": "Ukraine, US and Europe weigh peace talks with Russia",
+          "url": "https://www.aljazeera.com/news/2026/12/10/ukraine-us-and-europe-weigh-peace-talks-with-russia?traffic_source=rss"
+        }
+      ],
+      "has_article": true
+    },
+    {
+      "id": "2026-12-10T03-c15",
+      "drop": "2026-12-10T03",
+      "headline": "FBI director Patel made unannounced visit to Moscow",
+      "summary": "Axios and Fox News, citing sources, report FBI Director Kash Patel traveled to Moscow on Sunday and met Russian officials. The bureau did not announce the stop. It is the first FBI director visit since 2013.",
+      "why_it_matters": "An unannounced law-enforcement contact with Russia during the Ukraine war raises questions about US policy.",
+      "region": "Europe",
+      "topics": [
+        "geopolitics",
+        "crime-justice"
+      ],
+      "entities": [
+        "Kash Patel",
+        "FBI",
+        "Russia"
+      ],
+      "importance": 3,
+      "follows": null,
+      "storyline_id": "sl-ukraine-us-rift",
+      "published_at": "2026-12-09T18:58:47.000Z",
+      "sources": [
+        {
+          "outlet": "Axios",
+          "title": "Scoop: FBI director Kash Patel makes an unusual visit to Moscow",
+          "url": "https://www.axios.com/2026/12/09/fbi-director-patel-visits-moscow"
+        },
+        {
+          "outlet": "Fox News",
+          "title": "FBI Director Kash Patel made unannounced visit to Russia",
+          "url": "https://www.foxnews.com/politics/fbi-director-kash-patel-made-unannounced-visit-russia-sources"
+        }
+      ],
+      "has_article": false
+    },
+    {
+      "id": "2026-12-10T03-c16",
+      "drop": "2026-12-10T03",
+      "headline": "Rubio calls for 90-day Sudan ceasefire after UAE exits Quad",
+      "summary": "Secretary of State Marco Rubio called for an immediate 90-day ceasefire in Sudan, shortly after the UAE withdrew from the Quad group of nations seeking to end the war.",
+      "why_it_matters": "The UAE's exit complicates diplomacy on one of the world's worst humanitarian crises.",
+      "region": "Africa",
+      "topics": [
+        "africa",
+        "war-conflict",
+        "geopolitics"
+      ],
+      "entities": [
+        "Marco Rubio",
+        "Sudan",
+        "United Arab Emirates"
+      ],
+      "importance": 3,
+      "follows": null,
+      "storyline_id": null,
+      "published_at": "2026-12-10T02:00:56.000Z",
+      "sources": [
+        {
+          "outlet": "Al Jazeera",
+          "title": "US Secretary of State Rubio calls for immediate 90-day ceasefire in Sudan",
+          "url": "https://www.aljazeera.com/news/2026/12/10/us-secretary-of-state-rubio-calls-for-immediate-90-day-ceasefire-in-sudan?traffic_source=rss"
+        }
+      ],
+      "has_article": true
+    },
+    {
+      "id": "2026-12-10T03-c17",
+      "drop": "2026-12-10T03",
+      "headline": "House passes stock trading ban covering all three branches",
+      "summary": "The House passed a bill barring members of Congress, the president, vice president and Supreme Court justices from buying stocks while letting them keep current holdings. Its Senate fate is uncertain.",
+      "why_it_matters": "It targets a long-running concern about officials trading on inside knowledge.",
+      "region": "US",
+      "topics": [
+        "us-politics",
+        "policy-regulation"
+      ],
+      "entities": [
+        "House of Representatives",
+        "Bryan Steil"
+      ],
+      "importance": 3,
+      "follows": null,
+      "storyline_id": null,
+      "published_at": "2026-12-09T22:53:01.000Z",
+      "sources": [
+        {
+          "outlet": "NPR",
+          "title": "House passes bill that would ban lawmakers from buying stocks",
+          "url": "https://www.npr.org/2026/12/09/nx-s1-6070728/congress-stock-trading-ban"
+        },
+        {
+          "outlet": "Fox News",
+          "title": "Stock trading ban for all three government branches clears House in final weeks of GOP majority",
+          "url": "https://www.foxnews.com/politics/stock-trading-ban-all-three-government-branches-clears-house-panel-final-weeks-gop-majority"
+        },
+        {
+          "outlet": "The Hill",
+          "title": "House passes stock trading ban that extends to all three branches",
+          "url": "https://thehill.com/homenews/house/6270365-steil-bill-bans-branch-trading/"
+        }
+      ],
+      "has_article": true
+    },
+    {
+      "id": "2026-12-10T03-c18",
+      "drop": "2026-12-10T03",
+      "headline": "House and Senate Democrats adopt committee leader term limits",
+      "summary": "House and Senate Democrats adopted first-ever term limits for top committee leaders, ending open-ended seniority rules in both chambers as they prepare to take control of Congress.",
+      "why_it_matters": "The change could reshape who holds power in Congress and how generational turnover happens.",
+      "region": "US",
+      "topics": [
+        "us-politics"
+      ],
+      "entities": [
+        "Democratic Party",
+        "Hakeem Jeffries"
+      ],
+      "importance": 2,
+      "follows": "2026-12-08T23-c12",
+      "storyline_id": "sl-midterms-2026",
+      "published_at": "2026-12-10T00:39:12.000Z",
+      "sources": [
+        {
+          "outlet": "Fox News",
+          "title": "Congressional Democrats approve term limits on committee leadership: 'Status quo is not working'",
+          "url": "https://www.foxnews.com/politics/congressional-democrats-approve-term-limits-committee-leadership-status-quo-not-working"
+        },
+        {
+          "outlet": "The Hill",
+          "title": "Senate Dems agree to committee leadership term limits for first time",
+          "url": "https://thehill.com/homenews/senate/6270534-senate-democrats-term-limits-committee-leaders/"
+        }
+      ],
+      "has_article": true
+    },
+    {
+      "id": "2026-12-10T03-c19",
+      "drop": "2026-12-10T03",
+      "headline": "Vance says 'I don't know' about 2028 run; Rubio leaves door open",
+      "summary": "Vice President Vance told Fox News's Sean Hannity he is unsure about running in 2028. Secretary of State Rubio did not commit to staying at State through Trump's term. Some Republicans doubt Vance has it locked up, the BBC reports.",
+      "why_it_matters": "Early positioning for 2028 shapes the Republican party's direction after midterm losses.",
+      "region": "US",
+      "topics": [
+        "us-politics",
+        "elections"
+      ],
+      "entities": [
+        "JD Vance",
+        "Marco Rubio"
+      ],
+      "importance": 2,
+      "follows": null,
+      "storyline_id": null,
+      "published_at": "2026-12-09T19:47:04.000Z",
+      "sources": [
+        {
+          "outlet": "The Hill",
+          "title": "Vance to Hannity on 2028 presidential run: 'I don't know'",
+          "url": "https://thehill.com/homenews/campaign/6270632-vance-undecided-2028-presidential-run/"
+        },
+        {
+          "outlet": "Politico",
+          "title": "Marco Rubio leaves door open for White House bid",
+          "url": "https://www.politico.com/news/2026/12/09/marco-rubio-door-open-2028-01202151"
+        },
+        {
+          "outlet": "BBC",
+          "title": "'I don't think Vance has it in the bag' - some top Republicans sceptical of VP's 2028 chances",
+          "url": "https://www.bbc.co.uk/news/articles/c64gn9g0141wo?at_medium=RSS&at_campaign=rss"
+        }
+      ],
+      "has_article": true
+    },
+    {
+      "id": "2026-12-10T03-c20",
+      "drop": "2026-12-10T03",
+      "headline": "DOJ cites subway crime in push for more Guard in New York",
+      "summary": "Attorney General Todd Blanche wrote to Mayor Zohran Mamdani proposing National Guard members at all 472 subway stations, citing recent high-profile deaths. The letter followed a statement from Gov. Kathy Hochul a day earlier.",
+      "why_it_matters": "The dispute tests federal-city cooperation on policing and public safety in the nation's largest city.",
+      "region": "US",
+      "topics": [
+        "crime-justice",
+        "us-politics"
+      ],
+      "entities": [
+        "Todd Blanche",
+        "Zohran Mamdani",
+        "New York City"
+      ],
+      "importance": 3,
+      "follows": "2026-12-08T23-c14",
+      "storyline_id": null,
+      "published_at": "2026-12-09T23:00:49.000Z",
+      "sources": [
+        {
+          "outlet": "Washington Examiner",
+          "title": "Blanche proposes National Guard at every NYC subway station in letter to Mamdani",
+          "url": "https://www.washingtonexaminer.com/news/crime/4828857/blanche-national-guard-nyc-subway-stations-mamdani-amid-high-profile-deaths/"
+        },
+        {
+          "outlet": "The Guardian",
+          "title": "Trump’s DoJ claims New York City needs ‘surge’ of national guard officers, citing crime on subway – as it happened",
+          "url": "https://www.theguardian.com/us-news/live/2026/dec/09/donald-trump-fed-reserve-interest-rates-supreme-court-deportations-third-countries-shutdowns-latest-news-updates"
+        }
+      ],
+      "has_article": false
+    },
+    {
+      "id": "2026-12-10T03-c21",
+      "drop": "2026-12-10T03",
+      "headline": "AI attacks hit at least 17 state unemployment systems",
+      "summary": "AI-driven attacks hit at least 17 states' unemployment systems over six days, with at least seven taking portals offline after spikes in claims by deceased people and changes to claimants' details.",
+      "why_it_matters": "Benefit delays and fraud could affect jobless Americans and show how AI is enabling attacks on public systems.",
+      "region": "US",
+      "topics": [
+        "cybersecurity",
+        "jobs-labor",
+        "ai"
+      ],
+      "entities": [
+        "State unemployment systems"
+      ],
+      "importance": 3,
+      "follows": null,
+      "storyline_id": null,
+      "published_at": "2026-12-10T02:11:31.000Z",
+      "sources": [
+        {
+          "outlet": "The Guardian",
+          "title": "AI attacks targeted at least 17 US states’ unemployment systems",
+          "url": "https://www.theguardian.com/us-news/2026/dec/09/ai-attacks-unemployment-systems"
+        }
+      ],
+      "has_article": true
+    },
+    {
+      "id": "2026-12-10T03-c22",
+      "drop": "2026-12-10T03",
+      "headline": "Dragos: Iran's water-utility malware was simple and likely AI-coded",
+      "summary": "Security firm Dragos found Turntag malware used in Iran's hacking campaign against more than a hundred US water utilities. NPR reports the hacks reached thousands of devices in over two dozen countries.",
+      "why_it_matters": "Critical infrastructure like water systems is a target in the Iran conflict.",
+      "region": "US",
+      "topics": [
+        "cybersecurity",
+        "middle-east"
+      ],
+      "entities": [
+        "Dragos",
+        "Iran"
+      ],
+      "importance": 3,
+      "follows": null,
+      "storyline_id": null,
+      "published_at": "2026-12-09T13:00:00.000Z",
+      "sources": [
+        {
+          "outlet": "Wired",
+          "title": "The Malware Iran Used to Hack US Water Utilities Was Disruptive, Simple, and Likely AI-Coded",
+          "url": "https://www.wired.com/story/the-malware-iran-used-to-hack-us-water-utilities-was-disruptive-simple-and-likely-ai-coded/"
+        },
+        {
+          "outlet": "NPR",
+          "title": "Hacks on water facilities more widespread than previously thought, new research finds",
+          "url": "https://www.npr.org/2026/12/09/nx-s1-6069939/cyberattack-water-facilities-research"
+        }
+      ],
+      "has_article": true
+    },
+    {
+      "id": "2026-12-10T03-c23",
+      "drop": "2026-12-10T03",
+      "headline": "Australia hit by wave of cyber-attacks as Woolworths outage enters third day",
+      "summary": "At least 11 Australian companies have reported breaches. Woolworths' website and apps remain offline, and the cybersecurity minister says Australia is in a new era of attacks. Albanese said there is no indication of a foreign actor.",
+      "why_it_matters": "The attacks show how retail and banking can be disrupted, and similar threats face US firms.",
+      "region": "Asia",
+      "topics": [
+        "cybersecurity"
+      ],
+      "entities": [
+        "Woolworths",
+        "Australia Post",
+        "Tony Burke"
+      ],
+      "importance": 2,
+      "follows": "2026-12-09T04-c28",
+      "storyline_id": null,
+      "published_at": "2026-12-10T02:57:11.000Z",
+      "sources": [
+        {
+          "outlet": "The Guardian",
+          "title": "At least 11 Australian companies caught up in ‘new era’ of cyber-attacks as Woolworths outage continues",
+          "url": "https://www.theguardian.com/australia-news/2026/dec/10/tony-burke-warns-of-new-era-of-cyber-attacks-as-woolworths-online-shopping-outage-enters-third-day"
+        }
+      ],
+      "has_article": true
+    },
+    {
+      "id": "2026-12-10T03-c24",
+      "drop": "2026-12-10T03",
+      "headline": "Labour Party investigating cyber incident on internal systems",
+      "summary": "The UK Labour Party confirmed a cyber incident affecting internal systems and campaigning tools. Some member systems are offline while it checks whether personal information was affected.",
+      "why_it_matters": "A hit on a governing party raises concerns about data security and election interference.",
+      "region": "Europe",
+      "topics": [
+        "cybersecurity",
+        "europe"
+      ],
+      "entities": [
+        "Labour Party"
+      ],
+      "importance": 2,
+      "follows": null,
+      "storyline_id": null,
+      "published_at": "2026-12-10T01:10:36.000Z",
+      "sources": [
+        {
+          "outlet": "The Guardian",
+          "title": "Labour investigating after ‘cyber incident’ hits party systems",
+          "url": "https://www.theguardian.com/uk-news/2026/dec/10/labour-party-cyber-security-attack-internal-systems"
+        }
+      ],
+      "has_article": false
+    },
+    {
+      "id": "2026-12-10T03-c25",
+      "drop": "2026-12-10T03",
+      "headline": "Met Office: 2027 'virtually certain' to be hottest year on record",
+      "summary": "The UK Met Office forecasts 2027 global temperatures about 1.7C above pre-industrial levels, as El Niño adds to human-caused warming. Droughts in Fiji and Papua New Guinea are linked to this year's El Niño.",
+      "why_it_matters": "Record heat raises risks of extreme weather, crop stress and higher costs worldwide.",
+      "region": "Global",
+      "topics": [
+        "climate",
+        "science"
+      ],
+      "entities": [
+        "Met Office",
+        "El Niño"
+      ],
+      "importance": 4,
+      "follows": null,
+      "storyline_id": null,
+      "published_at": "2026-12-10T00:01:12.000Z",
+      "sources": [
+        {
+          "outlet": "BBC",
+          "title": "2027 'virtually certain' to be world's hottest on record, says Met Office",
+          "url": "https://www.bbc.co.uk/weather/articles/c95y1ez21rmjo?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "outlet": "The Guardian",
+          "title": "‘Truly alarming’: Met Office forecasts 2027 will be hottest year on record",
+          "url": "https://www.theguardian.com/environment/2026/dec/10/truly-alarming-met-office-forecasts-2027-will-be-hottest-year-on-record"
+        }
+      ],
+      "has_article": true
+    },
+    {
+      "id": "2026-12-10T03-c26",
+      "drop": "2026-12-10T03",
+      "headline": "China shows swarm drones, uncrewed stealth fighters and robot soldiers",
+      "summary": "At its airshow, China displayed submarine-hunting helicopters, uncrewed fighter jets, swarm drones and combat humanoid robots, suggesting technology gains despite spending much less than the US.",
+      "why_it_matters": "The display bears on US military planning and the race in AI-enabled weapons.",
+      "region": "Asia",
+      "topics": [
+        "china",
+        "defense",
+        "robotics"
+      ],
+      "entities": [
+        "China",
+        "People's Liberation Army"
+      ],
+      "importance": 3,
+      "follows": null,
+      "storyline_id": null,
+      "published_at": "2026-12-10T01:56:53.000Z",
+      "sources": [
+        {
+          "outlet": "The Guardian",
+          "title": "China unveils swarm drones, uncrewed stealth fighters and robot soldiers as it seeks to narrow gap with US",
+          "url": "https://www.theguardian.com/world/2026/dec/10/china-airshow-2026-swarm-drones-uncrewed-stealth-fighters-robot-soldiers-pla-military-might"
+        }
+      ],
+      "has_article": true
+    },
+    {
+      "id": "2026-12-10T03-c27",
+      "drop": "2026-12-10T03",
+      "headline": "American seismologist on secret trial in China, wife says",
+      "summary": "Youlin Chen, who studied underground nuclear tests, is on trial in China, his family says. Trump and Xi have discussed his case twice this year, and Trump is expected to raise it again at the G20.",
+      "why_it_matters": "It involves a detained US citizen and could affect US-China relations ahead of the G20.",
+      "region": "Asia",
+      "topics": [
+        "china",
+        "geopolitics"
+      ],
+      "entities": [
+        "Youlin Chen",
+        "China",
+        "Xi Jinping"
+      ],
+      "importance": 3,
+      "follows": null,
+      "storyline_id": null,
+      "published_at": "2026-12-10T01:08:08.000Z",
+      "sources": [
+        {
+          "outlet": "The Guardian",
+          "title": "US seismologist was put on ‘secret’ trial in China because he is American, wife says",
+          "url": "https://www.theguardian.com/world/2026/dec/10/american-citizen-youlin-chen-secret-trial-china-nuclear-research-trump-xi-jinping-meeting"
+        }
+      ],
+      "has_article": true
+    },
+    {
+      "id": "2026-12-10T03-c28",
+      "drop": "2026-12-10T03",
+      "headline": "Senate Republicans split over Thune's strategy as shutdown nears",
+      "summary": "Axios reports Senate Republicans are frustrated, with Sen. Ron Johnson calling the process a joke. The Hill says Trump has stayed on the sidelines while the chambers pursue competing plans.",
+      "why_it_matters": "Intra-party divisions reduce the odds of a quick deal before Friday's deadline.",
+      "region": "US",
+      "topics": [
+        "us-politics"
+      ],
+      "entities": [
+        "John Thune",
+        "Ron Johnson",
+        "Donald Trump"
+      ],
+      "importance": 3,
+      "follows": null,
+      "storyline_id": "sl-shutdown-dec11",
+      "published_at": "2026-12-10T00:38:47.000Z",
+      "sources": [
+        {
+          "outlet": "Axios",
+          "title": "Thune's nightmare before Christmas",
+          "url": "https://www.axios.com/2026/12/10/thune-senate-government-shutdown-farm-bill-ndaa"
+        },
+        {
+          "outlet": "The Hill",
+          "title": "Trump lets Congress flail as shutdown fight nears deadline",
+          "url": "https://thehill.com/homenews/administration/6270528-trump-stays-sidelines-funding-battle/"
+        }
+      ],
+      "has_article": false
+    },
+    {
+      "id": "2026-12-10T03-c29",
+      "drop": "2026-12-10T03",
+      "headline": "Supreme Court justices probe home-prayer zoning case",
+      "summary": "Justices questioned whether Daniel Grand, an Orthodox Jew, can continue a religious liberty suit after his town sent a cease-and-desist over group prayer at his home. Fox says they signaled it may proceed.",
+      "why_it_matters": "The ruling could define how zoning rules apply to religious gatherings in homes.",
+      "region": "US",
+      "topics": [
+        "courts"
+      ],
+      "entities": [
+        "Supreme Court",
+        "Daniel Grand"
+      ],
+      "importance": 2,
+      "follows": "2026-12-09T12-c14",
+      "storyline_id": null,
+      "published_at": "2026-12-09T21:15:26.000Z",
+      "sources": [
+        {
+          "outlet": "Washington Examiner",
+          "title": "Supreme Court grapples with fate of religious liberty case over home prayer permit fight",
+          "url": "https://www.washingtonexaminer.com/news/supreme-court/4828589/justices-hear-home-prayer-permit-case/"
+        },
+        {
+          "outlet": "Fox News",
+          "title": "Duh? Supreme Court offers support for Orthodox Jew's effort to pray at home with friends",
+          "url": "https://www.foxnews.com/politics/supreme-court-offers-support-orthodox-jew-effort-pray-home-friends"
+        }
+      ],
+      "has_article": true
+    },
+    {
+      "id": "2026-12-10T03-c30",
+      "drop": "2026-12-10T03",
+      "headline": "Trump administration opens probe of foreign-owned meatpackers",
+      "summary": "Federal officials are investigating JBS Foods and National Beef over what the administration calls a Big Four meatpacking cartel, blamed for high grocery prices and squeezed cattle ranchers.",
+      "why_it_matters": "The inquiry targets beef prices and market concentration affecting shoppers and ranchers.",
+      "region": "US",
+      "topics": [
+        "policy-regulation",
+        "economy"
+      ],
+      "entities": [
+        "JBS",
+        "National Beef"
+      ],
+      "importance": 3,
+      "follows": null,
+      "storyline_id": null,
+      "published_at": "2026-12-09T22:44:24.000Z",
+      "sources": [
+        {
+          "outlet": "Fox News",
+          "title": "Trump administration launches probe into foreign-owned meatpacking 'cartel'",
+          "url": "https://www.foxnews.com/politics/trump-admin-launches-probe-foreign-owned-meatpacking-cartel"
+        }
+      ],
+      "has_article": true
+    },
+    {
+      "id": "2026-12-10T03-c31",
+      "drop": "2026-12-10T03",
+      "headline": "Hawley introduces first Republican data center moratorium bill",
+      "summary": "Sen. Josh Hawley introduced a bill to pause data center construction, the first from a Republican. TechCrunch says midterms showed data centers are unpopular with voters.",
+      "why_it_matters": "Data centers affect electricity bills and local land use, and AI buildout faces growing political resistance.",
+      "region": "US",
+      "topics": [
+        "policy-regulation",
+        "ai",
+        "energy"
+      ],
+      "entities": [
+        "Josh Hawley"
+      ],
+      "importance": 3,
+      "follows": null,
+      "storyline_id": null,
+      "published_at": "2026-12-09T20:53:13.000Z",
+      "sources": [
+        {
+          "outlet": "TechCrunch",
+          "title": "Senator Hawley introduces a data center moratorium bill, the first from a Republican",
+          "url": "https://techcrunch.com/2026/12/09/senator-hawley-introduces-a-data-center-moratorium-bill-the-first-from-a-republican/"
+        }
+      ],
+      "has_article": true
+    },
+    {
+      "id": "2026-12-10T03-c32",
+      "drop": "2026-12-10T03",
+      "headline": "Space Command reveals Project Pericles orbital war plan",
+      "summary": "Outgoing Space Command chief Gen. Stephen Whiting said the two-year effort is a war plan for orbital weapons, with three AI tools to speed responses to threats.",
+      "why_it_matters": "It signals the US is preparing for conflict in space, where satellites underpin GPS and communications.",
+      "region": "US",
+      "topics": [
+        "space",
+        "defense"
+      ],
+      "entities": [
+        "Space Command",
+        "Stephen Whiting"
+      ],
+      "importance": 3,
+      "follows": "2026-12-09T04-c34",
+      "storyline_id": null,
+      "published_at": "2026-12-09T17:40:27.000Z",
+      "sources": [
+        {
+          "outlet": "Defense One",
+          "title": "The Space Force has a war plan for its orbital weapons, combatant commander says",
+          "url": "https://www.defenseone.com/threats/2026/12/space-force-has-war-plan-its-orbital-weapons-combatant-commander-says/417689/"
+        },
+        {
+          "outlet": "Breaking Defense",
+          "title": "SPACECOM reveals ‘Project Pericles,’ its orbital warfighting plan",
+          "url": "https://breakingdefense.com/2026/12/spacecom-reveals-project-pericles-its-orbital-warfighting-plan/"
+        }
+      ],
+      "has_article": true
+    },
+    {
+      "id": "2026-12-10T03-c33",
+      "drop": "2026-12-10T03",
+      "headline": "Pediatricians advise extra early measles shot for some infants",
+      "summary": "The American Academy of Pediatrics recommends an extra early MMR dose for babies 6 to 11 months old in certain situations, such as travel near outbreaks, as measles spreads.",
+      "why_it_matters": "Parents of infants who travel can better protect babies too young for the standard schedule.",
+      "region": "US",
+      "topics": [
+        "health"
+      ],
+      "entities": [
+        "American Academy of Pediatrics"
+      ],
+      "importance": 3,
+      "follows": null,
+      "storyline_id": null,
+      "published_at": "2026-12-09T16:00:00.000Z",
+      "sources": [
+        {
+          "outlet": "STAT",
+          "title": "Earlier measles vaccination recommended for infants traveling near outbreaks",
+          "url": "https://www.statnews.com/2026/12/09/early-measles-vaccine-infants-new-recommendation-aap/?utm_campaign=rss"
+        },
+        {
+          "outlet": "Ars Technica",
+          "title": "US babies may need extra measles shot as virus runs wild, pediatricians say",
+          "url": "https://arstechnica.com/health/2026/12/pediatricians-say-more-babies-should-get-extra-measles-shot-as-outbreaks-rage/"
+        }
+      ],
+      "has_article": true
+    },
+    {
+      "id": "2026-12-10T03-c34",
+      "drop": "2026-12-10T03",
+      "headline": "OpenAI adds ChatGPT safeguards for conversations about violence",
+      "summary": "OpenAI said ChatGPT will intervene in conversations showing persistent interest in violence, with in-chat warnings, ended conversations and paused account access, developed with the firm Moonshot.",
+      "why_it_matters": "It responds to scrutiny over chatbot harms and shows how AI firms are self-policing.",
+      "region": "US",
+      "topics": [
+        "ai",
+        "policy-regulation"
+      ],
+      "entities": [
+        "OpenAI",
+        "ChatGPT"
+      ],
+      "importance": 3,
+      "follows": "2026-12-09T04-c20",
+      "storyline_id": null,
+      "published_at": "2026-12-09T21:40:03.000Z",
+      "sources": [
+        {
+          "outlet": "CNBC",
+          "title": "OpenAI announces ChatGPT interventions to limit potentially harmful situations",
+          "url": "https://www.cnbc.com/2026/12/09/openai-chatgpt-violence-safeguards.html"
+        },
+        {
+          "outlet": "The Verge",
+          "title": "OpenAI says ChatGPT has new interventions for conversations involving a ‘risk of violence’ to others",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1053443/openai-chatgpt-violent-conversations"
+        }
+      ],
+      "has_article": true
+    },
+    {
+      "id": "2026-12-10T03-c35",
+      "drop": "2026-12-10T03",
+      "headline": "Hezbollah supporters clash with police on ninth day of protests",
+      "summary": "Hezbollah supporters clashed overnight with riot police near Beirut's Grand Serail, the prime minister's official headquarters.",
+      "why_it_matters": "Unrest in Lebanon adds to regional instability during the Iran war.",
+      "region": "Middle East",
+      "topics": [
+        "middle-east"
+      ],
+      "entities": [
+        "Hezbollah",
+        "Lebanon"
+      ],
+      "importance": 2,
+      "follows": "2026-12-09T12-c05",
+      "storyline_id": null,
+      "published_at": "2026-12-10T01:16:11.000Z",
+      "sources": [
+        {
+          "outlet": "Al Jazeera",
+          "title": "Hezbollah supporters clash with riot police on ninth day of protests",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/10/aje-onl-nf_hezbollah-supporters-clash-with-riot-police-day-9-091226?traffic_source=rss"
+        }
+      ],
+      "has_article": false
+    },
+    {
+      "id": "2026-12-10T03-c36",
+      "drop": "2026-12-10T03",
+      "headline": "CPI report due Thursday expected to show a 0.1% headline decline",
+      "summary": "CNBC previews Thursday's consumer price index report, which is expected to show a headline decline of 0.1%.",
+      "why_it_matters": "The inflation reading will test whether the Fed's tightening path is warranted.",
+      "region": "US",
+      "topics": [
+        "economy",
+        "fed-rates"
+      ],
+      "entities": [
+        "Bureau of Labor Statistics"
+      ],
+      "importance": 3,
+      "follows": null,
+      "storyline_id": null,
+      "published_at": "2026-12-09T21:38:45.000Z",
+      "sources": [
+        {
+          "outlet": "CNBC",
+          "title": "The closely watched CPI inflation report will be released Thursday. Here's what to expect",
+          "url": "https://www.cnbc.com/2026/12/09/cpi-inflation-november-2026.html"
+        }
+      ],
+      "has_article": true
+    },
+    {
+      "id": "2026-12-10T03-c37",
+      "drop": "2026-12-10T03",
+      "headline": "Congress tweaks new permitting law a week after signing",
+      "summary": "The House passed technical changes to the Bipartisan American Affordability and Jobs Act by voice vote to address tribal and landowner concerns. The Senate approved them unanimously, sending them to Trump.",
+      "why_it_matters": "The law affects how fast energy, data center and infrastructure projects get approved.",
+      "region": "US",
+      "topics": [
+        "policy-regulation",
+        "energy"
+      ],
+      "entities": [
+        "House of Representatives",
+        "Donald Trump"
+      ],
+      "importance": 2,
+      "follows": null,
+      "storyline_id": null,
+      "published_at": "2026-12-10T00:45:12.000Z",
+      "sources": [
+        {
+          "outlet": "The Hill",
+          "title": "House passes tweaks to permitting bill aimed at mitigating tribal concerns, sending them to Trump",
+          "url": "https://thehill.com/policy/energy-environment/6269638-baaja-permitting-reform-tribes-data-centers/"
+        },
+        {
+          "outlet": "Washington Examiner",
+          "title": "Congress tweaks landmark BAAJA permitting reform just one week after it became law",
+          "url": "https://www.washingtonexaminer.com/news/house/4828882/congress-tweaks-landmark-baaja-permitting-reform-one-week-law/"
+        }
+      ],
+      "has_article": false
+    },
+    {
+      "id": "2026-12-10T03-c38",
+      "drop": "2026-12-10T03",
+      "headline": "Australia's under-16 social media ban: survey shows more kids on platforms",
+      "summary": "A survey found more children reported using eight of ten platforms than before Australia's ban took effect. Al Jazeera notes other countries are copying the policy.",
+      "why_it_matters": "The results matter for US and UK debates over similar bans for minors.",
+      "region": "Asia",
+      "topics": [
+        "policy-regulation",
+        "big-tech"
+      ],
+      "entities": [
+        "Australia",
+        "Instagram",
+        "TikTok"
+      ],
+      "importance": 2,
+      "follows": "2026-12-09T12-c22",
+      "storyline_id": null,
+      "published_at": "2026-12-09T22:59:20.000Z",
+      "sources": [
+        {
+          "outlet": "BBC",
+          "title": "More kids on Instagram and TikTok than before Australia's social media ban, survey shows",
+          "url": "https://www.bbc.co.uk/news/articles/c64gn0jqnp09o?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "outlet": "Al Jazeera",
+          "title": "One year on, has Australia’s social media ban for under-16s worked?",
+          "url": "https://www.aljazeera.com/news/2026/12/9/one-year-on-has-australias-social-media-ban-for-under-16s-worked?traffic_source=rss"
+        }
+      ],
+      "has_article": true
+    },
+    {
+      "id": "2026-12-10T03-c39",
+      "drop": "2026-12-10T03",
+      "headline": "Colombian president says drone targeting his helicopter killed one",
+      "summary": "Colombian President Abelardo de la Espriella said a drone intended for his helicopter crashed, killing a woman. Details remain based on his account.",
+      "why_it_matters": "An attack on a head of state would be a serious security escalation in a major US partner.",
+      "region": "Americas",
+      "topics": [
+        "latin-america",
+        "crime-justice"
+      ],
+      "entities": [
+        "Abelardo de la Espriella",
+        "Colombia"
+      ],
+      "importance": 3,
+      "follows": null,
+      "storyline_id": null,
+      "published_at": "2026-12-09T22:26:58.000Z",
+      "sources": [
+        {
+          "outlet": "Al Jazeera",
+          "title": "Colombia’s president says drone attack targeting his helicopter killed one",
+          "url": "https://www.aljazeera.com/news/2026/12/9/one-killed-in-drone-attack-that-colombian-president-says-targeted-him?traffic_source=rss"
+        }
+      ],
+      "has_article": true
+    },
+    {
+      "id": "2026-12-10T03-c40",
+      "drop": "2026-12-10T03",
+      "headline": "Venezuela opens fifth round of US-backed talks without election date",
+      "summary": "Talks began in Venezuela but no elections are in sight. Critics question why some opposition figures were excluded. Rubio defended US oil deals there and warned a future government against undoing them.",
+      "why_it_matters": "US oil interests and the future of Venezuela's government are linked to the talks.",
+      "region": "Americas",
+      "topics": [
+        "latin-america",
+        "energy",
+        "geopolitics"
+      ],
+      "entities": [
+        "Venezuela",
+        "Marco Rubio"
+      ],
+      "importance": 2,
+      "follows": null,
+      "storyline_id": null,
+      "published_at": "2026-12-09T19:20:02.000Z",
+      "sources": [
+        {
+          "outlet": "Al Jazeera",
+          "title": "Fifth round of US-backed talks begin in Venezuela but no elections in sight",
+          "url": "https://www.aljazeera.com/news/2026/12/10/fifth-round-of-us-backed-talks-begin-in-venezuela-but-no-elections-in-sight?traffic_source=rss"
+        },
+        {
+          "outlet": "Axios",
+          "title": "Rubio defends Trump's Venezuela oil deals",
+          "url": "https://www.axios.com/2026/12/09/rubio-trump-venezuela-oil-deals-democratic-elections"
+        }
+      ],
+      "has_article": true
+    },
+    {
+      "id": "2026-12-10T03-c41",
+      "drop": "2026-12-10T03",
+      "headline": "Mars Odyssey orbiter ends 25-year mission as fuel runs out",
+      "summary": "NASA's Mars Odyssey orbiter has run out of fuel, ending a record-setting mission of about 25 years.",
+      "why_it_matters": "The orbiter relayed data from US rovers and mapped Mars, supporting future exploration.",
+      "region": "Global",
+      "topics": [
+        "space",
+        "science"
+      ],
+      "entities": [
+        "NASA",
+        "Mars Odyssey"
+      ],
+      "importance": 2,
+      "follows": null,
+      "storyline_id": null,
+      "published_at": "2026-12-09T23:04:03.000Z",
+      "sources": [
+        {
+          "outlet": "Ars Technica",
+          "title": "NASA's Mars Odyssey orbiter runs out of fuel after 25 years",
+          "url": "https://arstechnica.com/space/2026/12/nasas-mars-odyssey-orbiter-ends-record-setting-mission/"
+        }
+      ],
+      "has_article": true
+    },
+    {
+      "id": "2026-12-10T03-c42",
+      "drop": "2026-12-10T03",
+      "headline": "Iraq bans Grand Theft Auto VI over 'harmful' content",
+      "summary": "Iraq's media regulator banned the game, saying the aim is to protect children. Retailers face fines of up to $20,000.",
+      "why_it_matters": "It shows regulators abroad restricting a major US entertainment release.",
+      "region": "Middle East",
+      "topics": [
+        "culture-sports",
+        "policy-regulation"
+      ],
+      "entities": [
+        "Iraq",
+        "Grand Theft Auto VI"
+      ],
+      "importance": 1,
+      "follows": null,
+      "storyline_id": null,
+      "published_at": "2026-12-10T02:36:28.000Z",
+      "sources": [
+        {
+          "outlet": "Al Jazeera",
+          "title": "Iraq bans Grand Theft Auto VI over ‘harmful’ content",
+          "url": "https://www.aljazeera.com/news/2026/12/10/iraq-bans-grand-theft-auto-vi?traffic_source=rss"
+        }
+      ],
+      "has_article": true
+    },
+    {
+      "id": "2026-12-10T03-c43",
+      "drop": "2026-12-10T03",
+      "headline": "Philippine property firm's missed bond payment threatens $870 million of notes",
+      "summary": "Vista Land's failure to settle a local bond could let creditors demand early repayment on $870 million of dollar notes, Bloomberg reports.",
+      "why_it_matters": "Emerging-market credit stress could spread to global investors holding dollar debt.",
+      "region": "Asia",
+      "topics": [
+        "markets",
+        "asia"
+      ],
+      "entities": [
+        "Vista Land",
+        "Manuel Villar"
+      ],
+      "importance": 2,
+      "follows": null,
+      "storyline_id": null,
+      "published_at": "2026-12-10T03:18:19.000Z",
+      "sources": [
+        {
+          "outlet": "Bloomberg",
+          "title": "Billionaire Villar’s Vista Land Faces Default Contagion Threat",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-10/billionaire-villar-s-vista-land-faces-default-contagion-threat"
+        }
+      ],
+      "has_article": false
+    }
+  ]
+}

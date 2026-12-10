@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-09T12:23:45Z",
+  "updated_at": "2026-12-10T03:57:57Z",
   "storylines": [
     {
       "id": "sl-france-unrest",
@@ -50,11 +50,16 @@
     {
       "id": "sl-ukraine-us-rift",
       "title": "US-Ukraine rift over Starlink and strikes",
-      "summary": "Putin says Russia will take all of Zaporizhzhia and Donetsk. Zelenskyy suggests the White House does not want Ukraine to win and urges US troops stay in Europe. A Hegseth memo would suspend Ukraine support in a shutdown.",
+      "summary": "Rubio called Zelenskyy ungrateful and downplayed a quick peace deal; Kushner says talks face significant challenges. Putin vows to take all of Zaporizhzhia and Donetsk. A Hegseth memo would suspend Ukraine support in a shutdown.",
       "status": "active",
       "first_seen": "2026-10-16",
       "last_updated": "2026-12-09",
       "events": [
+        {
+          "date": "2026-12-09",
+          "text": "FT reports Rubio called Zelenskyy 'ungrateful' and downplayed a quick peace deal, days after FBI Director Patel visited Moscow.",
+          "url": "https://www.ft.com/content/a6b9b19d-57a2-457d-b068-905ec51b05cb?syn-25a6b1a6=1"
+        },
         {
           "date": "2026-12-09",
           "text": "Putin says Russia will take all of Zaporizhzhia and Donetsk regions; a commander says troops are near Zaporizhzhia city, Al Jazeera reports.",
@@ -120,11 +125,21 @@
     {
       "id": "sl-ai-debt-selloff",
       "title": "AI debt worries and market selloff",
-      "summary": "AI stocks fell on reports OpenAI is behind Q4 revenue targets and on Nvidia's scandal. Stocks rose Dec. 8 but look tentative; on Dec. 9 Nasdaq futures fell ahead of Nvidia's filing deadline and the Fed.",
+      "summary": "AI stocks fell on OpenAI revenue worries and Nvidia's scandal. Broadcom's strong AI results offered a counterpoint, but futures fell Dec. 9 after the Fed signaled more hikes, and Nscale paused a $45 billion Anthropic data center.",
       "status": "active",
       "first_seen": "2026-10-16",
       "last_updated": "2026-12-09",
       "events": [
+        {
+          "date": "2026-12-09",
+          "text": "FT reports Nscale halted construction of a $45 billion Anthropic data center as it races to secure financing.",
+          "url": "https://www.ft.com/content/83cf47c2-070a-4644-baa2-d6329f1f7ec3?syn-25a6b1a6=1"
+        },
+        {
+          "date": "2026-12-09",
+          "text": "FT reports US stock futures point lower after hawkish Fed projections; Broadcom guides to a doubling of revenue.",
+          "url": "https://www.ft.com/content/aa6cae06-63a0-41bf-80c7-0b677ab731a3?syn-25a6b1a6=1"
+        },
         {
           "date": "2026-12-09",
           "text": "FT reports Nasdaq futures fall as investors await Nvidia's delayed quarterly report and the Fed decision.",
@@ -180,11 +195,16 @@
     {
       "id": "sl-fed-warsh",
       "title": "Fed under Warsh weighs further hikes",
-      "summary": "November payrolls fell 6,000 though unemployment slipped to 4.0%. Markets price a 25bp hike at the Dec. 9 meeting at about 99%. Trump demands the lowest rates; reports say aide Natalie Harp emailed Fed officials urging a cut.",
+      "summary": "The Fed raised rates 25bp on Dec. 9 to 3.75-4.00% despite Trump's demands for cuts, and projections show at least two more hikes in 2027. Warsh said he is not focused on stock swings. November CPI is due Thursday.",
       "status": "active",
       "first_seen": "2026-10-16",
       "last_updated": "2026-12-09",
       "events": [
+        {
+          "date": "2026-12-09",
+          "text": "Fed raises its target a quarter point and projects at least two more hikes in 2027; Warsh says he is not focused on stock swings, Bloomberg reports.",
+          "url": "https://www.axios.com/2026/12/09/fed-rates-warsh-trump"
+        },
         {
           "date": "2026-12-09",
           "text": "FT and the Guardian report Trump aide Natalie Harp emailed Fed officials urging a rate cut days before the expected hike.",
@@ -235,11 +255,16 @@
     {
       "id": "sl-midterms-2026",
       "title": "2026 midterm elections",
-      "summary": "Democrats won the House, Senate and most governorships. Schumer will retire in 2028; Ocasio-Cortez announced a Senate run for his seat, prompting talk of Ossoff and others for president. Louisiana runoff is Dec. 12.",
+      "summary": "Democrats won the House, Senate and most governorships. Schumer will retire in 2028; Ocasio-Cortez announced a Senate run. Congressional Democrats adopted committee term limits. Louisiana runoff is Dec. 12.",
       "status": "active",
       "first_seen": "2026-10-16",
-      "last_updated": "2026-12-08",
+      "last_updated": "2026-12-09",
       "events": [
+        {
+          "date": "2026-12-09",
+          "text": "House and Senate Democrats adopt first-ever term limits for top committee leaders, Fox News and The Hill report.",
+          "url": "https://thehill.com/homenews/senate/6270534-senate-democrats-term-limits-committee-leaders/"
+        },
         {
           "date": "2026-12-08",
           "text": "After Ocasio-Cortez's Senate announcement, Fetterman says Ossoff would be crazy not to run for president; El-Sayed rules out a 2028 White House bid.",
@@ -290,11 +315,26 @@
     {
       "id": "sl-us-iran-war",
       "title": "US-Iran war and oil prices",
-      "summary": "Houthis hit Riyadh's Kingdom Tower, injuring 13, and Treasury announced new Iran sanctions. Iran closed offices to save fuel. Oil steadied Dec. 8 after a three-day fall; the US invited oil traders to London.",
+      "summary": "Trump says the US is winning and cannot quit; Democrats seek war-funding limits in the funding deal. Saudi-led strikes on Sanaa intensified as Houthis hit Riyadh. Oil held a decline as the US urged shippers to run Hormuz.",
       "status": "active",
       "first_seen": "2026-10-16",
       "last_updated": "2026-12-09",
       "events": [
+        {
+          "date": "2026-12-09",
+          "text": "Trump rejects calls to pull troops from the Iran war as Democrats seek to defund offensive operations in a funding deal, The Hill reports.",
+          "url": "https://thehill.com/homenews/administration/6270666-trump-rejects-iran-troop-withdrawal/"
+        },
+        {
+          "date": "2026-12-09",
+          "text": "Al Jazeera reports 133 air strikes on Houthis in Sanaa in 24 hours as Saudi Arabia and the Houthis trade harsher blows.",
+          "url": "https://www.aljazeera.com/news/2026/12/10/air-strikes-intensify-on-sanaa-as-saudi-arabia-houthis-trade-harsher-blows?traffic_source=rss"
+        },
+        {
+          "date": "2026-12-09",
+          "text": "FT reports US officials are pleading with shipowners to move more oil through Hormuz despite Iranian attacks.",
+          "url": "https://www.ft.com/content/bee86882-cb78-49b4-8955-45af0e9ea78f?syn-25a6b1a6=1"
+        },
         {
           "date": "2026-12-09",
           "text": "Iran orders temporary closure of government offices and businesses to conserve fuel, in what the Guardian calls an admission of energy shortages.",
@@ -385,11 +425,16 @@
     {
       "id": "sl-israel-election",
       "title": "Israel election deadlock",
-      "summary": "Gadi Eisenkot's new government faces a Knesset confidence vote Thursday that could hinge on one member. The Knesset repealed Netanyahu's 2025 judicial law, and Netanyahu is turning to street protest.",
+      "summary": "Gadi Eisenkot's new government faces a Knesset confidence vote Thursday after he struck a deal with an ultra-Orthodox party. The Knesset repealed Netanyahu's 2025 judicial law, and Netanyahu is turning to street protest.",
       "status": "active",
       "first_seen": "2026-11-01",
       "last_updated": "2026-12-09",
       "events": [
+        {
+          "date": "2026-12-09",
+          "text": "BBC reports Eisenkot expanded his coalition with a deal with an ultra-Orthodox party before Thursday's confidence vote.",
+          "url": "https://www.bbc.co.uk/news/articles/c54gn4yvp32jo?at_medium=RSS&at_campaign=rss"
+        },
         {
           "date": "2026-12-09",
           "text": "Knesset overturns Netanyahu's 2025 judicial reform law, Eisenkot's first major legislative win, Al Jazeera reports.",
@@ -435,11 +480,21 @@
     {
       "id": "sl-nvidia-huang",
       "title": "Nvidia CEO Huang spy scandal",
-      "summary": "DOJ indicted three people tied to Megaspeed for diverting Nvidia servers to China. Megaspeed executives were reportedly in touch with China's spy agency. Nvidia's delayed 10-Q is due today; Lutnick testifies Dec. 17.",
+      "summary": "Nvidia filed its delayed 10-Q, disclosing SEC, DOJ and Commerce probes and a Megaspeed subpoena, and cut Huang's salary to $1. DOJ indicted three tied to Megaspeed. Lutnick testifies Dec. 17.",
       "status": "active",
       "first_seen": "2026-11-08",
       "last_updated": "2026-12-09",
       "events": [
+        {
+          "date": "2026-12-09",
+          "text": "CNBC reports Nvidia's delayed 10-Q discloses SEC, DOJ and Commerce investigations tied to Megaspeed and others; FT says it was subpoenaed.",
+          "url": "https://www.cnbc.com/2026/12/09/nvidia-files-delayed-10-q-after-jensen-huang-return.html"
+        },
+        {
+          "date": "2026-12-09",
+          "text": "NPR and CNBC report Nvidia cut Huang's base salary to $1 and he forfeited up to $189 million in unvested stock.",
+          "url": "https://www.npr.org/2026/12/09/nx-s1-6071012/nvidia-jensen-huang-salary"
+        },
         {
           "date": "2026-12-09",
           "text": "Axios lists five revelations since Huang's Nov. 23 reinstatement; The Hill says Vance is balancing tech allies and China hawks.",
@@ -495,11 +550,16 @@
     {
       "id": "sl-anthropic-pacing",
       "title": "Anthropic delays model, urges AI limits",
-      "summary": "After AI labs found encryption weaknesses, Anthropic banned using Claude to research breaking cryptography and restricted new models. Microsoft urged federal legislation. Bank CEOs join a White House AI security roundtable.",
+      "summary": "After AI labs found encryption weaknesses, Anthropic banned using Claude to research breaking cryptography and restricted new models. Microsoft urged federal legislation. Bank CEOs join a White House AI security roundtable; Google research eased bitcoin quantum fears.",
       "status": "active",
       "first_seen": "2026-11-30",
       "last_updated": "2026-12-09",
       "events": [
+        {
+          "date": "2026-12-09",
+          "text": "CNBC reports a Google report eased quantum fears for bitcoin, which reclaimed $50,000 as crypto stocks rallied.",
+          "url": "https://www.cnbc.com/2026/12/09/crypto-market-today.html"
+        },
         {
           "date": "2026-12-09",
           "text": "CNBC reports JPMorgan, Goldman Sachs and IBM CEOs will join Vance and Jay Clayton at a White House AI security roundtable.",
@@ -555,11 +615,21 @@
     {
       "id": "sl-shutdown-dec11",
       "title": "Dec. 11 government funding deadline",
-      "summary": "Congress faces a Friday deadline. The Senate released stopgap text and is resisting the House's slimmer bill to March 19; negotiators still need Iran-war limits language. FISA 702 and a hemp ban complicate talks.",
+      "summary": "The House passed a narrow stopgap to March; Senate Democrats and some Republicans blocked Thune's broader package 45-50. Iran-war limits, FISA 702, SNAP and a hemp ban complicate talks as Friday's deadline nears.",
       "status": "active",
       "first_seen": "2026-12-07",
       "last_updated": "2026-12-09",
       "events": [
+        {
+          "date": "2026-12-09",
+          "text": "The House passes a stopgap through March; the Senate fails 45-50 on a cloture vote to advance Thune's broader package, The Hill and Guardian report.",
+          "url": "https://thehill.com/homenews/senate/6270332-senate-democrats-block-thune-funding-bill/"
+        },
+        {
+          "date": "2026-12-09",
+          "text": "Axios reports Senate Republicans are frustrated with Thune's strategy while Trump stays on the sidelines, The Hill says.",
+          "url": "https://www.axios.com/2026/12/10/thune-senate-government-shutdown-farm-bill-ndaa"
+        },
         {
           "date": "2026-12-09",
           "text": "Senate leaders release text of a stopgap with health provisions; The Hill says senators are resisting the House's narrower plan.",
